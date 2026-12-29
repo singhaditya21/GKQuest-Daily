@@ -29,6 +29,22 @@ class TestEdition(unittest.TestCase):
         # A new collection date must never re-date old content.
         self.assertEqual(encode(result), encode(compile_feed([self.file], dt.date(2027, 3, 1))))
 
+    def test_every_card_has_four_distinct_hindi_choices(self):
+        for card in compile_feed([self.file], self.day)["items"]:
+            self.assertEqual(list(card["hi"]["choices"]), card["choices"])
+            self.assertEqual(len(set(card["hi"]["choices"].values())), 4)
+
+    def test_missing_hindi(self):
+        self.batch["stories"][0]["cards"][0].pop()
+        self.reject()
+
+    def test_invalid_hindi(self):
+        item = self.batch["stories"][0]["cards"][0]
+        for bad in [["Bad?", "1|2|3|4", "No Hindi"], ["क्या?", "1|2|2|4", "गलत"],
+                    ["क्या?", "1|2|3|4", "लिंक https://example.org"], ["क्या?", "1|2|3|4", ""]]:
+            item[4] = bad
+            self.reject()
+
     def test_draft(self):
         self.batch["status"] = "draft"
         self.reject()

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "published": "2026-12-29",
-  "revision": 1,
+  "revision": 2,
   "items": [
     {
       "id": "edition-2026-12-29-rapid-1",
@@ -16,7 +16,17 @@
         "Tennis",
         "Hockey"
       ],
-      "explanation": "India celebrated Pranav V for winning a world chess title."
+      "explanation": "India celebrated Pranav V for winning a world chess title.",
+      "hi": {
+        "prompt": "किस खेल में बिसात पर राजा और वज़ीर होते हैं?",
+        "choices": {
+          "Chess": "शतरंज",
+          "Cricket": "क्रिकेट",
+          "Tennis": "टेनिस",
+          "Hockey": "हॉकी"
+        },
+        "explanation": "भारत के प्रणव वी ने शतरंज का विश्व खिताब जीता।"
+      }
     },
     {
       "id": "edition-2026-12-29-uranus-1",
@@ -31,7 +41,17 @@
         "Bridges",
         "Houses"
       ],
-      "explanation": "The photograph shows thin rings and little moons around Uranus."
+      "explanation": "The photograph shows thin rings and little moons around Uranus.",
+      "hi": {
+        "prompt": "तस्वीर में अरुण ग्रह के चारों ओर क्या दिखा?",
+        "choices": {
+          "Rings": "छल्ले",
+          "Roads": "सड़कें",
+          "Bridges": "पुल",
+          "Houses": "घर"
+        },
+        "explanation": "अरुण के चारों ओर पतले छल्ले और छोटे चाँद दिखे।"
+      }
     },
     {
       "id": "edition-2026-12-29-jaipur-1",
@@ -46,7 +66,17 @@
         "Sugar",
         "Flour"
       ],
-      "explanation": "A laboratory in Jaipur checks the quality of paint."
+      "explanation": "A laboratory in Jaipur checks the quality of paint.",
+      "hi": {
+        "prompt": "दीवार को नया रंग देने के लिए क्या लगाओगे?",
+        "choices": {
+          "Paint": "पेंट",
+          "Sand": "रेत",
+          "Sugar": "चीनी",
+          "Flour": "आटा"
+        },
+        "explanation": "जयपुर की एक प्रयोगशाला पेंट की जाँच करती है।"
+      }
     },
     {
       "id": "edition-2026-12-29-countdown-1",
@@ -61,7 +91,17 @@
         "8",
         "1"
       ],
-      "explanation": "Seen from space, the edge curves twice, just like a 3."
+      "explanation": "Seen from space, the edge curves twice, just like a 3.",
+      "hi": {
+        "prompt": "नासा की उलटी गिनती वाली तस्वीर में बर्फ़ का किनारा किस अंक जैसा दिखा?",
+        "choices": {
+          "3": "3",
+          "6": "6",
+          "8": "8",
+          "1": "1"
+        },
+        "explanation": "अंतरिक्ष से देखने पर इसमें 3 जैसे दो मोड़ दिखते हैं।"
+      }
     },
     {
       "id": "edition-2026-12-29-electronics-1",
@@ -76,7 +116,17 @@
         "A notebook",
         "A ruler"
       ],
-      "explanation": "India makes laptops and other electronic goods."
+      "explanation": "India makes laptops and other electronic goods.",
+      "hi": {
+        "prompt": "इनमें से कौन सा इलेक्ट्रॉनिक उपकरण है?",
+        "choices": {
+          "A laptop": "लैपटॉप",
+          "A pencil": "पेंसिल",
+          "A notebook": "कॉपी",
+          "A ruler": "स्केल"
+        },
+        "explanation": "भारत में लैपटॉप और दूसरे इलेक्ट्रॉनिक सामान बनते हैं।"
+      }
     },
     {
       "id": "edition-2026-12-29-power-1",
@@ -91,7 +141,17 @@
         "Rain",
         "Sound"
       ],
-      "explanation": "Panels on rooftops can turn light from the Sun into electricity."
+      "explanation": "Panels on rooftops can turn light from the Sun into electricity.",
+      "hi": {
+        "prompt": "सौर पैनल को ऊर्जा किससे मिलती है?",
+        "choices": {
+          "Sunlight": "धूप",
+          "Sand": "रेत",
+          "Rain": "बारिश",
+          "Sound": "आवाज़"
+        },
+        "explanation": "छत पर लगे सौर पैनल धूप से बिजली बना सकते हैं।"
+      }
     },
     {
       "id": "edition-2026-12-28-matsya-1",
@@ -106,7 +166,17 @@
         "In the sky",
         "On a road"
       ],
-      "explanation": "MATSYA is a special craft for exploring deep water."
+      "explanation": "MATSYA is a special craft for exploring deep water.",
+      "hi": {
+        "prompt": "भारत का मत्स्य यान कहाँ चलता है?",
+        "choices": {
+          "Under water": "पानी के नीचे",
+          "On train tracks": "रेल की पटरी पर",
+          "In the sky": "आसमान में",
+          "On a road": "सड़क पर"
+        },
+        "explanation": "मत्स्य गहरे पानी की खोजबीन करने वाला खास यान है।"
+      }
     },
     {
       "id": "edition-2026-12-28-water-1",
@@ -121,7 +191,17 @@
         "Wind",
         "Sunlight"
       ],
-      "explanation": "India gives special awards for looking after water."
+      "explanation": "India gives special awards for looking after water.",
+      "hi": {
+        "prompt": "टपकता नल बंद करने से क्या बचता है?",
+        "choices": {
+          "Water": "पानी",
+          "Sand": "रेत",
+          "Wind": "हवा",
+          "Sunlight": "धूप"
+        },
+        "explanation": "भारत में पानी बचाने के काम के लिए खास पुरस्कार मिलते हैं।"
+      }
     },
     {
       "id": "edition-2026-12-28-webb-1",
@@ -136,7 +216,17 @@
         "Mountains",
         "Fish"
       ],
-      "explanation": "A space telescope took a picture of this group of stars."
+      "explanation": "A space telescope took a picture of this group of stars.",
+      "hi": {
+        "prompt": "एनजीसी 602 नाम के समूह में क्या एक साथ चमकते हैं?",
+        "choices": {
+          "Stars": "तारे",
+          "Bicycles": "साइकिलें",
+          "Mountains": "पहाड़",
+          "Fish": "मछलियाँ"
+        },
+        "explanation": "अंतरिक्ष में लगी एक दूरबीन ने इन तारों की तस्वीर ली।"
+      }
     },
     {
       "id": "edition-2026-12-28-weather-1",
@@ -151,7 +241,17 @@
         "Ruler alone",
         "Compass"
       ],
-      "explanation": "A rain gauge catches rain. India added more of these tools in 2026."
+      "explanation": "A rain gauge catches rain. India added more of these tools in 2026.",
+      "hi": {
+        "prompt": "बारिश का पानी इकट्ठा करके उसे किससे मापते हैं?",
+        "choices": {
+          "Rain gauge": "वर्षामापी",
+          "Clock": "घड़ी",
+          "Ruler alone": "सिर्फ़ स्केल",
+          "Compass": "दिशासूचक यंत्र"
+        },
+        "explanation": "वर्षामापी में बारिश का पानी जमा होता है। भारत ने 2026 में और वर्षामापी लगाए।"
+      }
     },
     {
       "id": "edition-2026-12-28-artemis-1",
@@ -166,7 +266,17 @@
         "A bicycle",
         "A kite"
       ],
-      "explanation": "A special slow vehicle carried the rocket for a test."
+      "explanation": "A special slow vehicle carried the rocket for a test.",
+      "hi": {
+        "prompt": "नासा 28 दिसंबर को क्या प्रक्षेपण स्थल की ओर ले गया?",
+        "choices": {
+          "A rocket": "रॉकेट",
+          "A boat": "नाव",
+          "A bicycle": "साइकिल",
+          "A kite": "पतंग"
+        },
+        "explanation": "जाँच के लिए एक खास गाड़ी रॉकेट को धीरे-धीरे ले गई।"
+      }
     },
     {
       "id": "edition-2026-12-28-sarod-1",
@@ -181,7 +291,17 @@
         "A shoe",
         "A spoonful of rice"
       ],
-      "explanation": "A young musician played the sarod and spoke about it at a national event."
+      "explanation": "A young musician played the sarod and spoke about it at a national event.",
+      "hi": {
+        "prompt": "इनमें से किसे बजाकर संगीत सुनाते हैं?",
+        "choices": {
+          "A sarod": "सरोद",
+          "A textbook": "पाठ्यपुस्तक",
+          "A shoe": "जूता",
+          "A spoonful of rice": "एक चम्मच चावल"
+        },
+        "explanation": "एक युवा संगीतकार ने सरोद बजाया और एक राष्ट्रीय कार्यक्रम में इसके बारे में बताया।"
+      }
     },
     {
       "id": "edition-2026-12-28-womens-rapid-1",
@@ -196,7 +316,17 @@
         "Shuttlecocks",
         "Bats"
       ],
-      "explanation": "Lei Tingjie won a world chess title in December."
+      "explanation": "Lei Tingjie won a world chess title in December.",
+      "hi": {
+        "prompt": "शतरंज खेलते समय खिलाड़ी क्या चलाते हैं?",
+        "choices": {
+          "Pieces": "मोहरे",
+          "Wheels": "पहिए",
+          "Shuttlecocks": "शटलकॉक",
+          "Bats": "बल्ले"
+        },
+        "explanation": "दिसंबर में लेई तिंगजिए ने शतरंज का विश्व खिताब जीता।"
+      }
     },
     {
       "id": "edition-2026-12-28-polar-1",
@@ -211,7 +341,17 @@
         "The Thar Desert",
         "Mumbai"
       ],
-      "explanation": "Indian scientists travel to Antarctica to study the icy continent."
+      "explanation": "Indian scientists travel to Antarctica to study the icy continent.",
+      "hi": {
+        "prompt": "कौन सी जगह बर्फ़ की बहुत बड़ी चादर से ढकी है?",
+        "choices": {
+          "Antarctica": "अंटार्कटिका",
+          "The Sahara": "सहारा",
+          "The Thar Desert": "थार का रेगिस्तान",
+          "Mumbai": "मुंबई"
+        },
+        "explanation": "भारत के वैज्ञानिक इस बर्फ़ीले महाद्वीप का अध्ययन करने वहाँ जाते हैं।"
+      }
     },
     {
       "id": "edition-2026-12-28-coast-1",
@@ -226,7 +366,17 @@
         "An inland desert",
         "A hilltop fort"
       ],
-      "explanation": "India has a new service that tells coastal villages about possible flooding."
+      "explanation": "India has a new service that tells coastal villages about possible flooding.",
+      "hi": {
+        "prompt": "इनमें से कौन सी जगह समुद्र से बिल्कुल सटी होती है?",
+        "choices": {
+          "A beach": "समुद्र तट",
+          "A mountain top": "पहाड़ की चोटी",
+          "An inland desert": "समुद्र से दूर रेगिस्तान",
+          "A hilltop fort": "पहाड़ी किला"
+        },
+        "explanation": "भारत की एक नई सेवा तटीय गाँवों को बाढ़ की आशंका बताती है।"
+      }
     },
     {
       "id": "edition-2026-12-27-cricket-1",
@@ -241,7 +391,17 @@
         "Cycling",
         "Tennis"
       ],
-      "explanation": "India played Sri Lanka in a cricket match in Pune."
+      "explanation": "India played Sri Lanka in a cricket match in Pune.",
+      "hi": {
+        "prompt": "किस खेल में बल्ले, गेंद और विकेट का इस्तेमाल होता है?",
+        "choices": {
+          "Cricket": "क्रिकेट",
+          "Swimming": "तैराकी",
+          "Cycling": "साइकिल दौड़",
+          "Tennis": "टेनिस"
+        },
+        "explanation": "पुणे में भारत और श्रीलंका के बीच क्रिकेट मैच हुआ।"
+      }
     },
     {
       "id": "edition-2026-12-27-crops-1",
@@ -256,7 +416,17 @@
         "A marble",
         "A coin"
       ],
-      "explanation": "Indian researchers test new varieties of seeds to help farmers."
+      "explanation": "Indian researchers test new varieties of seeds to help farmers.",
+      "hi": {
+        "prompt": "इनमें से किससे नया पौधा उग सकता है?",
+        "choices": {
+          "A seed": "बीज",
+          "A pebble": "कंकड़",
+          "A marble": "कंचा",
+          "A coin": "सिक्का"
+        },
+        "explanation": "भारतीय वैज्ञानिक किसानों की मदद के लिए नई किस्मों के बीज परखते हैं।"
+      }
     },
     {
       "id": "edition-2026-12-25-sun-1",
@@ -271,7 +441,17 @@
         "Polaris",
         "Vega"
       ],
-      "explanation": "Our Sun is a star. Aditya-L1 observes it from space."
+      "explanation": "Our Sun is a star. Aditya-L1 observes it from space.",
+      "hi": {
+        "prompt": "भारत का आदित्य-एल1 किस तारे को देखता है?",
+        "choices": {
+          "The Sun": "सूर्य",
+          "Sirius": "सिरियस",
+          "Polaris": "ध्रुव तारा",
+          "Vega": "वेगा"
+        },
+        "explanation": "सूर्य भी एक तारा है। आदित्य-एल1 अंतरिक्ष से इसे देखता है।"
+      }
     },
     {
       "id": "edition-2026-12-25-moon-1",
@@ -286,7 +466,17 @@
         "A forest",
         "The Sun"
       ],
-      "explanation": "Vikram made a small hop on the Moon to help scientists learn more."
+      "explanation": "Vikram made a small hop on the Moon to help scientists learn more.",
+      "hi": {
+        "prompt": "विक्रम लैंडर ने कहाँ छलाँग लगाई?",
+        "choices": {
+          "The Moon": "चाँद पर",
+          "A lake": "झील में",
+          "A forest": "जंगल में",
+          "The Sun": "सूर्य पर"
+        },
+        "explanation": "विक्रम की छोटी सी छलाँग से वैज्ञानिकों को चाँद के बारे में और जानकारी मिली।"
+      }
     },
     {
       "id": "edition-2026-12-25-parachute-1",
@@ -301,7 +491,17 @@
         "A whistle",
         "A wheel"
       ],
-      "explanation": "India tested a new parachute design in December."
+      "explanation": "India tested a new parachute design in December.",
+      "hi": {
+        "prompt": "हवा में नीचे गिरने की रफ़्तार घटाने के लिए क्या बड़ी छतरी की तरह खुलता है?",
+        "choices": {
+          "A parachute": "पैराशूट",
+          "A hammer": "हथौड़ा",
+          "A whistle": "सीटी",
+          "A wheel": "पहिया"
+        },
+        "explanation": "भारत ने दिसंबर में नए तरह के पैराशूट की जाँच की।"
+      }
     },
     {
       "id": "edition-2026-12-29-rapid-2",
@@ -316,7 +516,17 @@
         "Badminton",
         "Squash"
       ],
-      "explanation": "Pranav won the World Rapid title. In rapid chess, players have less thinking time than in a classical game."
+      "explanation": "Pranav won the World Rapid title. In rapid chess, players have less thinking time than in a classical game.",
+      "hi": {
+        "prompt": "इस दिसंबर भारत के प्रणव वी किस खेल में विश्व विजेता बने?",
+        "choices": {
+          "Chess": "शतरंज",
+          "Table tennis": "टेबल टेनिस",
+          "Badminton": "बैडमिंटन",
+          "Squash": "स्क्वैश"
+        },
+        "explanation": "प्रणव ने विश्व रैपिड शतरंज खिताब जीता। रैपिड शतरंज में चाल सोचने के लिए क्लासिकल शतरंज से कम समय मिलता है।"
+      }
     },
     {
       "id": "edition-2026-12-29-uranus-2",
@@ -331,7 +541,17 @@
         "Venus",
         "Mercury"
       ],
-      "explanation": "The image shows nine moons. That is only part of the planet’s family of moons."
+      "explanation": "The image shows nine moons. That is only part of the planet’s family of moons.",
+      "hi": {
+        "prompt": "नासा की 29 दिसंबर की तस्वीर में किस ग्रह के छल्ले और नौ चाँद दिखते हैं?",
+        "choices": {
+          "Uranus": "अरुण",
+          "Mars": "मंगल",
+          "Venus": "शुक्र",
+          "Mercury": "बुध"
+        },
+        "explanation": "तस्वीर में नौ चाँद दिखते हैं। अरुण के और भी चाँद हैं।"
+      }
     },
     {
       "id": "edition-2026-12-29-jaipur-2",
@@ -346,7 +566,17 @@
         "Bhopal",
         "Patna"
       ],
-      "explanation": "The laboratory helps makers check whether their paint meets quality standards."
+      "explanation": "The laboratory helps makers check whether their paint meets quality standards.",
+      "hi": {
+        "prompt": "पेंट की जाँच के लिए राष्ट्रीय परीक्षण शाला की नई प्रयोगशाला किस शहर में है?",
+        "choices": {
+          "Jaipur": "जयपुर",
+          "Kochi": "कोच्चि",
+          "Bhopal": "भोपाल",
+          "Patna": "पटना"
+        },
+        "explanation": "यहाँ निर्माता जाँच सकते हैं कि उनका पेंट गुणवत्ता के तय मानकों पर खरा उतरता है या नहीं।"
+      }
     },
     {
       "id": "edition-2026-12-29-countdown-2",
@@ -361,7 +591,17 @@
         "Egypt",
         "Japan"
       ],
-      "explanation": "In the picture, the edge of an Icelandic ice cap curves like a giant 3."
+      "explanation": "In the picture, the edge of an Icelandic ice cap curves like a giant 3.",
+      "hi": {
+        "prompt": "नासा की उलटी गिनती वाली तस्वीर में किस देश की बर्फ़ की चादर 3 जैसी दिखती है?",
+        "choices": {
+          "Iceland": "आइसलैंड",
+          "India": "भारत",
+          "Egypt": "मिस्र",
+          "Japan": "जापान"
+        },
+        "explanation": "आइसलैंड में बर्फ़ की चादर का किनारा एक बड़े से 3 की तरह मुड़ा हुआ दिखता है।"
+      }
     },
     {
       "id": "edition-2026-12-29-electronics-2",
@@ -376,7 +616,17 @@
         "Rainfall",
         "Savings"
       ],
-      "explanation": "India sells electronic goods abroad. They count as exports from India."
+      "explanation": "India sells electronic goods abroad. They count as exports from India.",
+      "hi": {
+        "prompt": "जब भारत अपने बने मोबाइल फ़ोन जैसे सामान दूसरे देशों को बेचता है, तो इसे क्या कहते हैं?",
+        "choices": {
+          "Exports": "निर्यात",
+          "Imports": "आयात",
+          "Rainfall": "वर्षा",
+          "Savings": "बचत"
+        },
+        "explanation": "भारत विदेशों में इलेक्ट्रॉनिक सामान बेचता है। यह सामान भारत के निर्यात में गिना जाता है।"
+      }
     },
     {
       "id": "edition-2026-12-29-power-2",
@@ -391,7 +641,17 @@
         "A wind sock",
         "A water tank"
       ],
-      "explanation": "India’s rooftop solar programme helps homes make electricity using sunlight."
+      "explanation": "India’s rooftop solar programme helps homes make electricity using sunlight.",
+      "hi": {
+        "prompt": "सूरज की रोशनी से बिजली बनाने के लिए घर की छत पर क्या लगाया जा सकता है?",
+        "choices": {
+          "Solar panels": "सौर पैनल",
+          "A rain gauge": "वर्षामापी",
+          "A wind sock": "हवा की दिशा दिखाने वाली थैली",
+          "A water tank": "पानी की टंकी"
+        },
+        "explanation": "भारत की रूफ़टॉप सोलर योजना घरों में धूप से बिजली बनाने में मदद करती है।"
+      }
     },
     {
       "id": "edition-2026-12-28-matsya-2",
@@ -406,7 +666,17 @@
         "Baffin Bay",
         "Bay of Biscay"
       ],
-      "explanation": "The craft went down 504 metres. No people were on board during this test."
+      "explanation": "The craft went down 504 metres. No people were on board during this test.",
+      "hi": {
+        "prompt": "भारत ने मत्स्य यान को जाँच के लिए किस खाड़ी में 504 मीटर गहराई तक भेजा?",
+        "choices": {
+          "Bay of Bengal": "बंगाल की खाड़ी",
+          "Hudson Bay": "हडसन की खाड़ी",
+          "Baffin Bay": "बैफ़िन की खाड़ी",
+          "Bay of Biscay": "बिस्के की खाड़ी"
+        },
+        "explanation": "यान पानी में 504 मीटर नीचे गया। इस जाँच के दौरान उसके अंदर कोई व्यक्ति नहीं था।"
+      }
     },
     {
       "id": "edition-2026-12-28-water-2",
@@ -421,7 +691,17 @@
         "Jaipur",
         "Lucknow"
       ],
-      "explanation": "The ceremony celebrated work to conserve water."
+      "explanation": "The ceremony celebrated work to conserve water.",
+      "hi": {
+        "prompt": "राष्ट्रपति ने 28 दिसंबर को भारत के राष्ट्रीय जल पुरस्कार कहाँ दिए?",
+        "choices": {
+          "New Delhi": "नई दिल्ली",
+          "Pune": "पुणे",
+          "Jaipur": "जयपुर",
+          "Lucknow": "लखनऊ"
+        },
+        "explanation": "समारोह में पानी बचाने के लिए किए गए काम को सम्मान मिला।"
+      }
     },
     {
       "id": "edition-2026-12-28-webb-2",
@@ -436,7 +716,17 @@
         "A river",
         "A deep sea fish"
       ],
-      "explanation": "A group of stars like this is called a star cluster."
+      "explanation": "A group of stars like this is called a star cluster.",
+      "hi": {
+        "prompt": "नासा की दिसंबर की तस्वीर में दिखने वाला एनजीसी 602 क्या है?",
+        "choices": {
+          "A group of stars": "तारों का समूह",
+          "A volcano": "एक ज्वालामुखी",
+          "A river": "एक नदी",
+          "A deep sea fish": "गहरे समुद्र की मछली"
+        },
+        "explanation": "ऐसे समूह को तारागुच्छ भी कहते हैं।"
+      }
     },
     {
       "id": "edition-2026-12-28-weather-2",
@@ -451,7 +741,17 @@
         "Chess pieces",
         "Books"
       ],
-      "explanation": "Weather radar helps people watch rain move. India reported 54 Doppler weather radars."
+      "explanation": "Weather radar helps people watch rain move. India reported 54 Doppler weather radars.",
+      "hi": {
+        "prompt": "मौसम का रडार किसकी चाल पर नज़र रखने में मदद करता है?",
+        "choices": {
+          "Rain clouds": "बारिश वाले बादल",
+          "School buses": "स्कूल बसें",
+          "Chess pieces": "शतरंज के मोहरे",
+          "Books": "किताबें"
+        },
+        "explanation": "रडार बताता है कि बारिश किस ओर बढ़ रही है। भारत ने मौसम की जानकारी देने वाले 54 डॉप्लर रडार की सूचना दी।"
+      }
     },
     {
       "id": "edition-2026-12-28-artemis-2",
@@ -466,7 +766,17 @@
         "Ohio",
         "Hawaii"
       ],
-      "explanation": "The team moved part of the rocket towards a launch pad in Florida."
+      "explanation": "The team moved part of the rocket towards a launch pad in Florida.",
+      "hi": {
+        "prompt": "नासा के आर्टेमिस 3 रॉकेट की जाँच के लिए चुना गया केनेडी अंतरिक्ष केंद्र अमेरिका के किस राज्य में है?",
+        "choices": {
+          "Florida": "फ़्लोरिडा",
+          "Texas": "टेक्सस",
+          "Ohio": "ओहायो",
+          "Hawaii": "हवाई"
+        },
+        "explanation": "टीम ने रॉकेट के एक हिस्से को फ़्लोरिडा में प्रक्षेपण स्थल की ओर पहुँचाया।"
+      }
     },
     {
       "id": "edition-2026-12-28-sarod-2",
@@ -481,7 +791,17 @@
         "Tabla",
         "Trumpet"
       ],
-      "explanation": "At a meeting with the Prime Minister, the musician described playing 11 ragas on 11 sarods."
+      "explanation": "At a meeting with the Prime Minister, the musician described playing 11 ragas on 11 sarods.",
+      "hi": {
+        "prompt": "एक युवा पुरस्कार विजेता ने 11 राग बजाने के लिए कौन सा वाद्य चुना?",
+        "choices": {
+          "Sarod": "सरोद",
+          "Flute": "बाँसुरी",
+          "Tabla": "तबला",
+          "Trumpet": "तुरही"
+        },
+        "explanation": "प्रधानमंत्री से मुलाकात के दौरान युवा संगीतकार ने 11 सरोदों पर 11 राग बजाने की बात बताई।"
+      }
     },
     {
       "id": "edition-2026-12-28-womens-rapid-2",
@@ -496,7 +816,17 @@
         "Italy",
         "Egypt"
       ],
-      "explanation": "Lei won four games in a row late in the championship."
+      "explanation": "Lei won four games in a row late in the championship.",
+      "hi": {
+        "prompt": "महिला रैपिड शतरंज चैंपियन लेई तिंगजिए किस देश की ओर से खेलती हैं?",
+        "choices": {
+          "China": "चीन",
+          "India": "भारत",
+          "Italy": "इटली",
+          "Egypt": "मिस्र"
+        },
+        "explanation": "प्रतियोगिता के आखिरी दौर में लेई ने लगातार चार बाज़ियाँ जीतीं।"
+      }
     },
     {
       "id": "edition-2026-12-28-polar-2",
@@ -511,7 +841,17 @@
         "Africa",
         "Europe"
       ],
-      "explanation": "Scientists from India also went north to study the Arctic."
+      "explanation": "Scientists from India also went north to study the Arctic.",
+      "hi": {
+        "prompt": "भारत ने अपना 46वाँ वैज्ञानिक दल किस ठंडे महाद्वीप पर भेजा?",
+        "choices": {
+          "Antarctica": "अंटार्कटिका",
+          "Australia": "ऑस्ट्रेलिया",
+          "Africa": "अफ़्रीका",
+          "Europe": "यूरोप"
+        },
+        "explanation": "भारत के वैज्ञानिक आर्कटिक का अध्ययन करने उत्तर की ओर भी गए।"
+      }
     },
     {
       "id": "edition-2026-12-28-coast-2",
@@ -526,7 +866,17 @@
         "Bihar",
         "Punjab"
       ],
-      "explanation": "The service sends forecasts to villages along the Kerala coast."
+      "explanation": "The service sends forecasts to villages along the Kerala coast.",
+      "hi": {
+        "prompt": "भारत की 2026 की समीक्षा के अनुसार किस राज्य के तटीय गाँवों को तीन दिन पहले बाढ़ का अनुमान मिलने लगा?",
+        "choices": {
+          "Kerala": "केरल",
+          "Haryana": "हरियाणा",
+          "Bihar": "बिहार",
+          "Punjab": "पंजाब"
+        },
+        "explanation": "यह सेवा केरल के समुद्री किनारे पर बसे गाँवों को बाढ़ का अनुमान भेजती है।"
+      }
     },
     {
       "id": "edition-2026-12-27-cricket-2",
@@ -541,7 +891,17 @@
         "Australia",
         "Bangladesh"
       ],
-      "explanation": "India won all three games of the series."
+      "explanation": "India won all three games of the series.",
+      "hi": {
+        "prompt": "27 दिसंबर को पुणे में खेले गए आखिरी टी20 क्रिकेट मैच में भारत ने किस टीम को हराया?",
+        "choices": {
+          "Sri Lanka": "श्रीलंका",
+          "England": "इंग्लैंड",
+          "Australia": "ऑस्ट्रेलिया",
+          "Bangladesh": "बांग्लादेश"
+        },
+        "explanation": "भारत ने इस शृंखला के तीनों मैच जीते।"
+      }
     },
     {
       "id": "edition-2026-12-27-crops-2",
@@ -556,7 +916,17 @@
         "Cotton",
         "Tea"
       ],
-      "explanation": "Pigeonpea is also known as arhar or toor. It is used to make dal."
+      "explanation": "Pigeonpea is also known as arhar or toor. It is used to make dal.",
+      "hi": {
+        "prompt": "इनमें से कौन सी दलहन की फसल है जिसका अध्ययन भारतीय कृषि वैज्ञानिक करते हैं?",
+        "choices": {
+          "Pigeonpea": "अरहर",
+          "Sugarcane": "गन्ना",
+          "Cotton": "कपास",
+          "Tea": "चाय"
+        },
+        "explanation": "अरहर को तूर भी कहते हैं। इससे दाल बनती है।"
+      }
     },
     {
       "id": "edition-2026-12-25-sun-2",
@@ -571,7 +941,17 @@
         "Mars",
         "Saturn"
       ],
-      "explanation": "Aditya-L1 spotted tiny flashes of light before larger bursts on the Sun."
+      "explanation": "Aditya-L1 spotted tiny flashes of light before larger bursts on the Sun.",
+      "hi": {
+        "prompt": "भारत का आदित्य-एल1 किसका अध्ययन करता है?",
+        "choices": {
+          "The Sun": "सूर्य",
+          "The Moon": "चंद्रमा",
+          "Mars": "मंगल",
+          "Saturn": "शनि"
+        },
+        "explanation": "आदित्य-एल1 ने सूर्य पर बड़े विस्फोटों से पहले रोशनी की छोटी-छोटी चमक देखीं।"
+      }
     },
     {
       "id": "edition-2026-12-25-moon-2",
@@ -586,7 +966,17 @@
         "Rain clouds",
         "River fish"
       ],
-      "explanation": "The soil at the landing site has different layers."
+      "explanation": "The soil at the landing site has different layers.",
+      "hi": {
+        "prompt": "भारत के विक्रम लैंडर की छलाँग का अध्ययन करके वैज्ञानिकों ने किसके बारे में जाना?",
+        "choices": {
+          "Moon soil": "चाँद की मिट्टी",
+          "Ocean waves": "समुद्र की लहरें",
+          "Rain clouds": "बारिश वाले बादल",
+          "River fish": "नदी की मछलियाँ"
+        },
+        "explanation": "जहाँ विक्रम उतरा था, वहाँ चाँद की मिट्टी में अलग-अलग परतें हैं।"
+      }
     },
     {
       "id": "edition-2026-12-25-parachute-2",
@@ -601,7 +991,17 @@
         "Kerala",
         "Assam"
       ],
-      "explanation": "ISRO tested the main parachute design at Sheopur on 15 December."
+      "explanation": "ISRO tested the main parachute design at Sheopur on 15 December.",
+      "hi": {
+        "prompt": "इसरो ने दिसंबर में जिस श्योपुर में पैराशूट की जाँच की, वह किस राज्य में है?",
+        "choices": {
+          "Madhya Pradesh": "मध्य प्रदेश",
+          "Gujarat": "गुजरात",
+          "Kerala": "केरल",
+          "Assam": "असम"
+        },
+        "explanation": "इसरो ने 15 दिसंबर को श्योपुर में मुख्य पैराशूट की बनावट को परखा।"
+      }
     },
     {
       "id": "edition-2026-12-29-rapid-3",
@@ -616,7 +1016,17 @@
         "Viswanathan Anand",
         "D. Gukesh"
       ],
-      "explanation": "The Prime Minister congratulated Pranav V on 29 December."
+      "explanation": "The Prime Minister congratulated Pranav V on 29 December.",
+      "hi": {
+        "prompt": "भारत के किस खिलाड़ी ने 2026 का विश्व रैपिड शतरंज ओपन खिताब जीता?",
+        "choices": {
+          "Pranav V": "प्रणव वी",
+          "R. Praggnanandhaa": "आर. प्रज्ञानानंद",
+          "Viswanathan Anand": "विश्वनाथन आनंद",
+          "D. Gukesh": "डी. गुकेश"
+        },
+        "explanation": "प्रधानमंत्री ने 29 दिसंबर को प्रणव वी को बधाई दी।"
+      }
     },
     {
       "id": "edition-2026-12-29-uranus-3",
@@ -631,7 +1041,17 @@
         "Chandra",
         "Hubble"
       ],
-      "explanation": "Webb showed rings and moons in light that our eyes cannot see."
+      "explanation": "Webb showed rings and moons in light that our eyes cannot see.",
+      "hi": {
+        "prompt": "नासा ने 29 दिसंबर को अरुण ग्रह की जो तस्वीर दिखाई, वह किस दूरबीन ने ली थी?",
+        "choices": {
+          "James Webb": "जेम्स वेब",
+          "Kepler": "केपलर",
+          "Chandra": "चंद्रा",
+          "Hubble": "हबल"
+        },
+        "explanation": "वेब ने ऐसी रोशनी में छल्ले और चाँद दिखाए जिसे हमारी आँखें नहीं देख सकतीं।"
+      }
     },
     {
       "id": "edition-2026-12-29-jaipur-3",
@@ -646,7 +1066,17 @@
         "Paper",
         "Cooking oil"
       ],
-      "explanation": "Paint can protect bridges as well as make buildings colourful."
+      "explanation": "Paint can protect bridges as well as make buildings colourful.",
+      "hi": {
+        "prompt": "जयपुर की राष्ट्रीय परीक्षण शाला की नई प्रयोगशाला किस उत्पाद की जाँच करती है?",
+        "choices": {
+          "Paint": "पेंट",
+          "Rice": "चावल",
+          "Paper": "कागज़",
+          "Cooking oil": "खाना पकाने का तेल"
+        },
+        "explanation": "पेंट इमारतों में रंग भरने के साथ पुलों की सतह को भी बचाता है।"
+      }
     },
     {
       "id": "edition-2026-12-29-countdown-3",
@@ -661,7 +1091,17 @@
         "A rice field",
         "A sand dune"
       ],
-      "explanation": "Lava from an eruption cooled near the ice. The satellite image shows the contrast."
+      "explanation": "Lava from an eruption cooled near the ice. The satellite image shows the contrast.",
+      "hi": {
+        "prompt": "नासा की आइसलैंड वाली तस्वीर में 3 जैसी बर्फ़ की चादर के पास क्या है?",
+        "choices": {
+          "A lava field": "लावा का मैदान",
+          "A coral reef": "मूंगे की चट्टान",
+          "A rice field": "धान का खेत",
+          "A sand dune": "रेत का टीला"
+        },
+        "explanation": "ज्वालामुखी का लावा बर्फ़ के पास ठंडा हुआ। उपग्रह की तस्वीर में दोनों का अंतर साफ़ दिखता है।"
+      }
     },
     {
       "id": "edition-2026-12-29-electronics-3",
@@ -676,7 +1116,17 @@
         "Tea leaves",
         "Handmade paper"
       ],
-      "explanation": "The government reported about ₹4.24 lakh crore in electronic exports that year."
+      "explanation": "The government reported about ₹4.24 lakh crore in electronic exports that year.",
+      "hi": {
+        "prompt": "29 दिसंबर की सूचना के अनुसार 2025–26 में भारत से किन वस्तुओं का निर्यात ₹4 लाख करोड़ से अधिक रहा?",
+        "choices": {
+          "Electronic goods": "इलेक्ट्रॉनिक सामान",
+          "Fresh flowers": "ताज़े फूल",
+          "Tea leaves": "चाय की पत्तियाँ",
+          "Handmade paper": "हस्तनिर्मित कागज़"
+        },
+        "explanation": "सरकार के अनुसार उस साल इलेक्ट्रॉनिक सामान का निर्यात लगभग ₹4.24 लाख करोड़ था।"
+      }
     },
     {
       "id": "edition-2026-12-29-power-3",
@@ -691,7 +1141,17 @@
         "Litres",
         "Degrees Celsius"
       ],
-      "explanation": "A gigawatt measures power. One gigawatt is a billion watts."
+      "explanation": "A gigawatt measures power. One gigawatt is a billion watts.",
+      "hi": {
+        "prompt": "दिसंबर की ऊर्जा समीक्षा में भारत की कुल स्थापित बिजली क्षमता 569.35 किस इकाई में दी गई थी?",
+        "choices": {
+          "Gigawatts": "गीगावाट",
+          "Kilometres": "किलोमीटर",
+          "Litres": "लीटर",
+          "Degrees Celsius": "डिग्री सेल्सियस"
+        },
+        "explanation": "गीगावाट शक्ति की इकाई है। एक गीगावाट में एक अरब वाट होते हैं।"
+      }
     },
     {
       "id": "edition-2026-12-28-matsya-3",
@@ -706,7 +1166,17 @@
         "1,504 metres",
         "5,040 metres"
       ],
-      "explanation": "The trial took the submersible just over half a kilometre below the surface."
+      "explanation": "The trial took the submersible just over half a kilometre below the surface.",
+      "hi": {
+        "prompt": "दिसंबर में दी गई जानकारी के अनुसार खुले समुद्र में बिना चालक के परीक्षण में मत्स्य कितनी गहराई तक गया?",
+        "choices": {
+          "504 metres": "504 मीटर",
+          "54 metres": "54 मीटर",
+          "1,504 metres": "1,504 मीटर",
+          "5,040 metres": "5,040 मीटर"
+        },
+        "explanation": "यह पनडुब्बी यान समुद्र की सतह से आधे किलोमीटर से थोड़ा अधिक नीचे गया।"
+      }
     },
     {
       "id": "edition-2026-12-28-water-3",
@@ -721,7 +1191,17 @@
         "Mary Kom",
         "P. V. Sindhu"
       ],
-      "explanation": "India’s President presented the awards in New Delhi."
+      "explanation": "India’s President presented the awards in New Delhi.",
+      "hi": {
+        "prompt": "भारत के सातवें राष्ट्रीय जल पुरस्कार किसने दिए?",
+        "choices": {
+          "Droupadi Murmu": "द्रौपदी मुर्मु",
+          "Narendra Modi": "नरेंद्र मोदी",
+          "Mary Kom": "मैरी कॉम",
+          "P. V. Sindhu": "पी. वी. सिंधु"
+        },
+        "explanation": "भारत की राष्ट्रपति ने नई दिल्ली में ये पुरस्कार दिए।"
+      }
     },
     {
       "id": "edition-2026-12-28-webb-3",
@@ -736,7 +1216,17 @@
         "Andromeda Galaxy",
         "Whirlpool Galaxy"
       ],
-      "explanation": "Webb photographed this cluster in one of the Milky Way’s neighbouring galaxies."
+      "explanation": "Webb photographed this cluster in one of the Milky Way’s neighbouring galaxies.",
+      "hi": {
+        "prompt": "वेब की नई तस्वीर का तारागुच्छ एनजीसी 602 किस आकाशगंगा में है?",
+        "choices": {
+          "Small Magellanic Cloud": "छोटा मैगेलैनिक बादल",
+          "Milky Way": "मंदाकिनी",
+          "Andromeda Galaxy": "एंड्रोमेडा आकाशगंगा",
+          "Whirlpool Galaxy": "व्हर्लपूल आकाशगंगा"
+        },
+        "explanation": "वेब ने हमारी मंदाकिनी की एक पड़ोसी आकाशगंगा में इस तारागुच्छ की तस्वीर ली।"
+      }
     },
     {
       "id": "edition-2026-12-28-weather-3",
@@ -751,7 +1241,17 @@
         "9",
         "11"
       ],
-      "explanation": "The increase is 54 minus 47. More radars help scientists track storms."
+      "explanation": "The increase is 54 minus 47. More radars help scientists track storms.",
+      "hi": {
+        "prompt": "भारत में मौसम रडारों की संख्या 47 से 54 हुई। कितने नए रडार जुड़े?",
+        "choices": {
+          "7": "7",
+          "5": "5",
+          "9": "9",
+          "11": "11"
+        },
+        "explanation": "54 − 47 = 7। अधिक रडार होने से वैज्ञानिकों को तूफ़ानों पर नज़र रखने में मदद मिलती है।"
+      }
     },
     {
       "id": "edition-2026-12-28-artemis-3",
@@ -766,7 +1266,17 @@
         "A cargo plane",
         "A submarine"
       ],
-      "explanation": "The crawler moves slowly with the rocket standing on its mobile platform."
+      "explanation": "The crawler moves slowly with the rocket standing on its mobile platform.",
+      "hi": {
+        "prompt": "दिसंबर में आर्टेमिस 3 के परीक्षण रॉकेट को प्रक्षेपण स्थल तक क्या ले गया?",
+        "choices": {
+          "A crawler-transporter": "क्रॉलर-ट्रांसपोर्टर",
+          "A helicopter": "हेलीकॉप्टर",
+          "A cargo plane": "मालवाहक विमान",
+          "A submarine": "पनडुब्बी"
+        },
+        "explanation": "रॉकेट एक चलते मंच पर खड़ा रहता है और क्रॉलर उसे धीरे-धीरे ले जाता है।"
+      }
     },
     {
       "id": "edition-2026-12-28-sarod-3",
@@ -781,7 +1291,17 @@
         "15",
         "21"
       ],
-      "explanation": "He used a different sarod for each raga in his record attempt."
+      "explanation": "He used a different sarod for each raga in his record attempt.",
+      "hi": {
+        "prompt": "युवा सरोद वादक ने प्रधानमंत्री को कितने राग बजाने के बारे में बताया?",
+        "choices": {
+          "11": "11",
+          "7": "7",
+          "15": "15",
+          "21": "21"
+        },
+        "explanation": "रिकॉर्ड बनाने के प्रयास में उन्होंने हर राग के लिए अलग सरोद बजाया।"
+      }
     },
     {
       "id": "edition-2026-12-28-womens-rapid-3",
@@ -796,7 +1316,17 @@
         "Kateryna Lagno",
         "Mariya Muzychuk"
       ],
-      "explanation": "The Chinese player finished strongly to win the title."
+      "explanation": "The Chinese player finished strongly to win the title.",
+      "hi": {
+        "prompt": "वर्ष 2026 में महिला विश्व रैपिड शतरंज खिताब किसने जीता?",
+        "choices": {
+          "Lei Tingjie": "लेई तिंगजिए",
+          "Tan Zhongyi": "तान झोंगयी",
+          "Kateryna Lagno": "कतेरीना लाग्नो",
+          "Mariya Muzychuk": "मारिया मुज़ीचुक"
+        },
+        "explanation": "चीन की खिलाड़ी ने अंतिम दौर में शानदार प्रदर्शन करके खिताब जीता।"
+      }
     },
     {
       "id": "edition-2026-12-28-polar-3",
@@ -811,7 +1341,17 @@
         "Alps",
         "Rockies"
       ],
-      "explanation": "The expedition studied these glaciers in the Indian Himalayas."
+      "explanation": "The expedition studied these glaciers in the Indian Himalayas.",
+      "hi": {
+        "prompt": "भारत के 2026 के अभियान में अध्ययन किए गए गंगोत्री और सतोपंथ हिमनद किस पर्वत शृंखला में हैं?",
+        "choices": {
+          "Himalayas": "हिमालय",
+          "Andes": "एंडीज़",
+          "Alps": "आल्प्स",
+          "Rockies": "रॉकी पर्वत"
+        },
+        "explanation": "दल ने भारतीय हिमालय में इन हिमनदों का अध्ययन किया।"
+      }
     },
     {
       "id": "edition-2026-12-28-coast-3",
@@ -826,7 +1366,17 @@
         "One year",
         "One hour"
       ],
-      "explanation": "It gives village-level forecasts in three languages."
+      "explanation": "It gives village-level forecasts in three languages.",
+      "hi": {
+        "prompt": "नई सिवास सेवा केरल में तटीय बाढ़ का अनुमान कितने समय पहले देती है?",
+        "choices": {
+          "Three days": "तीन दिन",
+          "Three months": "तीन महीने",
+          "One year": "एक साल",
+          "One hour": "एक घंटा"
+        },
+        "explanation": "इसमें गाँव के स्तर का पूर्वानुमान तीन भाषाओं में मिलता है।"
+      }
     },
     {
       "id": "edition-2026-12-27-cricket-3",
@@ -841,7 +1391,17 @@
         "27",
         "37"
       ],
-      "explanation": "India defended a total of 259 to complete a 3–0 series win."
+      "explanation": "India defended a total of 259 to complete a 3–0 series win.",
+      "hi": {
+        "prompt": "पुणे के अंतिम टी20 अंतरराष्ट्रीय मैच में भारत ने श्रीलंका को कितने रन से हराया?",
+        "choices": {
+          "17": "17",
+          "7": "7",
+          "27": "27",
+          "37": "37"
+        },
+        "explanation": "भारत ने 259 रन के अपने स्कोर का बचाव करके शृंखला 3–0 से जीती।"
+      }
     },
     {
       "id": "edition-2026-12-27-crops-3",
@@ -856,7 +1416,17 @@
         "61",
         "64"
       ],
-      "explanation": "The Indian Council of Agricultural Research reported both groups in its year-end review."
+      "explanation": "The Indian Council of Agricultural Research reported both groups in its year-end review.",
+      "hi": {
+        "prompt": "भारतीय वैज्ञानिकों ने 2026 में दलहन की 31 और तिलहन की 32 किस्में विकसित कीं। कुल कितनी किस्में हुईं?",
+        "choices": {
+          "63": "63",
+          "53": "53",
+          "61": "61",
+          "64": "64"
+        },
+        "explanation": "31 + 32 = 63। भारतीय कृषि अनुसंधान परिषद ने साल की समीक्षा में दोनों के आँकड़े दिए।"
+      }
     },
     {
       "id": "edition-2026-12-25-sun-3",
@@ -871,7 +1441,17 @@
         "Dust storms on Mars",
         "Rings around Earth"
       ],
-      "explanation": "The short brightenings appeared before major bursts of energy from the Sun."
+      "explanation": "The short brightenings appeared before major bursts of energy from the Sun.",
+      "hi": {
+        "prompt": "इसरो की दिसंबर की समीक्षा के अनुसार कुछ शक्तिशाली सौर ज्वालाओं से पहले आदित्य-एल1 ने क्या देखा?",
+        "choices": {
+          "Brief flashes of light": "रोशनी की क्षणिक चमक",
+          "New moons": "नए चाँद",
+          "Dust storms on Mars": "मंगल पर धूल के तूफ़ान",
+          "Rings around Earth": "पृथ्वी के चारों ओर छल्ले"
+        },
+        "explanation": "सूर्य से बड़ी मात्रा में ऊर्जा निकलने से पहले थोड़ी देर के लिए चमक बढ़ी।"
+      }
     },
     {
       "id": "edition-2026-12-25-moon-3",
@@ -886,7 +1466,17 @@
         "Mangalyaan",
         "AstroSat"
       ],
-      "explanation": "ISRO’s review explains what the hop revealed about the ground on the Moon."
+      "explanation": "ISRO’s review explains what the hop revealed about the ground on the Moon.",
+      "hi": {
+        "prompt": "शिव शक्ति स्थल पर छलाँग लगाने वाला विक्रम लैंडर किस भारतीय मिशन का हिस्सा था?",
+        "choices": {
+          "Chandrayaan-3": "चंद्रयान-3",
+          "Aditya-L1": "आदित्य-एल1",
+          "Mangalyaan": "मंगलयान",
+          "AstroSat": "एस्ट्रोसैट"
+        },
+        "explanation": "इसरो की समीक्षा में बताया गया कि इस छलाँग से चाँद की सतह के बारे में क्या पता चला।"
+      }
     },
     {
       "id": "edition-2026-12-25-parachute-3",
@@ -901,7 +1491,17 @@
         "A weather radar",
         "A deep-sea camera"
       ],
-      "explanation": "The design slows the opening of the parachute in stages."
+      "explanation": "The design slows the opening of the parachute in stages.",
+      "hi": {
+        "prompt": "इसरो ने 15 दिसंबर 2026 को श्योपुर में किसका परीक्षण किया?",
+        "choices": {
+          "A new main parachute": "नया मुख्य पैराशूट",
+          "A lunar rover": "चंद्र रोवर",
+          "A weather radar": "मौसम रडार",
+          "A deep-sea camera": "गहरे समुद्र का कैमरा"
+        },
+        "explanation": "इस बनावट में पैराशूट धीरे-धीरे कई चरणों में खुलता है।"
+      }
     },
     {
       "id": "edition-2026-12-29-rapid-4",
@@ -916,7 +1516,17 @@
         "Classical",
         "Correspondence"
       ],
-      "explanation": "The title was the FIDE World Rapid Championship. Each time format has its own competition."
+      "explanation": "The title was the FIDE World Rapid Championship. Each time format has its own competition.",
+      "hi": {
+        "prompt": "दिसंबर 2026 में प्रणव वी ने शतरंज के किस प्रारूप में विश्व खिताब जीता?",
+        "choices": {
+          "Rapid": "रैपिड",
+          "Blitz": "ब्लिट्ज़",
+          "Classical": "क्लासिकल",
+          "Correspondence": "पत्राचार"
+        },
+        "explanation": "यह फ़िडे की विश्व रैपिड चैंपियनशिप थी। अलग-अलग समय सीमाओं की अलग प्रतियोगिताएँ होती हैं।"
+      }
     },
     {
       "id": "edition-2026-12-29-uranus-4",
@@ -931,7 +1541,17 @@
         "X-rays",
         "Gamma rays"
       ],
-      "explanation": "The James Webb Space Telescope used infrared light to show the planet and nine moons."
+      "explanation": "The James Webb Space Telescope used infrared light to show the planet and nine moons.",
+      "hi": {
+        "prompt": "नासा की 29 दिसंबर की तस्वीर में अरुण के छल्ले किस प्रकाश से दिखाई दिए?",
+        "choices": {
+          "Infrared": "अवरक्त",
+          "Ultraviolet": "पराबैंगनी",
+          "X-rays": "एक्स-किरणें",
+          "Gamma rays": "गामा किरणें"
+        },
+        "explanation": "जेम्स वेब अंतरिक्ष दूरबीन ने अवरक्त प्रकाश में ग्रह और उसके नौ चाँद दिखाए।"
+      }
     },
     {
       "id": "edition-2026-12-29-jaipur-4",
@@ -946,7 +1566,17 @@
         "Germination",
         "Pollination"
       ],
-      "explanation": "The Jaipur laboratory announcement explains how protective coatings slow damage from weather."
+      "explanation": "The Jaipur laboratory announcement explains how protective coatings slow damage from weather.",
+      "hi": {
+        "prompt": "लोहे के पुलों पर सुरक्षात्मक परत किससे बचाती है?",
+        "choices": {
+          "Corrosion": "संक्षारण",
+          "Evaporation": "वाष्पीकरण",
+          "Germination": "अंकुरण",
+          "Pollination": "परागण"
+        },
+        "explanation": "जयपुर की प्रयोगशाला की घोषणा के अनुसार ये परतें मौसम से होने वाले नुकसान की गति घटाती हैं।"
+      }
     },
     {
       "id": "edition-2026-12-29-countdown-4",
@@ -961,7 +1591,17 @@
         "Cartosat-3",
         "Terra"
       ],
-      "explanation": "The scene was taken in April 2015. Its place in the countdown came years later."
+      "explanation": "The scene was taken in April 2015. Its place in the countdown came years later.",
+      "hi": {
+        "prompt": "नासा ने 2027 की उलटी गिनती में आइसलैंड की जिस तस्वीर का फिर उपयोग किया, वह किस उपग्रह ने ली थी?",
+        "choices": {
+          "Landsat 8": "लैंडसैट 8",
+          "Sentinel-2": "सेंटिनल-2",
+          "Cartosat-3": "कार्टोसैट-3",
+          "Terra": "टेरा"
+        },
+        "explanation": "तस्वीर अप्रैल 2015 की है। उलटी गिनती में इसे वर्षों बाद शामिल किया गया।"
+      }
     },
     {
       "id": "edition-2026-12-29-electronics-4",
@@ -976,7 +1616,17 @@
         "₹2.41 lakh crore",
         "₹1.90 lakh crore"
       ],
-      "explanation": "The reported value was ₹4,24,086 crore. The other figures refer to earlier years."
+      "explanation": "The reported value was ₹4,24,086 crore. The other figures refer to earlier years.",
+      "hi": {
+        "prompt": "भारत से 2025–26 में इलेक्ट्रॉनिक सामान के निर्यात का अनुमानित मूल्य कितना था?",
+        "choices": {
+          "₹4.24 lakh crore": "₹4.24 लाख करोड़",
+          "₹3.27 lakh crore": "₹3.27 लाख करोड़",
+          "₹2.41 lakh crore": "₹2.41 लाख करोड़",
+          "₹1.90 lakh crore": "₹1.90 लाख करोड़"
+        },
+        "explanation": "दर्ज मूल्य ₹4,24,086 करोड़ था। अन्य आँकड़े पुराने वर्षों के हैं।"
+      }
     },
     {
       "id": "edition-2026-12-29-power-4",
@@ -991,7 +1641,17 @@
         "45.9%",
         "75.9%"
       ],
-      "explanation": "The figure measures installed capacity. Actual generation can have a different mix."
+      "explanation": "The figure measures installed capacity. Actual generation can have a different mix.",
+      "hi": {
+        "prompt": "नवंबर 2026 में भारत की स्थापित विद्युत क्षमता का कितना हिस्सा गैर-जीवाश्म स्रोतों से था?",
+        "choices": {
+          "55.9%": "55.9%",
+          "25.9%": "25.9%",
+          "45.9%": "45.9%",
+          "75.9%": "75.9%"
+        },
+        "explanation": "यह आँकड़ा स्थापित क्षमता का है। वास्तविक बिजली उत्पादन में स्रोतों का अनुपात अलग हो सकता है।"
+      }
     },
     {
       "id": "edition-2026-12-28-matsya-4",
@@ -1006,7 +1666,17 @@
         "It landed on an island",
         "It explored a river"
       ],
-      "explanation": "The craft is designed to carry people. Engineers tested it without a crew first."
+      "explanation": "The craft is designed to carry people. Engineers tested it without a crew first.",
+      "hi": {
+        "prompt": "बंगाल की खाड़ी में मत्स्य के 504 मीटर गहरे परीक्षण की खास बात क्या थी?",
+        "choices": {
+          "It carried no crew": "उसमें कोई चालक दल नहीं था",
+          "It ran on railway tracks": "वह रेल की पटरी पर चला",
+          "It landed on an island": "वह द्वीप पर उतरा",
+          "It explored a river": "उसने नदी की खोज की"
+        },
+        "explanation": "यान लोगों को ले जाने के लिए बना है। पहले इंजीनियरों ने इसका मानवरहित परीक्षण किया।"
+      }
     },
     {
       "id": "edition-2026-12-28-water-4",
@@ -1021,7 +1691,17 @@
         "Fifth",
         "Ninth"
       ],
-      "explanation": "The President called for careful water use in everyday life."
+      "explanation": "The President called for careful water use in everyday life.",
+      "hi": {
+        "prompt": "दिसंबर 2026 में नई दिल्ली में राष्ट्रीय जल पुरस्कारों का कौन सा संस्करण आयोजित हुआ?",
+        "choices": {
+          "Seventh": "सातवाँ",
+          "Fourth": "चौथा",
+          "Fifth": "पाँचवाँ",
+          "Ninth": "नौवाँ"
+        },
+        "explanation": "राष्ट्रपति ने रोज़मर्रा के कामों में पानी का सावधानी से उपयोग करने की अपील की।"
+      }
     },
     {
       "id": "edition-2026-12-28-webb-4",
@@ -1036,7 +1716,17 @@
         "Chlorine",
         "Helium"
       ],
-      "explanation": "Scientists think two shells of hydrogen came together about eight million years ago."
+      "explanation": "Scientists think two shells of hydrogen came together about eight million years ago.",
+      "hi": {
+        "prompt": "एनजीसी 602 में तारे बनने से पहले संभवतः टकराने वाले दो गैसीय खोल किस गैस से बने थे?",
+        "choices": {
+          "Hydrogen": "हाइड्रोजन",
+          "Oxygen": "ऑक्सीजन",
+          "Chlorine": "क्लोरीन",
+          "Helium": "हीलियम"
+        },
+        "explanation": "वैज्ञानिकों का अनुमान है कि हाइड्रोजन के ये खोल लगभग 80 लाख वर्ष पहले मिले थे।"
+      }
     },
     {
       "id": "edition-2026-12-28-weather-4",
@@ -1051,7 +1741,17 @@
         "Sagar Manthan",
         "Aditya-L1"
       ],
-      "explanation": "Mithuna brings different parts of the Earth system into one medium-range forecast."
+      "explanation": "Mithuna brings different parts of the Earth system into one medium-range forecast.",
+      "hi": {
+        "prompt": "भारत में 2026 में चालू हुई कौन सी मौसम पूर्वानुमान प्रणाली वायुमंडल, भूमि, महासागर और समुद्री बर्फ़ को जोड़ती है?",
+        "choices": {
+          "Mithuna": "मिथुन",
+          "MATSYA": "मत्स्य",
+          "Sagar Manthan": "सागर मंथन",
+          "Aditya-L1": "आदित्य-एल1"
+        },
+        "explanation": "मिथुन पृथ्वी के विभिन्न घटकों को एक साथ लेकर मध्यम अवधि का पूर्वानुमान बनाती है।"
+      }
     },
     {
       "id": "edition-2026-12-28-artemis-4",
@@ -1066,7 +1766,17 @@
         "Releasing a weather balloon",
         "Opening a solar sail"
       ],
-      "explanation": "The tanking test lets teams practise filling the rocket’s core stage."
+      "explanation": "The tanking test lets teams practise filling the rocket’s core stage.",
+      "hi": {
+        "prompt": "नासा ने 28 दिसंबर को आर्टेमिस 3 रॉकेट ले जाने के बाद प्रक्षेपण स्थल पर किस अभ्यास की योजना बनाई?",
+        "choices": {
+          "Loading propellants": "प्रणोदक भरना",
+          "Landing on Mars": "मंगल पर उतरना",
+          "Releasing a weather balloon": "मौसम का गुब्बारा छोड़ना",
+          "Opening a solar sail": "सौर पाल खोलना"
+        },
+        "explanation": "इस परीक्षण में टीमें रॉकेट के मुख्य चरण के टैंक भरने का अभ्यास करती हैं।"
+      }
     },
     {
       "id": "edition-2026-12-28-sarod-4",
@@ -1081,7 +1791,17 @@
         "Dronacharya Award",
         "National Water Award"
       ],
-      "explanation": "The group included children recognised for achievements in music, sport and farming."
+      "explanation": "The group included children recognised for achievements in music, sport and farming.",
+      "hi": {
+        "prompt": "भारत के प्रधानमंत्री से 28 दिसंबर को मिले बच्चों को कौन सा पुरस्कार मिला था?",
+        "choices": {
+          "Rashtriya Bal Puraskar": "राष्ट्रीय बाल पुरस्कार",
+          "Arjuna Award": "अर्जुन पुरस्कार",
+          "Dronacharya Award": "द्रोणाचार्य पुरस्कार",
+          "National Water Award": "राष्ट्रीय जल पुरस्कार"
+        },
+        "explanation": "इन बच्चों को संगीत, खेल और खेती जैसे क्षेत्रों में उपलब्धियों के लिए सम्मान मिला।"
+      }
     },
     {
       "id": "edition-2026-12-28-womens-rapid-4",
@@ -1096,7 +1816,17 @@
         "Paris",
         "New Delhi"
       ],
-      "explanation": "The new open and women’s champions were crowned in Istanbul."
+      "explanation": "The new open and women’s champions were crowned in Istanbul.",
+      "hi": {
+        "prompt": "प्रणव और लेई ने 2026 के विश्व रैपिड शतरंज खिताब किस शहर में जीते?",
+        "choices": {
+          "Istanbul": "इस्तांबुल",
+          "Oslo": "ओस्लो",
+          "Paris": "पेरिस",
+          "New Delhi": "नई दिल्ली"
+        },
+        "explanation": "ओपन और महिला वर्ग के नए चैंपियन इस्तांबुल में बने।"
+      }
     },
     {
       "id": "edition-2026-12-28-polar-4",
@@ -1111,7 +1841,17 @@
         "36th",
         "56th"
       ],
-      "explanation": "The same review also recorded India’s 16th Arctic expedition."
+      "explanation": "The same review also recorded India’s 16th Arctic expedition.",
+      "hi": {
+        "prompt": "भारत ने 2026 में अंटार्कटिका के लिए कौन सा वैज्ञानिक अभियान शुरू किया?",
+        "choices": {
+          "46th": "46वाँ",
+          "16th": "16वाँ",
+          "36th": "36वाँ",
+          "56th": "56वाँ"
+        },
+        "explanation": "उसी समीक्षा में भारत के 16वें आर्कटिक अभियान का भी उल्लेख था।"
+      }
     },
     {
       "id": "edition-2026-12-28-coast-4",
@@ -1126,7 +1866,17 @@
         "Punjabi",
         "Bengali"
       ],
-      "explanation": "Malayalam helps the service reach people in communities on the Kerala coast."
+      "explanation": "Malayalam helps the service reach people in communities on the Kerala coast.",
+      "hi": {
+        "prompt": "केरल में तटीय चेतावनियाँ देने के लिए सिवास हिन्दी और अंग्रेज़ी के अलावा किस भाषा का उपयोग करती है?",
+        "choices": {
+          "Malayalam": "मलयालम",
+          "Gujarati": "गुजराती",
+          "Punjabi": "पंजाबी",
+          "Bengali": "बांग्ला"
+        },
+        "explanation": "मलयालम में चेतावनी मिलने से केरल के तटीय समुदायों तक सूचना पहुँचती है।"
+      }
     },
     {
       "id": "edition-2026-12-27-cricket-4",
@@ -1141,7 +1891,17 @@
         "Kolkata and Chennai",
         "Delhi and Hyderabad"
       ],
-      "explanation": "The first two wins secured the series before the third match in Pune."
+      "explanation": "The first two wins secured the series before the third match in Pune.",
+      "hi": {
+        "prompt": "दिसंबर की टी20 शृंखला के अंतिम पुणे मैच से पहले भारत ने किन दो शहरों में जीत दर्ज की थी?",
+        "choices": {
+          "Rajkot and Cuttack": "राजकोट और कटक",
+          "Pune and Mumbai": "पुणे और मुंबई",
+          "Kolkata and Chennai": "कोलकाता और चेन्नई",
+          "Delhi and Hyderabad": "दिल्ली और हैदराबाद"
+        },
+        "explanation": "पहले दो मैच जीतकर भारत ने पुणे के तीसरे मैच से पहले ही शृंखला जीत ली थी।"
+      }
     },
     {
       "id": "edition-2026-12-27-crops-4",
@@ -1156,7 +1916,17 @@
         "Groundnut",
         "Wheat"
       ],
-      "explanation": "Researchers produced a detailed reference genome for this variety to help crop breeders."
+      "explanation": "Researchers produced a detailed reference genome for this variety to help crop breeders.",
+      "hi": {
+        "prompt": "कृषि अनुसंधान की 2026 की समीक्षा में उल्लिखित आशा किस फसल की किस्म है?",
+        "choices": {
+          "Pigeonpea": "अरहर",
+          "Mustard": "सरसों",
+          "Groundnut": "मूँगफली",
+          "Wheat": "गेहूँ"
+        },
+        "explanation": "शोधकर्ताओं ने नई किस्में विकसित करने में मदद के लिए इसका विस्तृत संदर्भ जीनोम तैयार किया।"
+      }
     },
     {
       "id": "edition-2026-12-25-sun-4",
@@ -1171,7 +1941,17 @@
         "Gaia",
         "BepiColombo"
       ],
-      "explanation": "The two missions used instruments called coronagraphs to observe the outer Sun."
+      "explanation": "The two missions used instruments called coronagraphs to observe the outer Sun.",
+      "hi": {
+        "prompt": "सौर विस्फोटों का उनके स्रोत के पास अध्ययन करने के लिए किस यूरोपीय मिशन ने आदित्य-एल1 के साथ काम किया?",
+        "choices": {
+          "Proba-3": "प्रोबा-3",
+          "Rosetta": "रोसेटा",
+          "Gaia": "गाया",
+          "BepiColombo": "बेपीकोलंबो"
+        },
+        "explanation": "दोनों मिशनों ने सूर्य के बाहरी हिस्से को देखने के लिए कोरोनाग्राफ़ उपकरण इस्तेमाल किए।"
+      }
     },
     {
       "id": "edition-2026-12-25-moon-4",
@@ -1186,7 +1966,17 @@
         "It is pure iron",
         "It is the same at every depth"
       ],
-      "explanation": "The experiment helped scientists study the structure of the surface material."
+      "explanation": "The experiment helped scientists study the structure of the surface material.",
+      "hi": {
+        "prompt": "विक्रम की छलाँग से शिव शक्ति स्थल की मिट्टी के बारे में क्या संकेत मिला?",
+        "choices": {
+          "It varies in layers": "अलग-अलग परतों में भिन्नता है",
+          "It is entirely liquid": "यह पूरी तरह तरल है",
+          "It is pure iron": "यह शुद्ध लोहा है",
+          "It is the same at every depth": "हर गहराई पर एक जैसी है"
+        },
+        "explanation": "इस प्रयोग ने वैज्ञानिकों को सतह की सामग्री की बनावट समझने में मदद की।"
+      }
     },
     {
       "id": "edition-2026-12-25-parachute-4",
@@ -1201,7 +1991,17 @@
         "To make solar power",
         "To measure sea depth"
       ],
-      "explanation": "Letting the canopy open in stages reduces the load when it fills with air."
+      "explanation": "Letting the canopy open in stages reduces the load when it fills with air.",
+      "hi": {
+        "prompt": "इसरो ने नए पैराशूट को चरणों में खोलने का परीक्षण क्यों किया?",
+        "choices": {
+          "To reduce the sudden force": "अचानक लगने वाला बल घटाने के लिए",
+          "To increase the falling speed": "गिरने की गति बढ़ाने के लिए",
+          "To make solar power": "सौर ऊर्जा बनाने के लिए",
+          "To measure sea depth": "समुद्र की गहराई मापने के लिए"
+        },
+        "explanation": "कपड़े की छतरी को चरणों में खोलने से उसमें हवा भरते समय कम ज़ोर पड़ता है।"
+      }
     },
     {
       "id": "edition-2026-12-29-rapid-5",
@@ -1216,7 +2016,17 @@
         "FIBA",
         "FIH"
       ],
-      "explanation": "FIDE is the world chess federation. The Indian announcement celebrates its new rapid champion."
+      "explanation": "FIDE is the world chess federation. The Indian announcement celebrates its new rapid champion.",
+      "hi": {
+        "prompt": "प्रणव वी का 2026 का विश्व रैपिड खिताब किस अंतरराष्ट्रीय संस्था की प्रतियोगिता में मिला?",
+        "choices": {
+          "FIDE": "फ़िडे (FIDE)",
+          "FIFA": "फ़ीफ़ा (FIFA)",
+          "FIBA": "फ़ीबा (FIBA)",
+          "FIH": "एफ़आईएच (FIH)"
+        },
+        "explanation": "फ़िडे विश्व शतरंज महासंघ है। भारत की घोषणा में उसके नए रैपिड चैंपियन की उपलब्धि का उल्लेख है।"
+      }
     },
     {
       "id": "edition-2026-12-29-uranus-5",
@@ -1231,7 +2041,17 @@
         "Homer and Virgil",
         "Austen and Eliot"
       ],
-      "explanation": "Many names come from characters in works by William Shakespeare and Alexander Pope."
+      "explanation": "Many names come from characters in works by William Shakespeare and Alexander Pope.",
+      "hi": {
+        "prompt": "नासा की दिसंबर की प्रस्तुति में अरुण के कई चाँदों के नाम किन दो लेखकों की रचनाओं से लिए गए हैं?",
+        "choices": {
+          "Shakespeare and Pope": "शेक्सपियर और पोप",
+          "Dickens and Hardy": "डिकेन्स और हार्डी",
+          "Homer and Virgil": "होमर और वर्जिल",
+          "Austen and Eliot": "ऑस्टिन और एलियट"
+        },
+        "explanation": "कई चाँदों के नाम विलियम शेक्सपियर और अलेक्ज़ेंडर पोप की रचनाओं के पात्रों पर रखे गए हैं।"
+      }
     },
     {
       "id": "edition-2026-12-29-jaipur-5",
@@ -1246,7 +2066,17 @@
         "School Education",
         "Agricultural Research"
       ],
-      "explanation": "The Department of Consumer Affairs highlighted quality checks and testing access for smaller businesses."
+      "explanation": "The Department of Consumer Affairs highlighted quality checks and testing access for smaller businesses.",
+      "hi": {
+        "prompt": "जयपुर की राष्ट्रीय परीक्षण शाला में पेंट प्रयोगशाला की घोषणा किस विभाग ने की?",
+        "choices": {
+          "Consumer Affairs": "उपभोक्ता मामले",
+          "Space": "अंतरिक्ष",
+          "School Education": "स्कूली शिक्षा",
+          "Agricultural Research": "कृषि अनुसंधान"
+        },
+        "explanation": "उपभोक्ता मामले विभाग ने गुणवत्ता जाँच और छोटे व्यवसायों के लिए परीक्षण की सुविधा पर ज़ोर दिया।"
+      }
     },
     {
       "id": "edition-2026-12-29-countdown-5",
@@ -1261,7 +2091,17 @@
         "Near Infrared Camera",
         "MultiSpectral Instrument"
       ],
-      "explanation": "The Operational Land Imager captured different bands of light to distinguish features in the lava."
+      "explanation": "The Operational Land Imager captured different bands of light to distinguish features in the lava.",
+      "hi": {
+        "prompt": "आइसलैंड की उलटी गिनती वाली तस्वीर लैंडसैट 8 के किस उपकरण से ली गई?",
+        "choices": {
+          "Operational Land Imager": "ऑपरेशनल लैंड इमेजर",
+          "Visible Emission Line Coronagraph": "विज़िबल एमिशन लाइन कोरोनाग्राफ़",
+          "Near Infrared Camera": "नियर इन्फ़्रारेड कैमरा",
+          "MultiSpectral Instrument": "मल्टीस्पेक्ट्रल इंस्ट्रूमेंट"
+        },
+        "explanation": "ऑपरेशनल लैंड इमेजर ने लावा की अलग-अलग विशेषताएँ पहचानने के लिए प्रकाश के कई बैंड दर्ज किए।"
+      }
     },
     {
       "id": "edition-2026-12-29-electronics-5",
@@ -1276,7 +2116,17 @@
         "₹1,07,099 crore",
         "₹99,709 crore"
       ],
-      "explanation": "Subtract the 2024–25 value from the 2025–26 value to find the absolute change."
+      "explanation": "Subtract the 2024–25 value from the 2025–26 value to find the absolute change.",
+      "hi": {
+        "prompt": "भारत का इलेक्ट्रॉनिक निर्यात ₹3,26,987 करोड़ से बढ़कर ₹4,24,086 करोड़ हो गया। कुल बढ़ोतरी कितनी थी?",
+        "choices": {
+          "₹97,099 crore": "₹97,099 करोड़",
+          "₹87,099 crore": "₹87,099 करोड़",
+          "₹1,07,099 crore": "₹1,07,099 करोड़",
+          "₹99,709 crore": "₹99,709 करोड़"
+        },
+        "explanation": "कुल अंतर जानने के लिए 2025–26 के मूल्य से 2024–25 का मूल्य घटाएँ। 4,24,086 − 3,26,987 = 97,099।"
+      }
     },
     {
       "id": "edition-2026-12-29-power-5",
@@ -1291,7 +2141,17 @@
         "260.87 GW",
         "887.83 GW"
       ],
-      "explanation": "Subtracting the non-fossil portion from total capacity gives 250.87 GW."
+      "explanation": "Subtracting the non-fossil portion from total capacity gives 250.87 GW.",
+      "hi": {
+        "prompt": "नवंबर में भारत की कुल स्थापित क्षमता 569.35 गीगावाट थी। इसमें से 318.48 गीगावाट गैर-जीवाश्म क्षमता थी। शेष कितनी थी?",
+        "choices": {
+          "250.87 GW": "250.87 गीगावाट",
+          "240.87 GW": "240.87 गीगावाट",
+          "260.87 GW": "260.87 गीगावाट",
+          "887.83 GW": "887.83 गीगावाट"
+        },
+        "explanation": "कुल क्षमता से गैर-जीवाश्म क्षमता घटाएँ। 569.35 − 318.48 = 250.87 गीगावाट।"
+      }
     },
     {
       "id": "edition-2026-12-28-matsya-5",
@@ -1306,7 +2166,17 @@
         "Mission Mausam",
         "National Solar Mission"
       ],
-      "explanation": "MATSYA is part of India’s effort to explore the deep ocean with a human-occupied vehicle."
+      "explanation": "MATSYA is part of India’s effort to explore the deep ocean with a human-occupied vehicle.",
+      "hi": {
+        "prompt": "भारत के मत्स्य पनडुब्बी यान के परीक्षण किस अनुसंधान कार्यक्रम का हिस्सा हैं?",
+        "choices": {
+          "Deep Ocean Mission": "गहरा महासागर मिशन",
+          "National Quantum Mission": "राष्ट्रीय क्वांटम मिशन",
+          "Mission Mausam": "मिशन मौसम",
+          "National Solar Mission": "राष्ट्रीय सौर मिशन"
+        },
+        "explanation": "मत्स्य के ज़रिए भारत मानवयुक्त यान से महासागर की गहराइयों की खोज करना चाहता है।"
+      }
     },
     {
       "id": "edition-2026-12-28-water-5",
@@ -1321,7 +2191,17 @@
         "DNA sequencing",
         "Particle scattering"
       ],
-      "explanation": "Satellite observations can help planners study water resources across large areas."
+      "explanation": "Satellite observations can help planners study water resources across large areas.",
+      "hi": {
+        "prompt": "राष्ट्रपति ने 2026 के पुरस्कार समारोह में क्षेत्रीय जल नियोजन के लिए किस तकनीक पर ज़ोर दिया?",
+        "choices": {
+          "Satellite monitoring": "उपग्रह से निगरानी",
+          "Radio astronomy": "रेडियो खगोल विज्ञान",
+          "DNA sequencing": "डीएनए अनुक्रमण",
+          "Particle scattering": "कणों का प्रकीर्णन"
+        },
+        "explanation": "उपग्रहों से मिली जानकारी बड़े क्षेत्रों में जल संसाधनों के अध्ययन में सहायक होती है।"
+      }
     },
     {
       "id": "edition-2026-12-28-webb-5",
@@ -1336,7 +2216,17 @@
         "8 billion years ago",
         "200 years ago"
       ],
-      "explanation": "The region probably began developing earlier. Another wave of stars appeared about two million years ago."
+      "explanation": "The region probably began developing earlier. Another wave of stars appeared about two million years ago.",
+      "hi": {
+        "prompt": "नासा की दिसंबर की प्रस्तुति के अनुसार एनजीसी 602 में पहले तारे कब चमकने लगे?",
+        "choices": {
+          "4 to 5 million years ago": "40 से 50 लाख वर्ष पहले",
+          "4 to 5 thousand years ago": "4 से 5 हज़ार वर्ष पहले",
+          "8 billion years ago": "8 अरब वर्ष पहले",
+          "200 years ago": "200 वर्ष पहले"
+        },
+        "explanation": "इस क्षेत्र का विकास संभवतः और पहले शुरू हो गया था। लगभग 20 लाख वर्ष पहले तारों का एक और समूह बना।"
+      }
     },
     {
       "id": "edition-2026-12-28-weather-5",
@@ -1351,7 +2241,17 @@
         "54",
         "72"
       ],
-      "explanation": "An ensemble compares several forecast runs to see how predictions can vary."
+      "explanation": "An ensemble compares several forecast runs to see how predictions can vary.",
+      "hi": {
+        "prompt": "नई मिथुन पूर्वानुमान प्रणाली के समूह में कितने सदस्य हैं?",
+        "choices": {
+          "44": "44",
+          "47": "47",
+          "54": "54",
+          "72": "72"
+        },
+        "explanation": "पूर्वानुमान के कई मॉडल परिणामों की तुलना से पता चलता है कि अनुमानों में कितना अंतर हो सकता है।"
+      }
     },
     {
       "id": "edition-2026-12-28-artemis-5",
@@ -1366,7 +2266,17 @@
         "Boosters and launch platform",
         "Core stage and launch platform"
       ],
-      "explanation": "The test configuration included the core stage and solid boosters without the upper stage and spacecraft."
+      "explanation": "The test configuration included the core stage and solid boosters without the upper stage and spacecraft.",
+      "hi": {
+        "prompt": "दिसंबर में ले जाए गए आर्टेमिस 3 के छोटे परीक्षण ढाँचे में कौन से हिस्से नहीं थे?",
+        "choices": {
+          "Upper stage and Orion": "ऊपरी चरण और ओरायन",
+          "Core stage and boosters": "मुख्य चरण और बूस्टर",
+          "Boosters and launch platform": "बूस्टर और प्रक्षेपण मंच",
+          "Core stage and launch platform": "मुख्य चरण और प्रक्षेपण मंच"
+        },
+        "explanation": "परीक्षण में मुख्य चरण और ठोस ईंधन वाले बूस्टर थे। ऊपरी चरण और अंतरिक्ष यान नहीं थे।"
+      }
     },
     {
       "id": "edition-2026-12-28-sarod-5",
@@ -1381,7 +2291,17 @@
         "Railway engines",
         "Cricket equipment"
       ],
-      "explanation": "He spoke about a collection of 30 instruments set up by his father and teacher."
+      "explanation": "He spoke about a collection of 30 instruments set up by his father and teacher.",
+      "hi": {
+        "prompt": "प्रधानमंत्री से बातचीत में युवा सरोद वादक ने किस प्रकार के संग्रहालय का वर्णन किया?",
+        "choices": {
+          "Historical musical instruments": "ऐतिहासिक वाद्य यंत्र",
+          "Ancient coins": "प्राचीन सिक्के",
+          "Railway engines": "रेल इंजन",
+          "Cricket equipment": "क्रिकेट के उपकरण"
+        },
+        "explanation": "उन्होंने अपने पिता और गुरु द्वारा तैयार किए गए 30 वाद्य यंत्रों के संग्रह की बात की।"
+      }
     },
     {
       "id": "edition-2026-12-28-womens-rapid-5",
@@ -1396,7 +2316,17 @@
         "D. Gukesh",
         "Vidit Gujrathi"
       ],
-      "explanation": "Anand won in 2017. Pranav followed in 2026."
+      "explanation": "Anand won in 2017. Pranav followed in 2026.",
+      "hi": {
+        "prompt": "प्रणव वी से नौ वर्ष पहले विश्व रैपिड खिताब जीतने वाले पहले भारतीय कौन थे?",
+        "choices": {
+          "Viswanathan Anand": "विश्वनाथन आनंद",
+          "Arjun Erigaisi": "अर्जुन एरिगैसी",
+          "D. Gukesh": "डी. गुकेश",
+          "Vidit Gujrathi": "विदित गुजराती"
+        },
+        "explanation": "आनंद ने 2017 में और प्रणव ने 2026 में यह खिताब जीता।"
+      }
     },
     {
       "id": "edition-2026-12-28-polar-5",
@@ -1411,7 +2341,17 @@
         "Arctic 26 and Antarctic 36",
         "Arctic 36 and Antarctic 26"
       ],
-      "explanation": "These are separate programmes in the northern and southern polar regions."
+      "explanation": "These are separate programmes in the northern and southern polar regions.",
+      "hi": {
+        "prompt": "वर्ष 2026 की समीक्षा में भारत के ध्रुवीय अभियानों की सही जोड़ी कौन सी है?",
+        "choices": {
+          "Arctic 16 and Antarctic 46": "आर्कटिक 16 और अंटार्कटिक 46",
+          "Arctic 46 and Antarctic 16": "आर्कटिक 46 और अंटार्कटिक 16",
+          "Arctic 26 and Antarctic 36": "आर्कटिक 26 और अंटार्कटिक 36",
+          "Arctic 36 and Antarctic 26": "आर्कटिक 36 और अंटार्कटिक 26"
+        },
+        "explanation": "ये उत्तरी और दक्षिणी ध्रुवीय क्षेत्रों में चलने वाले अलग-अलग कार्यक्रम हैं।"
+      }
     },
     {
       "id": "edition-2026-12-28-coast-5",
@@ -1426,7 +2366,17 @@
         "Forest fires",
         "Volcanic ash"
       ],
-      "explanation": "The system provides three-day forecasts for places where seawater may flood land."
+      "explanation": "The system provides three-day forecasts for places where seawater may flood land.",
+      "hi": {
+        "prompt": "भारत की सिवास प्रणाली गाँव के स्तर पर किस जोखिम का पूर्वानुमान देती है?",
+        "choices": {
+          "Coastal inundation": "तटीय जलभराव",
+          "Avalanches": "हिमस्खलन",
+          "Forest fires": "जंगल की आग",
+          "Volcanic ash": "ज्वालामुखी की राख"
+        },
+        "explanation": "जहाँ समुद्र का पानी ज़मीन पर बाढ़ ला सकता है, वहाँ के लिए तीन दिन का पूर्वानुमान मिलता है।"
+      }
     },
     {
       "id": "edition-2026-12-27-cricket-5",
@@ -1441,7 +2391,17 @@
         "243",
         "276"
       ],
-      "explanation": "A 17-run margin means Sri Lanka finished on 259 minus 17."
+      "explanation": "A 17-run margin means Sri Lanka finished on 259 minus 17.",
+      "hi": {
+        "prompt": "भारत ने पुणे टी20 में 259 रन बनाए और 17 रन से जीत हासिल की। श्रीलंका ने कितने रन बनाए?",
+        "choices": {
+          "242": "242",
+          "241": "241",
+          "243": "243",
+          "276": "276"
+        },
+        "explanation": "श्रीलंका ने भारत से 17 रन कम बनाए। 259 − 17 = 242।"
+      }
     },
     {
       "id": "edition-2026-12-27-crops-5",
@@ -1456,7 +2416,17 @@
         "An ocean temperature record",
         "A new type of grain silo"
       ],
-      "explanation": "The genome gives breeders a detailed map for studying useful traits such as resilience to weather."
+      "explanation": "The genome gives breeders a detailed map for studying useful traits such as resilience to weather.",
+      "hi": {
+        "prompt": "वर्ष 2026 में अरहर की आशा किस्म से जुड़ी किस वैज्ञानिक उपलब्धि की जानकारी दी गई?",
+        "choices": {
+          "A complete annotated reference genome": "पूर्ण और व्याख्या सहित संदर्भ जीनोम",
+          "A new weather radar": "नया मौसम रडार",
+          "An ocean temperature record": "समुद्री तापमान का रिकॉर्ड",
+          "A new type of grain silo": "अनाज भंडारण की नई कोठी"
+        },
+        "explanation": "जीनोम वैज्ञानिकों को मौसम सहने की क्षमता जैसे उपयोगी गुणों का अध्ययन करने के लिए विस्तृत आनुवंशिक नक्शा देता है।"
+      }
     },
     {
       "id": "edition-2026-12-25-sun-5",
@@ -1471,7 +2441,17 @@
         "SUIT",
         "ASPEX"
       ],
-      "explanation": "The Solar Low Energy X-ray Spectrometer helped scientists study changes in iron fluorescence."
+      "explanation": "The Solar Low Energy X-ray Spectrometer helped scientists study changes in iron fluorescence.",
+      "hi": {
+        "prompt": "इसरो ने 47 बड़ी सौर ज्वालाओं का विश्लेषण बताया। एक्स-किरणों के प्रेक्षण आदित्य-एल1 के किस उपकरण ने दिए?",
+        "choices": {
+          "SoLEXS": "सोलेक्स (SoLEXS)",
+          "VELC": "वीईएलसी (VELC)",
+          "SUIT": "सूट (SUIT)",
+          "ASPEX": "एस्पेक्स (ASPEX)"
+        },
+        "explanation": "कम ऊर्जा वाली सौर एक्स-किरणों के इस स्पेक्ट्रोमीटर ने लोहे की प्रतिदीप्ति में बदलाव समझने में मदद की।"
+      }
     },
     {
       "id": "edition-2026-12-25-moon-5",
@@ -1486,7 +2466,17 @@
         "Aditya-L1",
         "Mars Orbiter Mission"
       ],
-      "explanation": "Dual-frequency radar observations helped scientists investigate ice below the Moon’s surface."
+      "explanation": "Dual-frequency radar observations helped scientists investigate ice below the Moon’s surface.",
+      "hi": {
+        "prompt": "इसरो की 2026 की रिपोर्ट में चंद्रमा के दक्षिणी ध्रुव की सतह के नीचे संभावित बर्फ़ के अध्ययन में किस मिशन का रडार काम आया?",
+        "choices": {
+          "Chandrayaan-2": "चंद्रयान-2",
+          "AstroSat": "एस्ट्रोसैट",
+          "Aditya-L1": "आदित्य-एल1",
+          "Mars Orbiter Mission": "मंगल कक्षीय मिशन"
+        },
+        "explanation": "दो आवृत्तियों पर किए गए रडार प्रेक्षणों ने सतह के नीचे बर्फ़ की संभावना जाँचने में मदद की।"
+      }
     },
     {
       "id": "edition-2026-12-25-parachute-5",
@@ -1501,7 +2491,17 @@
         "Gravity assist",
         "Cryogenic cooling"
       ],
-      "explanation": "Reefing limits how quickly the canopy opens, reducing stress on the system."
+      "explanation": "Reefing limits how quickly the canopy opens, reducing stress on the system.",
+      "hi": {
+        "prompt": "दिसंबर के परीक्षण में मुख्य पैराशूट खुलते समय भार घटाने के लिए इसरो ने किस विधि को प्रमुखता दी?",
+        "choices": {
+          "Two-stage reefing": "दो चरणों में रीफ़िंग",
+          "Orbital docking": "कक्षा में डॉकिंग",
+          "Gravity assist": "गुरुत्वीय सहायता",
+          "Cryogenic cooling": "अतिनिम्न ताप पर शीतलन"
+        },
+        "explanation": "रीफ़िंग में छतरी के खुलने की गति सीमित की जाती है। इससे पूरे तंत्र पर कम तनाव पड़ता है।"
+      }
     }
   ]
 }

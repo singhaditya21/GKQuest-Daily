@@ -1,7 +1,7 @@
 {
   "status": "approved",
   "published": "2026-12-29",
-  "revision": 1,
+  "revision": 2,
   "stories": [
     {
       "key": "rapid",
@@ -13,31 +13,56 @@
           1,
           "Which game uses a king and a queen on a board?",
           "Chess|Cricket|Tennis|Hockey",
-          "India celebrated Pranav V for winning a world chess title."
+          "India celebrated Pranav V for winning a world chess title.",
+          [
+            "किस खेल में बिसात पर राजा और वज़ीर होते हैं?",
+            "शतरंज|क्रिकेट|टेनिस|हॉकी",
+            "भारत के प्रणव वी ने शतरंज का विश्व खिताब जीता।"
+          ]
         ],
         [
           2,
           "Which game did India’s Pranav V win a world title in this December?",
           "Chess|Table tennis|Badminton|Squash",
-          "Pranav won the World Rapid title. In rapid chess, players have less thinking time than in a classical game."
+          "Pranav won the World Rapid title. In rapid chess, players have less thinking time than in a classical game.",
+          [
+            "इस दिसंबर भारत के प्रणव वी किस खेल में विश्व विजेता बने?",
+            "शतरंज|टेबल टेनिस|बैडमिंटन|स्क्वैश",
+            "प्रणव ने विश्व रैपिड शतरंज खिताब जीता। रैपिड शतरंज में चाल सोचने के लिए क्लासिकल शतरंज से कम समय मिलता है।"
+          ]
         ],
         [
           3,
           "Who won the open 2026 World Rapid chess title for India?",
           "Pranav V|R. Praggnanandhaa|Viswanathan Anand|D. Gukesh",
-          "The Prime Minister congratulated Pranav V on 29 December."
+          "The Prime Minister congratulated Pranav V on 29 December.",
+          [
+            "भारत के किस खिलाड़ी ने 2026 का विश्व रैपिड शतरंज ओपन खिताब जीता?",
+            "प्रणव वी|आर. प्रज्ञानानंद|विश्वनाथन आनंद|डी. गुकेश",
+            "प्रधानमंत्री ने 29 दिसंबर को प्रणव वी को बधाई दी।"
+          ]
         ],
         [
           4,
           "Which format of chess brought Pranav V his December 2026 world title?",
           "Rapid|Blitz|Classical|Correspondence",
-          "The title was the FIDE World Rapid Championship. Each time format has its own competition."
+          "The title was the FIDE World Rapid Championship. Each time format has its own competition.",
+          [
+            "दिसंबर 2026 में प्रणव वी ने शतरंज के किस प्रारूप में विश्व खिताब जीता?",
+            "रैपिड|ब्लिट्ज़|क्लासिकल|पत्राचार",
+            "यह फ़िडे की विश्व रैपिड चैंपियनशिप थी। अलग-अलग समय सीमाओं की अलग प्रतियोगिताएँ होती हैं।"
+          ]
         ],
         [
           5,
           "Which international body organised the 2026 World Rapid title won by Pranav V?",
           "FIDE|FIFA|FIBA|FIH",
-          "FIDE is the world chess federation. The Indian announcement celebrates its new rapid champion."
+          "FIDE is the world chess federation. The Indian announcement celebrates its new rapid champion.",
+          [
+            "प्रणव वी का 2026 का विश्व रैपिड खिताब किस अंतरराष्ट्रीय संस्था की प्रतियोगिता में मिला?",
+            "फ़िडे (FIDE)|फ़ीफ़ा (FIFA)|फ़ीबा (FIBA)|एफ़आईएच (FIH)",
+            "फ़िडे विश्व शतरंज महासंघ है। भारत की घोषणा में उसके नए रैपिड चैंपियन की उपलब्धि का उल्लेख है।"
+          ]
         ]
       ]
     },
@@ -51,31 +76,56 @@
           1,
           "What did the picture of Uranus show around the planet?",
           "Rings|Roads|Bridges|Houses",
-          "The photograph shows thin rings and little moons around Uranus."
+          "The photograph shows thin rings and little moons around Uranus.",
+          [
+            "तस्वीर में अरुण ग्रह के चारों ओर क्या दिखा?",
+            "छल्ले|सड़कें|पुल|घर",
+            "अरुण के चारों ओर पतले छल्ले और छोटे चाँद दिखे।"
+          ]
         ],
         [
           2,
           "Which planet has rings and nine moons visible in NASA’s picture for 29 December?",
           "Uranus|Mars|Venus|Mercury",
-          "The image shows nine moons. That is only part of the planet’s family of moons."
+          "The image shows nine moons. That is only part of the planet’s family of moons.",
+          [
+            "नासा की 29 दिसंबर की तस्वीर में किस ग्रह के छल्ले और नौ चाँद दिखते हैं?",
+            "अरुण|मंगल|शुक्र|बुध",
+            "तस्वीर में नौ चाँद दिखते हैं। अरुण के और भी चाँद हैं।"
+          ]
         ],
         [
           3,
           "Which telescope took the image of Uranus featured by NASA on 29 December?",
           "James Webb|Kepler|Chandra|Hubble",
-          "Webb showed rings and moons in light that our eyes cannot see."
+          "Webb showed rings and moons in light that our eyes cannot see.",
+          [
+            "नासा ने 29 दिसंबर को अरुण ग्रह की जो तस्वीर दिखाई, वह किस दूरबीन ने ली थी?",
+            "जेम्स वेब|केपलर|चंद्रा|हबल",
+            "वेब ने ऐसी रोशनी में छल्ले और चाँद दिखाए जिसे हमारी आँखें नहीं देख सकतीं।"
+          ]
         ],
         [
           4,
           "Which kind of light revealed the rings in NASA’s 29 December picture of Uranus?",
           "Infrared|Ultraviolet|X-rays|Gamma rays",
-          "The James Webb Space Telescope used infrared light to show the planet and nine moons."
+          "The James Webb Space Telescope used infrared light to show the planet and nine moons.",
+          [
+            "नासा की 29 दिसंबर की तस्वीर में अरुण के छल्ले किस प्रकाश से दिखाई दिए?",
+            "अवरक्त|पराबैंगनी|एक्स-किरणें|गामा किरणें",
+            "जेम्स वेब अंतरिक्ष दूरबीन ने अवरक्त प्रकाश में ग्रह और उसके नौ चाँद दिखाए।"
+          ]
         ],
         [
           5,
           "Which pair of writers inspired the names of many moons of Uranus in NASA’s December feature?",
           "Shakespeare and Pope|Dickens and Hardy|Homer and Virgil|Austen and Eliot",
-          "Many names come from characters in works by William Shakespeare and Alexander Pope."
+          "Many names come from characters in works by William Shakespeare and Alexander Pope.",
+          [
+            "नासा की दिसंबर की प्रस्तुति में अरुण के कई चाँदों के नाम किन दो लेखकों की रचनाओं से लिए गए हैं?",
+            "शेक्सपियर और पोप|डिकेन्स और हार्डी|होमर और वर्जिल|ऑस्टिन और एलियट",
+            "कई चाँदों के नाम विलियम शेक्सपियर और अलेक्ज़ेंडर पोप की रचनाओं के पात्रों पर रखे गए हैं।"
+          ]
         ]
       ]
     },
@@ -89,31 +139,56 @@
           1,
           "What could you put on a wall to give it a new colour?",
           "Paint|Sand|Sugar|Flour",
-          "A laboratory in Jaipur checks the quality of paint."
+          "A laboratory in Jaipur checks the quality of paint.",
+          [
+            "दीवार को नया रंग देने के लिए क्या लगाओगे?",
+            "पेंट|रेत|चीनी|आटा",
+            "जयपुर की एक प्रयोगशाला पेंट की जाँच करती है।"
+          ]
         ],
         [
           2,
           "Which city has a new National Test House laboratory for checking paint?",
           "Jaipur|Kochi|Bhopal|Patna",
-          "The laboratory helps makers check whether their paint meets quality standards."
+          "The laboratory helps makers check whether their paint meets quality standards.",
+          [
+            "पेंट की जाँच के लिए राष्ट्रीय परीक्षण शाला की नई प्रयोगशाला किस शहर में है?",
+            "जयपुर|कोच्चि|भोपाल|पटना",
+            "यहाँ निर्माता जाँच सकते हैं कि उनका पेंट गुणवत्ता के तय मानकों पर खरा उतरता है या नहीं।"
+          ]
         ],
         [
           3,
           "Which product does the new laboratory at Jaipur’s National Test House check?",
           "Paint|Rice|Paper|Cooking oil",
-          "Paint can protect bridges as well as make buildings colourful."
+          "Paint can protect bridges as well as make buildings colourful.",
+          [
+            "जयपुर की राष्ट्रीय परीक्षण शाला की नई प्रयोगशाला किस उत्पाद की जाँच करती है?",
+            "पेंट|चावल|कागज़|खाना पकाने का तेल",
+            "पेंट इमारतों में रंग भरने के साथ पुलों की सतह को भी बचाता है।"
+          ]
         ],
         [
           4,
           "What do protective coatings on iron bridges help prevent?",
           "Corrosion|Evaporation|Germination|Pollination",
-          "The Jaipur laboratory announcement explains how protective coatings slow damage from weather."
+          "The Jaipur laboratory announcement explains how protective coatings slow damage from weather.",
+          [
+            "लोहे के पुलों पर सुरक्षात्मक परत किससे बचाती है?",
+            "संक्षारण|वाष्पीकरण|अंकुरण|परागण",
+            "जयपुर की प्रयोगशाला की घोषणा के अनुसार ये परतें मौसम से होने वाले नुकसान की गति घटाती हैं।"
+          ]
         ],
         [
           5,
           "Which department announced the paint laboratory at the National Test House in Jaipur?",
           "Consumer Affairs|Space|School Education|Agricultural Research",
-          "The Department of Consumer Affairs highlighted quality checks and testing access for smaller businesses."
+          "The Department of Consumer Affairs highlighted quality checks and testing access for smaller businesses.",
+          [
+            "जयपुर की राष्ट्रीय परीक्षण शाला में पेंट प्रयोगशाला की घोषणा किस विभाग ने की?",
+            "उपभोक्ता मामले|अंतरिक्ष|स्कूली शिक्षा|कृषि अनुसंधान",
+            "उपभोक्ता मामले विभाग ने गुणवत्ता जाँच और छोटे व्यवसायों के लिए परीक्षण की सुविधा पर ज़ोर दिया।"
+          ]
         ]
       ]
     },
@@ -127,31 +202,56 @@
           1,
           "Which number did the edge of the ice look like in NASA’s countdown picture?",
           "3|6|8|1",
-          "Seen from space, the edge curves twice, just like a 3."
+          "Seen from space, the edge curves twice, just like a 3.",
+          [
+            "नासा की उलटी गिनती वाली तस्वीर में बर्फ़ का किनारा किस अंक जैसा दिखा?",
+            "3|6|8|1",
+            "अंतरिक्ष से देखने पर इसमें 3 जैसे दो मोड़ दिखते हैं।"
+          ]
         ],
         [
           2,
           "In which country did NASA find an ice cap shaped like the number 3 in its countdown?",
           "Iceland|India|Egypt|Japan",
-          "In the picture, the edge of an Icelandic ice cap curves like a giant 3."
+          "In the picture, the edge of an Icelandic ice cap curves like a giant 3.",
+          [
+            "नासा की उलटी गिनती वाली तस्वीर में किस देश की बर्फ़ की चादर 3 जैसी दिखती है?",
+            "आइसलैंड|भारत|मिस्र|जापान",
+            "आइसलैंड में बर्फ़ की चादर का किनारा एक बड़े से 3 की तरह मुड़ा हुआ दिखता है।"
+          ]
         ],
         [
           3,
           "What sits beside the ice cap in NASA’s number 3 picture of Iceland?",
           "A lava field|A coral reef|A rice field|A sand dune",
-          "Lava from an eruption cooled near the ice. The satellite image shows the contrast."
+          "Lava from an eruption cooled near the ice. The satellite image shows the contrast.",
+          [
+            "नासा की आइसलैंड वाली तस्वीर में 3 जैसी बर्फ़ की चादर के पास क्या है?",
+            "लावा का मैदान|मूंगे की चट्टान|धान का खेत|रेत का टीला",
+            "ज्वालामुखी का लावा बर्फ़ के पास ठंडा हुआ। उपग्रह की तस्वीर में दोनों का अंतर साफ़ दिखता है।"
+          ]
         ],
         [
           4,
           "Which satellite made the Iceland image that NASA reused in its countdown to 2027?",
           "Landsat 8|Sentinel-2|Cartosat-3|Terra",
-          "The scene was taken in April 2015. Its place in the countdown came years later."
+          "The scene was taken in April 2015. Its place in the countdown came years later.",
+          [
+            "नासा ने 2027 की उलटी गिनती में आइसलैंड की जिस तस्वीर का फिर उपयोग किया, वह किस उपग्रह ने ली थी?",
+            "लैंडसैट 8|सेंटिनल-2|कार्टोसैट-3|टेरा",
+            "तस्वीर अप्रैल 2015 की है। उलटी गिनती में इसे वर्षों बाद शामिल किया गया।"
+          ]
         ],
         [
           5,
           "What is the name of the Landsat 8 instrument behind the Iceland countdown image?",
           "Operational Land Imager|Visible Emission Line Coronagraph|Near Infrared Camera|MultiSpectral Instrument",
-          "The Operational Land Imager captured different bands of light to distinguish features in the lava."
+          "The Operational Land Imager captured different bands of light to distinguish features in the lava.",
+          [
+            "आइसलैंड की उलटी गिनती वाली तस्वीर लैंडसैट 8 के किस उपकरण से ली गई?",
+            "ऑपरेशनल लैंड इमेजर|विज़िबल एमिशन लाइन कोरोनाग्राफ़|नियर इन्फ़्रारेड कैमरा|मल्टीस्पेक्ट्रल इंस्ट्रूमेंट",
+            "ऑपरेशनल लैंड इमेजर ने लावा की अलग-अलग विशेषताएँ पहचानने के लिए प्रकाश के कई बैंड दर्ज किए।"
+          ]
         ]
       ]
     },
@@ -165,31 +265,56 @@
           1,
           "Which of these is an electronic device?",
           "A laptop|A pencil|A notebook|A ruler",
-          "India makes laptops and other electronic goods."
+          "India makes laptops and other electronic goods.",
+          [
+            "इनमें से कौन सा इलेक्ट्रॉनिक उपकरण है?",
+            "लैपटॉप|पेंसिल|कॉपी|स्केल",
+            "भारत में लैपटॉप और दूसरे इलेक्ट्रॉनिक सामान बनते हैं।"
+          ]
         ],
         [
           2,
           "What do we call goods like Indian mobile phones sold to other countries?",
           "Exports|Imports|Rainfall|Savings",
-          "India sells electronic goods abroad. They count as exports from India."
+          "India sells electronic goods abroad. They count as exports from India.",
+          [
+            "जब भारत अपने बने मोबाइल फ़ोन जैसे सामान दूसरे देशों को बेचता है, तो इसे क्या कहते हैं?",
+            "निर्यात|आयात|वर्षा|बचत",
+            "भारत विदेशों में इलेक्ट्रॉनिक सामान बेचता है। यह सामान भारत के निर्यात में गिना जाता है।"
+          ]
         ],
         [
           3,
           "Which goods crossed ₹4 lakh crore in Indian exports in 2025–26, according to the 29 December update?",
           "Electronic goods|Fresh flowers|Tea leaves|Handmade paper",
-          "The government reported about ₹4.24 lakh crore in electronic exports that year."
+          "The government reported about ₹4.24 lakh crore in electronic exports that year.",
+          [
+            "29 दिसंबर की सूचना के अनुसार 2025–26 में भारत से किन वस्तुओं का निर्यात ₹4 लाख करोड़ से अधिक रहा?",
+            "इलेक्ट्रॉनिक सामान|ताज़े फूल|चाय की पत्तियाँ|हस्तनिर्मित कागज़",
+            "सरकार के अनुसार उस साल इलेक्ट्रॉनिक सामान का निर्यात लगभग ₹4.24 लाख करोड़ था।"
+          ]
         ],
         [
           4,
           "What was the approximate value of India’s electronics exports in 2025–26?",
           "₹4.24 lakh crore|₹3.27 lakh crore|₹2.41 lakh crore|₹1.90 lakh crore",
-          "The reported value was ₹4,24,086 crore. The other figures refer to earlier years."
+          "The reported value was ₹4,24,086 crore. The other figures refer to earlier years.",
+          [
+            "भारत से 2025–26 में इलेक्ट्रॉनिक सामान के निर्यात का अनुमानित मूल्य कितना था?",
+            "₹4.24 लाख करोड़|₹3.27 लाख करोड़|₹2.41 लाख करोड़|₹1.90 लाख करोड़",
+            "दर्ज मूल्य ₹4,24,086 करोड़ था। अन्य आँकड़े पुराने वर्षों के हैं।"
+          ]
         ],
         [
           5,
           "Exports rose from ₹3,26,987 crore to ₹4,24,086 crore. What was the increase in India’s electronics exports?",
           "₹97,099 crore|₹87,099 crore|₹1,07,099 crore|₹99,709 crore",
-          "Subtract the 2024–25 value from the 2025–26 value to find the absolute change."
+          "Subtract the 2024–25 value from the 2025–26 value to find the absolute change.",
+          [
+            "भारत का इलेक्ट्रॉनिक निर्यात ₹3,26,987 करोड़ से बढ़कर ₹4,24,086 करोड़ हो गया। कुल बढ़ोतरी कितनी थी?",
+            "₹97,099 करोड़|₹87,099 करोड़|₹1,07,099 करोड़|₹99,709 करोड़",
+            "कुल अंतर जानने के लिए 2025–26 के मूल्य से 2024–25 का मूल्य घटाएँ। 4,24,086 − 3,26,987 = 97,099।"
+          ]
         ]
       ]
     },
@@ -203,31 +328,56 @@
           1,
           "What gives a solar panel its energy?",
           "Sunlight|Sand|Rain|Sound",
-          "Panels on rooftops can turn light from the Sun into electricity."
+          "Panels on rooftops can turn light from the Sun into electricity.",
+          [
+            "सौर पैनल को ऊर्जा किससे मिलती है?",
+            "धूप|रेत|बारिश|आवाज़",
+            "छत पर लगे सौर पैनल धूप से बिजली बना सकते हैं।"
+          ]
         ],
         [
           2,
           "What can a family put on its roof to make electricity from sunlight?",
           "Solar panels|A rain gauge|A wind sock|A water tank",
-          "India’s rooftop solar programme helps homes make electricity using sunlight."
+          "India’s rooftop solar programme helps homes make electricity using sunlight.",
+          [
+            "सूरज की रोशनी से बिजली बनाने के लिए घर की छत पर क्या लगाया जा सकता है?",
+            "सौर पैनल|वर्षामापी|हवा की दिशा दिखाने वाली थैली|पानी की टंकी",
+            "भारत की रूफ़टॉप सोलर योजना घरों में धूप से बिजली बनाने में मदद करती है।"
+          ]
         ],
         [
           3,
           "Which unit did the December energy review use for India’s total installed power capacity of 569.35?",
           "Gigawatts|Kilometres|Litres|Degrees Celsius",
-          "A gigawatt measures power. One gigawatt is a billion watts."
+          "A gigawatt measures power. One gigawatt is a billion watts.",
+          [
+            "दिसंबर की ऊर्जा समीक्षा में भारत की कुल स्थापित बिजली क्षमता 569.35 किस इकाई में दी गई थी?",
+            "गीगावाट|किलोमीटर|लीटर|डिग्री सेल्सियस",
+            "गीगावाट शक्ति की इकाई है। एक गीगावाट में एक अरब वाट होते हैं।"
+          ]
         ],
         [
           4,
           "In November 2026, what share of India’s installed electricity capacity came from non-fossil sources?",
           "55.9%|25.9%|45.9%|75.9%",
-          "The figure measures installed capacity. Actual generation can have a different mix."
+          "The figure measures installed capacity. Actual generation can have a different mix.",
+          [
+            "नवंबर 2026 में भारत की स्थापित विद्युत क्षमता का कितना हिस्सा गैर-जीवाश्म स्रोतों से था?",
+            "55.9%|25.9%|45.9%|75.9%",
+            "यह आँकड़ा स्थापित क्षमता का है। वास्तविक बिजली उत्पादन में स्रोतों का अनुपात अलग हो सकता है।"
+          ]
         ],
         [
           5,
           "India had 569.35 GW installed in November, including 318.48 GW of non-fossil capacity. How much remained?",
           "250.87 GW|240.87 GW|260.87 GW|887.83 GW",
-          "Subtracting the non-fossil portion from total capacity gives 250.87 GW."
+          "Subtracting the non-fossil portion from total capacity gives 250.87 GW.",
+          [
+            "नवंबर में भारत की कुल स्थापित क्षमता 569.35 गीगावाट थी। इसमें से 318.48 गीगावाट गैर-जीवाश्म क्षमता थी। शेष कितनी थी?",
+            "250.87 गीगावाट|240.87 गीगावाट|260.87 गीगावाट|887.83 गीगावाट",
+            "कुल क्षमता से गैर-जीवाश्म क्षमता घटाएँ। 569.35 − 318.48 = 250.87 गीगावाट।"
+          ]
         ]
       ]
     },
@@ -241,31 +391,56 @@
           1,
           "Where does India’s MATSYA diving craft travel?",
           "Under water|On train tracks|In the sky|On a road",
-          "MATSYA is a special craft for exploring deep water."
+          "MATSYA is a special craft for exploring deep water.",
+          [
+            "भारत का मत्स्य यान कहाँ चलता है?",
+            "पानी के नीचे|रेल की पटरी पर|आसमान में|सड़क पर",
+            "मत्स्य गहरे पानी की खोजबीन करने वाला खास यान है।"
+          ]
         ],
         [
           2,
           "Which bay did India choose for the 504-metre test dive of MATSYA?",
           "Bay of Bengal|Hudson Bay|Baffin Bay|Bay of Biscay",
-          "The craft went down 504 metres. No people were on board during this test."
+          "The craft went down 504 metres. No people were on board during this test.",
+          [
+            "भारत ने मत्स्य यान को जाँच के लिए किस खाड़ी में 504 मीटर गहराई तक भेजा?",
+            "बंगाल की खाड़ी|हडसन की खाड़ी|बैफ़िन की खाड़ी|बिस्के की खाड़ी",
+            "यान पानी में 504 मीटर नीचे गया। इस जाँच के दौरान उसके अंदर कोई व्यक्ति नहीं था।"
+          ]
         ],
         [
           3,
           "How deep did MATSYA go in its uncrewed open-sea trial reported in December?",
           "504 metres|54 metres|1,504 metres|5,040 metres",
-          "The trial took the submersible just over half a kilometre below the surface."
+          "The trial took the submersible just over half a kilometre below the surface.",
+          [
+            "दिसंबर में दी गई जानकारी के अनुसार खुले समुद्र में बिना चालक के परीक्षण में मत्स्य कितनी गहराई तक गया?",
+            "504 मीटर|54 मीटर|1,504 मीटर|5,040 मीटर",
+            "यह पनडुब्बी यान समुद्र की सतह से आधे किलोमीटर से थोड़ा अधिक नीचे गया।"
+          ]
         ],
         [
           4,
           "What was unusual about MATSYA’s 504-metre trial in the Bay of Bengal?",
           "It carried no crew|It ran on railway tracks|It landed on an island|It explored a river",
-          "The craft is designed to carry people. Engineers tested it without a crew first."
+          "The craft is designed to carry people. Engineers tested it without a crew first.",
+          [
+            "बंगाल की खाड़ी में मत्स्य के 504 मीटर गहरे परीक्षण की खास बात क्या थी?",
+            "उसमें कोई चालक दल नहीं था|वह रेल की पटरी पर चला|वह द्वीप पर उतरा|उसने नदी की खोज की",
+            "यान लोगों को ले जाने के लिए बना है। पहले इंजीनियरों ने इसका मानवरहित परीक्षण किया।"
+          ]
         ],
         [
           5,
           "Which research programme includes India’s MATSYA submersible trials?",
           "Deep Ocean Mission|National Quantum Mission|Mission Mausam|National Solar Mission",
-          "MATSYA is part of India’s effort to explore the deep ocean with a human-occupied vehicle."
+          "MATSYA is part of India’s effort to explore the deep ocean with a human-occupied vehicle.",
+          [
+            "भारत के मत्स्य पनडुब्बी यान के परीक्षण किस अनुसंधान कार्यक्रम का हिस्सा हैं?",
+            "गहरा महासागर मिशन|राष्ट्रीय क्वांटम मिशन|मिशन मौसम|राष्ट्रीय सौर मिशन",
+            "मत्स्य के ज़रिए भारत मानवयुक्त यान से महासागर की गहराइयों की खोज करना चाहता है।"
+          ]
         ]
       ]
     },
@@ -279,31 +454,56 @@
           1,
           "Which resource should we save by turning off a dripping tap?",
           "Water|Sand|Wind|Sunlight",
-          "India gives special awards for looking after water."
+          "India gives special awards for looking after water.",
+          [
+            "टपकता नल बंद करने से क्या बचता है?",
+            "पानी|रेत|हवा|धूप",
+            "भारत में पानी बचाने के काम के लिए खास पुरस्कार मिलते हैं।"
+          ]
         ],
         [
           2,
           "Where did the President present India’s National Water Awards on 28 December?",
           "New Delhi|Pune|Jaipur|Lucknow",
-          "The ceremony celebrated work to conserve water."
+          "The ceremony celebrated work to conserve water.",
+          [
+            "राष्ट्रपति ने 28 दिसंबर को भारत के राष्ट्रीय जल पुरस्कार कहाँ दिए?",
+            "नई दिल्ली|पुणे|जयपुर|लखनऊ",
+            "समारोह में पानी बचाने के लिए किए गए काम को सम्मान मिला।"
+          ]
         ],
         [
           3,
           "Who presented India’s seventh National Water Awards?",
           "Droupadi Murmu|Narendra Modi|Mary Kom|P. V. Sindhu",
-          "India’s President presented the awards in New Delhi."
+          "India’s President presented the awards in New Delhi.",
+          [
+            "भारत के सातवें राष्ट्रीय जल पुरस्कार किसने दिए?",
+            "द्रौपदी मुर्मु|नरेंद्र मोदी|मैरी कॉम|पी. वी. सिंधु",
+            "भारत की राष्ट्रपति ने नई दिल्ली में ये पुरस्कार दिए।"
+          ]
         ],
         [
           4,
           "Which edition of the National Water Awards took place in New Delhi in December 2026?",
           "Seventh|Fourth|Fifth|Ninth",
-          "The President called for careful water use in everyday life."
+          "The President called for careful water use in everyday life.",
+          [
+            "दिसंबर 2026 में नई दिल्ली में राष्ट्रीय जल पुरस्कारों का कौन सा संस्करण आयोजित हुआ?",
+            "सातवाँ|चौथा|पाँचवाँ|नौवाँ",
+            "राष्ट्रपति ने रोज़मर्रा के कामों में पानी का सावधानी से उपयोग करने की अपील की।"
+          ]
         ],
         [
           5,
           "Which technique did the President highlight for regional water planning at the 2026 awards?",
           "Satellite monitoring|Radio astronomy|DNA sequencing|Particle scattering",
-          "Satellite observations can help planners study water resources across large areas."
+          "Satellite observations can help planners study water resources across large areas.",
+          [
+            "राष्ट्रपति ने 2026 के पुरस्कार समारोह में क्षेत्रीय जल नियोजन के लिए किस तकनीक पर ज़ोर दिया?",
+            "उपग्रह से निगरानी|रेडियो खगोल विज्ञान|डीएनए अनुक्रमण|कणों का प्रकीर्णन",
+            "उपग्रहों से मिली जानकारी बड़े क्षेत्रों में जल संसाधनों के अध्ययन में सहायक होती है।"
+          ]
         ]
       ]
     },
@@ -317,31 +517,56 @@
           1,
           "What shines together in the group called NGC 602?",
           "Stars|Bicycles|Mountains|Fish",
-          "A space telescope took a picture of this group of stars."
+          "A space telescope took a picture of this group of stars.",
+          [
+            "एनजीसी 602 नाम के समूह में क्या एक साथ चमकते हैं?",
+            "तारे|साइकिलें|पहाड़|मछलियाँ",
+            "अंतरिक्ष में लगी एक दूरबीन ने इन तारों की तस्वीर ली।"
+          ]
         ],
         [
           2,
           "What is NGC 602 in NASA’s December picture?",
           "A group of stars|A volcano|A river|A deep sea fish",
-          "A group of stars like this is called a star cluster."
+          "A group of stars like this is called a star cluster.",
+          [
+            "नासा की दिसंबर की तस्वीर में दिखने वाला एनजीसी 602 क्या है?",
+            "तारों का समूह|एक ज्वालामुखी|एक नदी|गहरे समुद्र की मछली",
+            "ऐसे समूह को तारागुच्छ भी कहते हैं।"
+          ]
         ],
         [
           3,
           "Which galaxy contains the star cluster NGC 602 in the new Webb feature?",
           "Small Magellanic Cloud|Milky Way|Andromeda Galaxy|Whirlpool Galaxy",
-          "Webb photographed this cluster in one of the Milky Way’s neighbouring galaxies."
+          "Webb photographed this cluster in one of the Milky Way’s neighbouring galaxies.",
+          [
+            "वेब की नई तस्वीर का तारागुच्छ एनजीसी 602 किस आकाशगंगा में है?",
+            "छोटा मैगेलैनिक बादल|मंदाकिनी|एंड्रोमेडा आकाशगंगा|व्हर्लपूल आकाशगंगा",
+            "वेब ने हमारी मंदाकिनी की एक पड़ोसी आकाशगंगा में इस तारागुच्छ की तस्वीर ली।"
+          ]
         ],
         [
           4,
           "Which gas formed the two shells that may have collided before NGC 602 began forming stars?",
           "Hydrogen|Oxygen|Chlorine|Helium",
-          "Scientists think two shells of hydrogen came together about eight million years ago."
+          "Scientists think two shells of hydrogen came together about eight million years ago.",
+          [
+            "एनजीसी 602 में तारे बनने से पहले संभवतः टकराने वाले दो गैसीय खोल किस गैस से बने थे?",
+            "हाइड्रोजन|ऑक्सीजन|क्लोरीन|हीलियम",
+            "वैज्ञानिकों का अनुमान है कि हाइड्रोजन के ये खोल लगभग 80 लाख वर्ष पहले मिले थे।"
+          ]
         ],
         [
           5,
           "When did the first stars in NGC 602 begin shining, according to NASA’s December feature?",
           "4 to 5 million years ago|4 to 5 thousand years ago|8 billion years ago|200 years ago",
-          "The region probably began developing earlier. Another wave of stars appeared about two million years ago."
+          "The region probably began developing earlier. Another wave of stars appeared about two million years ago.",
+          [
+            "नासा की दिसंबर की प्रस्तुति के अनुसार एनजीसी 602 में पहले तारे कब चमकने लगे?",
+            "40 से 50 लाख वर्ष पहले|4 से 5 हज़ार वर्ष पहले|8 अरब वर्ष पहले|200 वर्ष पहले",
+            "इस क्षेत्र का विकास संभवतः और पहले शुरू हो गया था। लगभग 20 लाख वर्ष पहले तारों का एक और समूह बना।"
+          ]
         ]
       ]
     },
@@ -355,31 +580,56 @@
           1,
           "Which tool collects rain so we can measure it?",
           "Rain gauge|Clock|Ruler alone|Compass",
-          "A rain gauge catches rain. India added more of these tools in 2026."
+          "A rain gauge catches rain. India added more of these tools in 2026.",
+          [
+            "बारिश का पानी इकट्ठा करके उसे किससे मापते हैं?",
+            "वर्षामापी|घड़ी|सिर्फ़ स्केल|दिशासूचक यंत्र",
+            "वर्षामापी में बारिश का पानी जमा होता है। भारत ने 2026 में और वर्षामापी लगाए।"
+          ]
         ],
         [
           2,
           "Which of these does a weather radar help people follow?",
           "Rain clouds|School buses|Chess pieces|Books",
-          "Weather radar helps people watch rain move. India reported 54 Doppler weather radars."
+          "Weather radar helps people watch rain move. India reported 54 Doppler weather radars.",
+          [
+            "मौसम का रडार किसकी चाल पर नज़र रखने में मदद करता है?",
+            "बारिश वाले बादल|स्कूल बसें|शतरंज के मोहरे|किताबें",
+            "रडार बताता है कि बारिश किस ओर बढ़ रही है। भारत ने मौसम की जानकारी देने वाले 54 डॉप्लर रडार की सूचना दी।"
+          ]
         ],
         [
           3,
           "India increased its weather radar network from 47 to 54. How many radars were added?",
           "7|5|9|11",
-          "The increase is 54 minus 47. More radars help scientists track storms."
+          "The increase is 54 minus 47. More radars help scientists track storms.",
+          [
+            "भारत में मौसम रडारों की संख्या 47 से 54 हुई। कितने नए रडार जुड़े?",
+            "7|5|9|11",
+            "54 − 47 = 7। अधिक रडार होने से वैज्ञानिकों को तूफ़ानों पर नज़र रखने में मदद मिलती है।"
+          ]
         ],
         [
           4,
           "Which weather prediction system became operational in India in 2026 and combines air, land, ocean and sea ice?",
           "Mithuna|MATSYA|Sagar Manthan|Aditya-L1",
-          "Mithuna brings different parts of the Earth system into one medium-range forecast."
+          "Mithuna brings different parts of the Earth system into one medium-range forecast.",
+          [
+            "भारत में 2026 में चालू हुई कौन सी मौसम पूर्वानुमान प्रणाली वायुमंडल, भूमि, महासागर और समुद्री बर्फ़ को जोड़ती है?",
+            "मिथुन|मत्स्य|सागर मंथन|आदित्य-एल1",
+            "मिथुन पृथ्वी के विभिन्न घटकों को एक साथ लेकर मध्यम अवधि का पूर्वानुमान बनाती है।"
+          ]
         ],
         [
           5,
           "How many members are in the ensemble used by the new Mithuna forecasting system?",
           "44|47|54|72",
-          "An ensemble compares several forecast runs to see how predictions can vary."
+          "An ensemble compares several forecast runs to see how predictions can vary.",
+          [
+            "नई मिथुन पूर्वानुमान प्रणाली के समूह में कितने सदस्य हैं?",
+            "44|47|54|72",
+            "पूर्वानुमान के कई मॉडल परिणामों की तुलना से पता चलता है कि अनुमानों में कितना अंतर हो सकता है।"
+          ]
         ]
       ]
     },
@@ -393,31 +643,56 @@
           1,
           "What did NASA move towards a launch pad on 28 December?",
           "A rocket|A boat|A bicycle|A kite",
-          "A special slow vehicle carried the rocket for a test."
+          "A special slow vehicle carried the rocket for a test.",
+          [
+            "नासा 28 दिसंबर को क्या प्रक्षेपण स्थल की ओर ले गया?",
+            "रॉकेट|नाव|साइकिल|पतंग",
+            "जाँच के लिए एक खास गाड़ी रॉकेट को धीरे-धीरे ले गई।"
+          ]
         ],
         [
           2,
           "Which US state is home to the Kennedy Space Center where NASA moved its Artemis III rocket for a test?",
           "Florida|Texas|Ohio|Hawaii",
-          "The team moved part of the rocket towards a launch pad in Florida."
+          "The team moved part of the rocket towards a launch pad in Florida.",
+          [
+            "नासा के आर्टेमिस 3 रॉकेट की जाँच के लिए चुना गया केनेडी अंतरिक्ष केंद्र अमेरिका के किस राज्य में है?",
+            "फ़्लोरिडा|टेक्सस|ओहायो|हवाई",
+            "टीम ने रॉकेट के एक हिस्से को फ़्लोरिडा में प्रक्षेपण स्थल की ओर पहुँचाया।"
+          ]
         ],
         [
           3,
           "What carried the Artemis III test rocket to the pad in December?",
           "A crawler-transporter|A helicopter|A cargo plane|A submarine",
-          "The crawler moves slowly with the rocket standing on its mobile platform."
+          "The crawler moves slowly with the rocket standing on its mobile platform.",
+          [
+            "दिसंबर में आर्टेमिस 3 के परीक्षण रॉकेट को प्रक्षेपण स्थल तक क्या ले गया?",
+            "क्रॉलर-ट्रांसपोर्टर|हेलीकॉप्टर|मालवाहक विमान|पनडुब्बी",
+            "रॉकेट एक चलते मंच पर खड़ा रहता है और क्रॉलर उसे धीरे-धीरे ले जाता है।"
+          ]
         ],
         [
           4,
           "What did NASA plan to practise at the pad after moving the Artemis III rocket on 28 December?",
           "Loading propellants|Landing on Mars|Releasing a weather balloon|Opening a solar sail",
-          "The tanking test lets teams practise filling the rocket’s core stage."
+          "The tanking test lets teams practise filling the rocket’s core stage.",
+          [
+            "नासा ने 28 दिसंबर को आर्टेमिस 3 रॉकेट ले जाने के बाद प्रक्षेपण स्थल पर किस अभ्यास की योजना बनाई?",
+            "प्रणोदक भरना|मंगल पर उतरना|मौसम का गुब्बारा छोड़ना|सौर पाल खोलना",
+            "इस परीक्षण में टीमें रॉकेट के मुख्य चरण के टैंक भरने का अभ्यास करती हैं।"
+          ]
         ],
         [
           5,
           "Which components were absent from the Artemis III short stack during the December rollout?",
           "Upper stage and Orion|Core stage and boosters|Boosters and launch platform|Core stage and launch platform",
-          "The test configuration included the core stage and solid boosters without the upper stage and spacecraft."
+          "The test configuration included the core stage and solid boosters without the upper stage and spacecraft.",
+          [
+            "दिसंबर में ले जाए गए आर्टेमिस 3 के छोटे परीक्षण ढाँचे में कौन से हिस्से नहीं थे?",
+            "ऊपरी चरण और ओरायन|मुख्य चरण और बूस्टर|बूस्टर और प्रक्षेपण मंच|मुख्य चरण और प्रक्षेपण मंच",
+            "परीक्षण में मुख्य चरण और ठोस ईंधन वाले बूस्टर थे। ऊपरी चरण और अंतरिक्ष यान नहीं थे।"
+          ]
         ]
       ]
     },
@@ -431,31 +706,56 @@
           1,
           "Which of these makes music?",
           "A sarod|A textbook|A shoe|A spoonful of rice",
-          "A young musician played the sarod and spoke about it at a national event."
+          "A young musician played the sarod and spoke about it at a national event.",
+          [
+            "इनमें से किसे बजाकर संगीत सुनाते हैं?",
+            "सरोद|पाठ्यपुस्तक|जूता|एक चम्मच चावल",
+            "एक युवा संगीतकार ने सरोद बजाया और एक राष्ट्रीय कार्यक्रम में इसके बारे में बताया।"
+          ]
         ],
         [
           2,
           "Which instrument did a young award winner play to perform 11 ragas?",
           "Sarod|Flute|Tabla|Trumpet",
-          "At a meeting with the Prime Minister, the musician described playing 11 ragas on 11 sarods."
+          "At a meeting with the Prime Minister, the musician described playing 11 ragas on 11 sarods.",
+          [
+            "एक युवा पुरस्कार विजेता ने 11 राग बजाने के लिए कौन सा वाद्य चुना?",
+            "सरोद|बाँसुरी|तबला|तुरही",
+            "प्रधानमंत्री से मुलाकात के दौरान युवा संगीतकार ने 11 सरोदों पर 11 राग बजाने की बात बताई।"
+          ]
         ],
         [
           3,
           "How many ragas did the young sarod player tell the Prime Minister he performed?",
           "11|7|15|21",
-          "He used a different sarod for each raga in his record attempt."
+          "He used a different sarod for each raga in his record attempt.",
+          [
+            "युवा सरोद वादक ने प्रधानमंत्री को कितने राग बजाने के बारे में बताया?",
+            "11|7|15|21",
+            "रिकॉर्ड बनाने के प्रयास में उन्होंने हर राग के लिए अलग सरोद बजाया।"
+          ]
         ],
         [
           4,
           "Which award connected the children who met India’s Prime Minister on 28 December?",
           "Rashtriya Bal Puraskar|Arjuna Award|Dronacharya Award|National Water Award",
-          "The group included children recognised for achievements in music, sport and farming."
+          "The group included children recognised for achievements in music, sport and farming.",
+          [
+            "भारत के प्रधानमंत्री से 28 दिसंबर को मिले बच्चों को कौन सा पुरस्कार मिला था?",
+            "राष्ट्रीय बाल पुरस्कार|अर्जुन पुरस्कार|द्रोणाचार्य पुरस्कार|राष्ट्रीय जल पुरस्कार",
+            "इन बच्चों को संगीत, खेल और खेती जैसे क्षेत्रों में उपलब्धियों के लिए सम्मान मिला।"
+          ]
         ],
         [
           5,
           "What kind of museum did the young sarod player describe during the Prime Minister’s interaction?",
           "Historical musical instruments|Ancient coins|Railway engines|Cricket equipment",
-          "He spoke about a collection of 30 instruments set up by his father and teacher."
+          "He spoke about a collection of 30 instruments set up by his father and teacher.",
+          [
+            "प्रधानमंत्री से बातचीत में युवा सरोद वादक ने किस प्रकार के संग्रहालय का वर्णन किया?",
+            "ऐतिहासिक वाद्य यंत्र|प्राचीन सिक्के|रेल इंजन|क्रिकेट के उपकरण",
+            "उन्होंने अपने पिता और गुरु द्वारा तैयार किए गए 30 वाद्य यंत्रों के संग्रह की बात की।"
+          ]
         ]
       ]
     },
@@ -469,31 +769,56 @@
           1,
           "What do players move when they play chess?",
           "Pieces|Wheels|Shuttlecocks|Bats",
-          "Lei Tingjie won a world chess title in December."
+          "Lei Tingjie won a world chess title in December.",
+          [
+            "शतरंज खेलते समय खिलाड़ी क्या चलाते हैं?",
+            "मोहरे|पहिए|शटलकॉक|बल्ले",
+            "दिसंबर में लेई तिंगजिए ने शतरंज का विश्व खिताब जीता।"
+          ]
         ],
         [
           2,
           "Which country does women’s rapid chess champion Lei Tingjie represent?",
           "China|India|Italy|Egypt",
-          "Lei won four games in a row late in the championship."
+          "Lei won four games in a row late in the championship.",
+          [
+            "महिला रैपिड शतरंज चैंपियन लेई तिंगजिए किस देश की ओर से खेलती हैं?",
+            "चीन|भारत|इटली|मिस्र",
+            "प्रतियोगिता के आखिरी दौर में लेई ने लगातार चार बाज़ियाँ जीतीं।"
+          ]
         ],
         [
           3,
           "Who won the women’s World Rapid chess title in 2026?",
           "Lei Tingjie|Tan Zhongyi|Kateryna Lagno|Mariya Muzychuk",
-          "The Chinese player finished strongly to win the title."
+          "The Chinese player finished strongly to win the title.",
+          [
+            "वर्ष 2026 में महिला विश्व रैपिड शतरंज खिताब किसने जीता?",
+            "लेई तिंगजिए|तान झोंगयी|कतेरीना लाग्नो|मारिया मुज़ीचुक",
+            "चीन की खिलाड़ी ने अंतिम दौर में शानदार प्रदर्शन करके खिताब जीता।"
+          ]
         ],
         [
           4,
           "Which city hosted the 2026 world rapid chess titles won by Pranav and Lei?",
           "Istanbul|Oslo|Paris|New Delhi",
-          "The new open and women’s champions were crowned in Istanbul."
+          "The new open and women’s champions were crowned in Istanbul.",
+          [
+            "प्रणव और लेई ने 2026 के विश्व रैपिड शतरंज खिताब किस शहर में जीते?",
+            "इस्तांबुल|ओस्लो|पेरिस|नई दिल्ली",
+            "ओपन और महिला वर्ग के नए चैंपियन इस्तांबुल में बने।"
+          ]
         ],
         [
           5,
           "Who was the first Indian to win the World Rapid title, nine years before Pranav V?",
           "Viswanathan Anand|Arjun Erigaisi|D. Gukesh|Vidit Gujrathi",
-          "Anand won in 2017. Pranav followed in 2026."
+          "Anand won in 2017. Pranav followed in 2026.",
+          [
+            "प्रणव वी से नौ वर्ष पहले विश्व रैपिड खिताब जीतने वाले पहले भारतीय कौन थे?",
+            "विश्वनाथन आनंद|अर्जुन एरिगैसी|डी. गुकेश|विदित गुजराती",
+            "आनंद ने 2017 में और प्रणव ने 2026 में यह खिताब जीता।"
+          ]
         ]
       ]
     },
@@ -507,31 +832,56 @@
           1,
           "Which place is covered by a huge sheet of ice?",
           "Antarctica|The Sahara|The Thar Desert|Mumbai",
-          "Indian scientists travel to Antarctica to study the icy continent."
+          "Indian scientists travel to Antarctica to study the icy continent.",
+          [
+            "कौन सी जगह बर्फ़ की बहुत बड़ी चादर से ढकी है?",
+            "अंटार्कटिका|सहारा|थार का रेगिस्तान|मुंबई",
+            "भारत के वैज्ञानिक इस बर्फ़ीले महाद्वीप का अध्ययन करने वहाँ जाते हैं।"
+          ]
         ],
         [
           2,
           "Which cold continent did India send its 46th scientific expedition to?",
           "Antarctica|Australia|Africa|Europe",
-          "Scientists from India also went north to study the Arctic."
+          "Scientists from India also went north to study the Arctic.",
+          [
+            "भारत ने अपना 46वाँ वैज्ञानिक दल किस ठंडे महाद्वीप पर भेजा?",
+            "अंटार्कटिका|ऑस्ट्रेलिया|अफ़्रीका|यूरोप",
+            "भारत के वैज्ञानिक आर्कटिक का अध्ययन करने उत्तर की ओर भी गए।"
+          ]
         ],
         [
           3,
           "In which mountain range are the Gangotri and Satopanth glaciers studied by India’s 2026 expedition?",
           "Himalayas|Andes|Alps|Rockies",
-          "The expedition studied these glaciers in the Indian Himalayas."
+          "The expedition studied these glaciers in the Indian Himalayas.",
+          [
+            "भारत के 2026 के अभियान में अध्ययन किए गए गंगोत्री और सतोपंथ हिमनद किस पर्वत शृंखला में हैं?",
+            "हिमालय|एंडीज़|आल्प्स|रॉकी पर्वत",
+            "दल ने भारतीय हिमालय में इन हिमनदों का अध्ययन किया।"
+          ]
         ],
         [
           4,
           "Which numbered Indian scientific expedition to Antarctica was launched in 2026?",
           "46th|16th|36th|56th",
-          "The same review also recorded India’s 16th Arctic expedition."
+          "The same review also recorded India’s 16th Arctic expedition.",
+          [
+            "भारत ने 2026 में अंटार्कटिका के लिए कौन सा वैज्ञानिक अभियान शुरू किया?",
+            "46वाँ|16वाँ|36वाँ|56वाँ",
+            "उसी समीक्षा में भारत के 16वें आर्कटिक अभियान का भी उल्लेख था।"
+          ]
         ],
         [
           5,
           "Which pairing matches the Indian polar expeditions announced in the 2026 review?",
           "Arctic 16 and Antarctic 46|Arctic 46 and Antarctic 16|Arctic 26 and Antarctic 36|Arctic 36 and Antarctic 26",
-          "These are separate programmes in the northern and southern polar regions."
+          "These are separate programmes in the northern and southern polar regions.",
+          [
+            "वर्ष 2026 की समीक्षा में भारत के ध्रुवीय अभियानों की सही जोड़ी कौन सी है?",
+            "आर्कटिक 16 और अंटार्कटिक 46|आर्कटिक 46 और अंटार्कटिक 16|आर्कटिक 26 और अंटार्कटिक 36|आर्कटिक 36 और अंटार्कटिक 26",
+            "ये उत्तरी और दक्षिणी ध्रुवीय क्षेत्रों में चलने वाले अलग-अलग कार्यक्रम हैं।"
+          ]
         ]
       ]
     },
@@ -545,31 +895,56 @@
           1,
           "Which place is right next to the sea?",
           "A beach|A mountain top|An inland desert|A hilltop fort",
-          "India has a new service that tells coastal villages about possible flooding."
+          "India has a new service that tells coastal villages about possible flooding.",
+          [
+            "इनमें से कौन सी जगह समुद्र से बिल्कुल सटी होती है?",
+            "समुद्र तट|पहाड़ की चोटी|समुद्र से दूर रेगिस्तान|पहाड़ी किला",
+            "भारत की एक नई सेवा तटीय गाँवों को बाढ़ की आशंका बताती है।"
+          ]
         ],
         [
           2,
           "Which state got three-day village flood forecasts for its coast in India’s 2026 review?",
           "Kerala|Haryana|Bihar|Punjab",
-          "The service sends forecasts to villages along the Kerala coast."
+          "The service sends forecasts to villages along the Kerala coast.",
+          [
+            "भारत की 2026 की समीक्षा के अनुसार किस राज्य के तटीय गाँवों को तीन दिन पहले बाढ़ का अनुमान मिलने लगा?",
+            "केरल|हरियाणा|बिहार|पंजाब",
+            "यह सेवा केरल के समुद्री किनारे पर बसे गाँवों को बाढ़ का अनुमान भेजती है।"
+          ]
         ],
         [
           3,
           "How far ahead does the new SIVAS service forecast coastal flooding in Kerala?",
           "Three days|Three months|One year|One hour",
-          "It gives village-level forecasts in three languages."
+          "It gives village-level forecasts in three languages.",
+          [
+            "नई सिवास सेवा केरल में तटीय बाढ़ का अनुमान कितने समय पहले देती है?",
+            "तीन दिन|तीन महीने|एक साल|एक घंटा",
+            "इसमें गाँव के स्तर का पूर्वानुमान तीन भाषाओं में मिलता है।"
+          ]
         ],
         [
           4,
           "Alongside Hindi and English, which language does SIVAS use for Kerala’s coastal alerts?",
           "Malayalam|Gujarati|Punjabi|Bengali",
-          "Malayalam helps the service reach people in communities on the Kerala coast."
+          "Malayalam helps the service reach people in communities on the Kerala coast.",
+          [
+            "केरल में तटीय चेतावनियाँ देने के लिए सिवास हिन्दी और अंग्रेज़ी के अलावा किस भाषा का उपयोग करती है?",
+            "मलयालम|गुजराती|पंजाबी|बांग्ला",
+            "मलयालम में चेतावनी मिलने से केरल के तटीय समुदायों तक सूचना पहुँचती है।"
+          ]
         ],
         [
           5,
           "What risk does India’s SIVAS system forecast at village level?",
           "Coastal inundation|Avalanches|Forest fires|Volcanic ash",
-          "The system provides three-day forecasts for places where seawater may flood land."
+          "The system provides three-day forecasts for places where seawater may flood land.",
+          [
+            "भारत की सिवास प्रणाली गाँव के स्तर पर किस जोखिम का पूर्वानुमान देती है?",
+            "तटीय जलभराव|हिमस्खलन|जंगल की आग|ज्वालामुखी की राख",
+            "जहाँ समुद्र का पानी ज़मीन पर बाढ़ ला सकता है, वहाँ के लिए तीन दिन का पूर्वानुमान मिलता है।"
+          ]
         ]
       ]
     },
@@ -583,31 +958,56 @@
           1,
           "Which sport uses a bat, a ball and wickets?",
           "Cricket|Swimming|Cycling|Tennis",
-          "India played Sri Lanka in a cricket match in Pune."
+          "India played Sri Lanka in a cricket match in Pune.",
+          [
+            "किस खेल में बल्ले, गेंद और विकेट का इस्तेमाल होता है?",
+            "क्रिकेट|तैराकी|साइकिल दौड़|टेनिस",
+            "पुणे में भारत और श्रीलंका के बीच क्रिकेट मैच हुआ।"
+          ]
         ],
         [
           2,
           "Which team did India beat in the last T20 cricket match in Pune on 27 December?",
           "Sri Lanka|England|Australia|Bangladesh",
-          "India won all three games of the series."
+          "India won all three games of the series.",
+          [
+            "27 दिसंबर को पुणे में खेले गए आखिरी टी20 क्रिकेट मैच में भारत ने किस टीम को हराया?",
+            "श्रीलंका|इंग्लैंड|ऑस्ट्रेलिया|बांग्लादेश",
+            "भारत ने इस शृंखला के तीनों मैच जीते।"
+          ]
         ],
         [
           3,
           "By how many runs did India beat Sri Lanka in the final T20 international in Pune?",
           "17|7|27|37",
-          "India defended a total of 259 to complete a 3–0 series win."
+          "India defended a total of 259 to complete a 3–0 series win.",
+          [
+            "पुणे के अंतिम टी20 अंतरराष्ट्रीय मैच में भारत ने श्रीलंका को कितने रन से हराया?",
+            "17|7|27|37",
+            "भारत ने 259 रन के अपने स्कोर का बचाव करके शृंखला 3–0 से जीती।"
+          ]
         ],
         [
           4,
           "Which two cities hosted India’s wins before the December T20 series finale in Pune?",
           "Rajkot and Cuttack|Pune and Mumbai|Kolkata and Chennai|Delhi and Hyderabad",
-          "The first two wins secured the series before the third match in Pune."
+          "The first two wins secured the series before the third match in Pune.",
+          [
+            "दिसंबर की टी20 शृंखला के अंतिम पुणे मैच से पहले भारत ने किन दो शहरों में जीत दर्ज की थी?",
+            "राजकोट और कटक|पुणे और मुंबई|कोलकाता और चेन्नई|दिल्ली और हैदराबाद",
+            "पहले दो मैच जीतकर भारत ने पुणे के तीसरे मैच से पहले ही शृंखला जीत ली थी।"
+          ]
         ],
         [
           5,
           "India scored 259 and won the Pune T20 by 17 runs. What total did Sri Lanka reach?",
           "242|241|243|276",
-          "A 17-run margin means Sri Lanka finished on 259 minus 17."
+          "A 17-run margin means Sri Lanka finished on 259 minus 17.",
+          [
+            "भारत ने पुणे टी20 में 259 रन बनाए और 17 रन से जीत हासिल की। श्रीलंका ने कितने रन बनाए?",
+            "242|241|243|276",
+            "श्रीलंका ने भारत से 17 रन कम बनाए। 259 − 17 = 242।"
+          ]
         ]
       ]
     },
@@ -621,31 +1021,56 @@
           1,
           "Which of these can grow into a new plant?",
           "A seed|A pebble|A marble|A coin",
-          "Indian researchers test new varieties of seeds to help farmers."
+          "Indian researchers test new varieties of seeds to help farmers.",
+          [
+            "इनमें से किससे नया पौधा उग सकता है?",
+            "बीज|कंकड़|कंचा|सिक्का",
+            "भारतीय वैज्ञानिक किसानों की मदद के लिए नई किस्मों के बीज परखते हैं।"
+          ]
         ],
         [
           2,
           "Which of these crops is a pulse studied by Indian farm scientists?",
           "Pigeonpea|Sugarcane|Cotton|Tea",
-          "Pigeonpea is also known as arhar or toor. It is used to make dal."
+          "Pigeonpea is also known as arhar or toor. It is used to make dal.",
+          [
+            "इनमें से कौन सी दलहन की फसल है जिसका अध्ययन भारतीय कृषि वैज्ञानिक करते हैं?",
+            "अरहर|गन्ना|कपास|चाय",
+            "अरहर को तूर भी कहते हैं। इससे दाल बनती है।"
+          ]
         ],
         [
           3,
           "Indian scientists developed 31 pulse varieties and 32 oilseed varieties in 2026. How many in all?",
           "63|53|61|64",
-          "The Indian Council of Agricultural Research reported both groups in its year-end review."
+          "The Indian Council of Agricultural Research reported both groups in its year-end review.",
+          [
+            "भारतीय वैज्ञानिकों ने 2026 में दलहन की 31 और तिलहन की 32 किस्में विकसित कीं। कुल कितनी किस्में हुईं?",
+            "63|53|61|64",
+            "31 + 32 = 63। भारतीय कृषि अनुसंधान परिषद ने साल की समीक्षा में दोनों के आँकड़े दिए।"
+          ]
         ],
         [
           4,
           "Asha, featured in the 2026 agricultural research review, is a variety of which crop?",
           "Pigeonpea|Mustard|Groundnut|Wheat",
-          "Researchers produced a detailed reference genome for this variety to help crop breeders."
+          "Researchers produced a detailed reference genome for this variety to help crop breeders.",
+          [
+            "कृषि अनुसंधान की 2026 की समीक्षा में उल्लिखित आशा किस फसल की किस्म है?",
+            "अरहर|सरसों|मूँगफली|गेहूँ",
+            "शोधकर्ताओं ने नई किस्में विकसित करने में मदद के लिए इसका विस्तृत संदर्भ जीनोम तैयार किया।"
+          ]
         ],
         [
           5,
           "What was the scientific achievement reported for the pigeonpea variety Asha in 2026?",
           "A complete annotated reference genome|A new weather radar|An ocean temperature record|A new type of grain silo",
-          "The genome gives breeders a detailed map for studying useful traits such as resilience to weather."
+          "The genome gives breeders a detailed map for studying useful traits such as resilience to weather.",
+          [
+            "वर्ष 2026 में अरहर की आशा किस्म से जुड़ी किस वैज्ञानिक उपलब्धि की जानकारी दी गई?",
+            "पूर्ण और व्याख्या सहित संदर्भ जीनोम|नया मौसम रडार|समुद्री तापमान का रिकॉर्ड|अनाज भंडारण की नई कोठी",
+            "जीनोम वैज्ञानिकों को मौसम सहने की क्षमता जैसे उपयोगी गुणों का अध्ययन करने के लिए विस्तृत आनुवंशिक नक्शा देता है।"
+          ]
         ]
       ]
     },
@@ -659,31 +1084,56 @@
           1,
           "Which star does India’s Aditya-L1 watch?",
           "The Sun|Sirius|Polaris|Vega",
-          "Our Sun is a star. Aditya-L1 observes it from space."
+          "Our Sun is a star. Aditya-L1 observes it from space.",
+          [
+            "भारत का आदित्य-एल1 किस तारे को देखता है?",
+            "सूर्य|सिरियस|ध्रुव तारा|वेगा",
+            "सूर्य भी एक तारा है। आदित्य-एल1 अंतरिक्ष से इसे देखता है।"
+          ]
         ],
         [
           2,
           "What does India’s Aditya-L1 study?",
           "The Sun|The Moon|Mars|Saturn",
-          "Aditya-L1 spotted tiny flashes of light before larger bursts on the Sun."
+          "Aditya-L1 spotted tiny flashes of light before larger bursts on the Sun.",
+          [
+            "भारत का आदित्य-एल1 किसका अध्ययन करता है?",
+            "सूर्य|चंद्रमा|मंगल|शनि",
+            "आदित्य-एल1 ने सूर्य पर बड़े विस्फोटों से पहले रोशनी की छोटी-छोटी चमक देखीं।"
+          ]
         ],
         [
           3,
           "What did Aditya-L1 detect before some powerful solar flares, according to ISRO’s December review?",
           "Brief flashes of light|New moons|Dust storms on Mars|Rings around Earth",
-          "The short brightenings appeared before major bursts of energy from the Sun."
+          "The short brightenings appeared before major bursts of energy from the Sun.",
+          [
+            "इसरो की दिसंबर की समीक्षा के अनुसार कुछ शक्तिशाली सौर ज्वालाओं से पहले आदित्य-एल1 ने क्या देखा?",
+            "रोशनी की क्षणिक चमक|नए चाँद|मंगल पर धूल के तूफ़ान|पृथ्वी के चारों ओर छल्ले",
+            "सूर्य से बड़ी मात्रा में ऊर्जा निकलने से पहले थोड़ी देर के लिए चमक बढ़ी।"
+          ]
         ],
         [
           4,
           "Which European mission worked with Aditya-L1 to study solar eruptions near their source?",
           "Proba-3|Rosetta|Gaia|BepiColombo",
-          "The two missions used instruments called coronagraphs to observe the outer Sun."
+          "The two missions used instruments called coronagraphs to observe the outer Sun.",
+          [
+            "सौर विस्फोटों का उनके स्रोत के पास अध्ययन करने के लिए किस यूरोपीय मिशन ने आदित्य-एल1 के साथ काम किया?",
+            "प्रोबा-3|रोसेटा|गाया|बेपीकोलंबो",
+            "दोनों मिशनों ने सूर्य के बाहरी हिस्से को देखने के लिए कोरोनाग्राफ़ उपकरण इस्तेमाल किए।"
+          ]
         ],
         [
           5,
           "ISRO reported an analysis of 47 major solar flares. Which Aditya-L1 instrument provided the X-ray observations?",
           "SoLEXS|VELC|SUIT|ASPEX",
-          "The Solar Low Energy X-ray Spectrometer helped scientists study changes in iron fluorescence."
+          "The Solar Low Energy X-ray Spectrometer helped scientists study changes in iron fluorescence.",
+          [
+            "इसरो ने 47 बड़ी सौर ज्वालाओं का विश्लेषण बताया। एक्स-किरणों के प्रेक्षण आदित्य-एल1 के किस उपकरण ने दिए?",
+            "सोलेक्स (SoLEXS)|वीईएलसी (VELC)|सूट (SUIT)|एस्पेक्स (ASPEX)",
+            "कम ऊर्जा वाली सौर एक्स-किरणों के इस स्पेक्ट्रोमीटर ने लोहे की प्रतिदीप्ति में बदलाव समझने में मदद की।"
+          ]
         ]
       ]
     },
@@ -697,31 +1147,56 @@
           1,
           "Where did the Vikram lander hop?",
           "The Moon|A lake|A forest|The Sun",
-          "Vikram made a small hop on the Moon to help scientists learn more."
+          "Vikram made a small hop on the Moon to help scientists learn more.",
+          [
+            "विक्रम लैंडर ने कहाँ छलाँग लगाई?",
+            "चाँद पर|झील में|जंगल में|सूर्य पर",
+            "विक्रम की छोटी सी छलाँग से वैज्ञानिकों को चाँद के बारे में और जानकारी मिली।"
+          ]
         ],
         [
           2,
           "What did scientists learn about when they studied the hop of India’s Vikram lander?",
           "Moon soil|Ocean waves|Rain clouds|River fish",
-          "The soil at the landing site has different layers."
+          "The soil at the landing site has different layers.",
+          [
+            "भारत के विक्रम लैंडर की छलाँग का अध्ययन करके वैज्ञानिकों ने किसके बारे में जाना?",
+            "चाँद की मिट्टी|समुद्र की लहरें|बारिश वाले बादल|नदी की मछलियाँ",
+            "जहाँ विक्रम उतरा था, वहाँ चाँद की मिट्टी में अलग-अलग परतें हैं।"
+          ]
         ],
         [
           3,
           "Which Indian mission included the Vikram lander that hopped at the Shiv Shakti site?",
           "Chandrayaan-3|Aditya-L1|Mangalyaan|AstroSat",
-          "ISRO’s review explains what the hop revealed about the ground on the Moon."
+          "ISRO’s review explains what the hop revealed about the ground on the Moon.",
+          [
+            "शिव शक्ति स्थल पर छलाँग लगाने वाला विक्रम लैंडर किस भारतीय मिशन का हिस्सा था?",
+            "चंद्रयान-3|आदित्य-एल1|मंगलयान|एस्ट्रोसैट",
+            "इसरो की समीक्षा में बताया गया कि इस छलाँग से चाँद की सतह के बारे में क्या पता चला।"
+          ]
         ],
         [
           4,
           "What did the Vikram hop suggest about soil at the Shiv Shakti site?",
           "It varies in layers|It is entirely liquid|It is pure iron|It is the same at every depth",
-          "The experiment helped scientists study the structure of the surface material."
+          "The experiment helped scientists study the structure of the surface material.",
+          [
+            "विक्रम की छलाँग से शिव शक्ति स्थल की मिट्टी के बारे में क्या संकेत मिला?",
+            "अलग-अलग परतों में भिन्नता है|यह पूरी तरह तरल है|यह शुद्ध लोहा है|हर गहराई पर एक जैसी है",
+            "इस प्रयोग ने वैज्ञानिकों को सतह की सामग्री की बनावट समझने में मदद की।"
+          ]
         ],
         [
           5,
           "Which mission’s radar contributed to ISRO’s 2026 report on possible ice beneath the lunar south polar surface?",
           "Chandrayaan-2|AstroSat|Aditya-L1|Mars Orbiter Mission",
-          "Dual-frequency radar observations helped scientists investigate ice below the Moon’s surface."
+          "Dual-frequency radar observations helped scientists investigate ice below the Moon’s surface.",
+          [
+            "इसरो की 2026 की रिपोर्ट में चंद्रमा के दक्षिणी ध्रुव की सतह के नीचे संभावित बर्फ़ के अध्ययन में किस मिशन का रडार काम आया?",
+            "चंद्रयान-2|एस्ट्रोसैट|आदित्य-एल1|मंगल कक्षीय मिशन",
+            "दो आवृत्तियों पर किए गए रडार प्रेक्षणों ने सतह के नीचे बर्फ़ की संभावना जाँचने में मदद की।"
+          ]
         ]
       ]
     },
@@ -735,31 +1210,56 @@
           1,
           "What opens like a big umbrella to slow a fall through the air?",
           "A parachute|A hammer|A whistle|A wheel",
-          "India tested a new parachute design in December."
+          "India tested a new parachute design in December.",
+          [
+            "हवा में नीचे गिरने की रफ़्तार घटाने के लिए क्या बड़ी छतरी की तरह खुलता है?",
+            "पैराशूट|हथौड़ा|सीटी|पहिया",
+            "भारत ने दिसंबर में नए तरह के पैराशूट की जाँच की।"
+          ]
         ],
         [
           2,
           "Which state hosted ISRO’s December parachute test at Sheopur?",
           "Madhya Pradesh|Gujarat|Kerala|Assam",
-          "ISRO tested the main parachute design at Sheopur on 15 December."
+          "ISRO tested the main parachute design at Sheopur on 15 December.",
+          [
+            "इसरो ने दिसंबर में जिस श्योपुर में पैराशूट की जाँच की, वह किस राज्य में है?",
+            "मध्य प्रदेश|गुजरात|केरल|असम",
+            "इसरो ने 15 दिसंबर को श्योपुर में मुख्य पैराशूट की बनावट को परखा।"
+          ]
         ],
         [
           3,
           "What was ISRO testing at Sheopur on 15 December 2026?",
           "A new main parachute|A lunar rover|A weather radar|A deep-sea camera",
-          "The design slows the opening of the parachute in stages."
+          "The design slows the opening of the parachute in stages.",
+          [
+            "इसरो ने 15 दिसंबर 2026 को श्योपुर में किसका परीक्षण किया?",
+            "नया मुख्य पैराशूट|चंद्र रोवर|मौसम रडार|गहरे समुद्र का कैमरा",
+            "इस बनावट में पैराशूट धीरे-धीरे कई चरणों में खुलता है।"
+          ]
         ],
         [
           4,
           "Why did ISRO test opening the new parachute in stages?",
           "To reduce the sudden force|To increase the falling speed|To make solar power|To measure sea depth",
-          "Letting the canopy open in stages reduces the load when it fills with air."
+          "Letting the canopy open in stages reduces the load when it fills with air.",
+          [
+            "इसरो ने नए पैराशूट को चरणों में खोलने का परीक्षण क्यों किया?",
+            "अचानक लगने वाला बल घटाने के लिए|गिरने की गति बढ़ाने के लिए|सौर ऊर्जा बनाने के लिए|समुद्र की गहराई मापने के लिए",
+            "कपड़े की छतरी को चरणों में खोलने से उसमें हवा भरते समय कम ज़ोर पड़ता है।"
+          ]
         ],
         [
           5,
           "Which method did ISRO highlight in its December test to limit main parachute opening loads?",
           "Two-stage reefing|Orbital docking|Gravity assist|Cryogenic cooling",
-          "Reefing limits how quickly the canopy opens, reducing stress on the system."
+          "Reefing limits how quickly the canopy opens, reducing stress on the system.",
+          [
+            "दिसंबर के परीक्षण में मुख्य पैराशूट खुलते समय भार घटाने के लिए इसरो ने किस विधि को प्रमुखता दी?",
+            "दो चरणों में रीफ़िंग|कक्षा में डॉकिंग|गुरुत्वीय सहायता|अतिनिम्न ताप पर शीतलन",
+            "रीफ़िंग में छतरी के खुलने की गति सीमित की जाती है। इससे पूरे तंत्र पर कम तनाव पड़ता है।"
+          ]
         ]
       ]
     }

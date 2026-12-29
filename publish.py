@@ -54,7 +54,9 @@ def compile_feed(files, today):
             check(topic in TOPICS and trusted(source), f"Invalid source or topic for {slug}")
             check(0 <= (publication - date).days <= 13, f"Outdated or future report {slug}")
             check(story["cards"], f"No cards for {slug}")
-            for level, prompt, options, why in story["cards"]:
+            for card in story["cards"]:
+                check(isinstance(card, list) and len(card) == 5, f"Missing Hindi card for {slug}")
+                level, prompt, options, why, translation = card
                 check(type(level) is int and 1 <= level <= 5, f"Invalid band {slug}")
                 uid = f"edition-{date}-{slug}-{level}"
                 choices = options.split("|")
@@ -62,12 +64,22 @@ def compile_feed(files, today):
                       and len({c.casefold() for c in choices}) == 4, f"Invalid answers {uid}")
                 check(clean(prompt, 200) and prompt.endswith("?") and clean(why, 360),
                       f"Invalid text {uid}")
+                check(isinstance(translation, list) and len(translation) == 3
+                      and all(isinstance(t, str) for t in translation), f"Missing Hindi translation {uid}")
+                question, translated, note = translation
+                answers = translated.split("|")
+                check(clean(question, 320) and question.endswith("?") and clean(note, 540)
+                      and all(re.search(r"[\u0904-\u0939]", t) for t in (question, note)),
+                      f"Invalid Hindi text {uid}")
+                check(len(answers) == 4 and len({a.casefold() for a in answers}) == 4
+                      and all(clean(a, 120) for a in answers), f"Invalid Hindi answers {uid}")
+                hindi = dict(prompt=question, choices=dict(zip(choices, answers)), explanation=note)
                 normal = " ".join(prompt.casefold().split())
                 check(uid not in seen and normal not in prompts, f"Duplicate card {uid}")
                 seen.add(uid)
                 prompts.add(normal)
                 all_items.append(dict(id=uid, level=level, date=str(date), topic=topic,
-                                      source=source, prompt=prompt, choices=choices, explanation=why))
+                                      source=source, prompt=prompt, choices=choices, explanation=why, hi=hindi))
     check(latest is not None, "No approved editions")
     publication, revision = latest
     ordered = sorted(all_items, key=lambda q: q["date"], reverse=True)
@@ -103,7 +115,12 @@ def main():
                   "Bump the edition revision or publication date")
             lookup = {row["id"]: row for row in old["items"]}
             for row in feed["items"]:
-                check(lookup.get(row["id"], row) == row, "Use a new key for a corrected question")
+                prior = lookup.get(row["id"])
+                if prior is not None:
+                    # Allow adding translations to an older English-only card once.
+                    check(prior == row or ("hi" not in prior and prior == {
+                        key: value for key, value in row.items() if key != "hi"
+                    }), "Use a new key for a corrected question")
         temp = path.with_suffix(".tmp")
         temp.write_bytes(output)
         temp.replace(path)
