@@ -1,0 +1,767 @@
+{
+  "status": "approved",
+  "published": "2026-12-29",
+  "revision": 1,
+  "stories": [
+    {
+      "key": "rapid",
+      "date": "2026-12-29",
+      "topic": "Sports",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356385&lang=2&reg=48",
+      "cards": [
+        [
+          1,
+          "Which game uses a king and a queen on a board?",
+          "Chess|Cricket|Tennis|Hockey",
+          "India celebrated Pranav V for winning a world chess title."
+        ],
+        [
+          2,
+          "Which game did India’s Pranav V win a world title in this December?",
+          "Chess|Table tennis|Badminton|Squash",
+          "Pranav won the World Rapid title. In rapid chess, players have less thinking time than in a classical game."
+        ],
+        [
+          3,
+          "Who won the open 2026 World Rapid chess title for India?",
+          "Pranav V|R. Praggnanandhaa|Viswanathan Anand|D. Gukesh",
+          "The Prime Minister congratulated Pranav V on 29 December."
+        ],
+        [
+          4,
+          "Which format of chess brought Pranav V his December 2026 world title?",
+          "Rapid|Blitz|Classical|Correspondence",
+          "The title was the FIDE World Rapid Championship. Each time format has its own competition."
+        ],
+        [
+          5,
+          "Which international body organised the 2026 World Rapid title won by Pranav V?",
+          "FIDE|FIFA|FIBA|FIH",
+          "FIDE is the world chess federation. The Indian announcement celebrates its new rapid champion."
+        ]
+      ]
+    },
+    {
+      "key": "uranus",
+      "date": "2026-12-29",
+      "topic": "Space",
+      "source": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "cards": [
+        [
+          1,
+          "What did the picture of Uranus show around the planet?",
+          "Rings|Roads|Bridges|Houses",
+          "The photograph shows thin rings and little moons around Uranus."
+        ],
+        [
+          2,
+          "Which planet has rings and nine moons visible in NASA’s picture for 29 December?",
+          "Uranus|Mars|Venus|Mercury",
+          "The image shows nine moons. That is only part of the planet’s family of moons."
+        ],
+        [
+          3,
+          "Which telescope took the image of Uranus featured by NASA on 29 December?",
+          "James Webb|Kepler|Chandra|Hubble",
+          "Webb showed rings and moons in light that our eyes cannot see."
+        ],
+        [
+          4,
+          "Which kind of light revealed the rings in NASA’s 29 December picture of Uranus?",
+          "Infrared|Ultraviolet|X-rays|Gamma rays",
+          "The James Webb Space Telescope used infrared light to show the planet and nine moons."
+        ],
+        [
+          5,
+          "Which pair of writers inspired the names of many moons of Uranus in NASA’s December feature?",
+          "Shakespeare and Pope|Dickens and Hardy|Homer and Virgil|Austen and Eliot",
+          "Many names come from characters in works by William Shakespeare and Alexander Pope."
+        ]
+      ]
+    },
+    {
+      "key": "jaipur",
+      "date": "2026-12-29",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356319&lang=2&reg=48",
+      "cards": [
+        [
+          1,
+          "What could you put on a wall to give it a new colour?",
+          "Paint|Sand|Sugar|Flour",
+          "A laboratory in Jaipur checks the quality of paint."
+        ],
+        [
+          2,
+          "Which city has a new National Test House laboratory for checking paint?",
+          "Jaipur|Kochi|Bhopal|Patna",
+          "The laboratory helps makers check whether their paint meets quality standards."
+        ],
+        [
+          3,
+          "Which product does the new laboratory at Jaipur’s National Test House check?",
+          "Paint|Rice|Paper|Cooking oil",
+          "Paint can protect bridges as well as make buildings colourful."
+        ],
+        [
+          4,
+          "What do protective coatings on iron bridges help prevent?",
+          "Corrosion|Evaporation|Germination|Pollination",
+          "The Jaipur laboratory announcement explains how protective coatings slow damage from weather."
+        ],
+        [
+          5,
+          "Which department announced the paint laboratory at the National Test House in Jaipur?",
+          "Consumer Affairs|Space|School Education|Agricultural Research",
+          "The Department of Consumer Affairs highlighted quality checks and testing access for smaller businesses."
+        ]
+      ]
+    },
+    {
+      "key": "countdown",
+      "date": "2026-12-29",
+      "topic": "Geography",
+      "source": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "cards": [
+        [
+          1,
+          "Which number did the edge of the ice look like in NASA’s countdown picture?",
+          "3|6|8|1",
+          "Seen from space, the edge curves twice, just like a 3."
+        ],
+        [
+          2,
+          "In which country did NASA find an ice cap shaped like the number 3 in its countdown?",
+          "Iceland|India|Egypt|Japan",
+          "In the picture, the edge of an Icelandic ice cap curves like a giant 3."
+        ],
+        [
+          3,
+          "What sits beside the ice cap in NASA’s number 3 picture of Iceland?",
+          "A lava field|A coral reef|A rice field|A sand dune",
+          "Lava from an eruption cooled near the ice. The satellite image shows the contrast."
+        ],
+        [
+          4,
+          "Which satellite made the Iceland image that NASA reused in its countdown to 2027?",
+          "Landsat 8|Sentinel-2|Cartosat-3|Terra",
+          "The scene was taken in April 2015. Its place in the countdown came years later."
+        ],
+        [
+          5,
+          "What is the name of the Landsat 8 instrument behind the Iceland countdown image?",
+          "Operational Land Imager|Visible Emission Line Coronagraph|Near Infrared Camera|MultiSpectral Instrument",
+          "The Operational Land Imager captured different bands of light to distinguish features in the lava."
+        ]
+      ]
+    },
+    {
+      "key": "electronics",
+      "date": "2026-12-29",
+      "topic": "Technology",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356391&lang=2&reg=48",
+      "cards": [
+        [
+          1,
+          "Which of these is an electronic device?",
+          "A laptop|A pencil|A notebook|A ruler",
+          "India makes laptops and other electronic goods."
+        ],
+        [
+          2,
+          "What do we call goods like Indian mobile phones sold to other countries?",
+          "Exports|Imports|Rainfall|Savings",
+          "India sells electronic goods abroad. They count as exports from India."
+        ],
+        [
+          3,
+          "Which goods crossed ₹4 lakh crore in Indian exports in 2025–26, according to the 29 December update?",
+          "Electronic goods|Fresh flowers|Tea leaves|Handmade paper",
+          "The government reported about ₹4.24 lakh crore in electronic exports that year."
+        ],
+        [
+          4,
+          "What was the approximate value of India’s electronics exports in 2025–26?",
+          "₹4.24 lakh crore|₹3.27 lakh crore|₹2.41 lakh crore|₹1.90 lakh crore",
+          "The reported value was ₹4,24,086 crore. The other figures refer to earlier years."
+        ],
+        [
+          5,
+          "Exports rose from ₹3,26,987 crore to ₹4,24,086 crore. What was the increase in India’s electronics exports?",
+          "₹97,099 crore|₹87,099 crore|₹1,07,099 crore|₹99,709 crore",
+          "Subtract the 2024–25 value from the 2025–26 value to find the absolute change."
+        ]
+      ]
+    },
+    {
+      "key": "power",
+      "date": "2026-12-29",
+      "topic": "Environment",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356340&lang=2&reg=48",
+      "cards": [
+        [
+          1,
+          "What gives a solar panel its energy?",
+          "Sunlight|Sand|Rain|Sound",
+          "Panels on rooftops can turn light from the Sun into electricity."
+        ],
+        [
+          2,
+          "What can a family put on its roof to make electricity from sunlight?",
+          "Solar panels|A rain gauge|A wind sock|A water tank",
+          "India’s rooftop solar programme helps homes make electricity using sunlight."
+        ],
+        [
+          3,
+          "Which unit did the December energy review use for India’s total installed power capacity of 569.35?",
+          "Gigawatts|Kilometres|Litres|Degrees Celsius",
+          "A gigawatt measures power. One gigawatt is a billion watts."
+        ],
+        [
+          4,
+          "In November 2026, what share of India’s installed electricity capacity came from non-fossil sources?",
+          "55.9%|25.9%|45.9%|75.9%",
+          "The figure measures installed capacity. Actual generation can have a different mix."
+        ],
+        [
+          5,
+          "India had 569.35 GW installed in November, including 318.48 GW of non-fossil capacity. How much remained?",
+          "250.87 GW|240.87 GW|260.87 GW|887.83 GW",
+          "Subtracting the non-fossil portion from total capacity gives 250.87 GW."
+        ]
+      ]
+    },
+    {
+      "key": "matsya",
+      "date": "2026-12-28",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "cards": [
+        [
+          1,
+          "Where does India’s MATSYA diving craft travel?",
+          "Under water|On train tracks|In the sky|On a road",
+          "MATSYA is a special craft for exploring deep water."
+        ],
+        [
+          2,
+          "Which bay did India choose for the 504-metre test dive of MATSYA?",
+          "Bay of Bengal|Hudson Bay|Baffin Bay|Bay of Biscay",
+          "The craft went down 504 metres. No people were on board during this test."
+        ],
+        [
+          3,
+          "How deep did MATSYA go in its uncrewed open-sea trial reported in December?",
+          "504 metres|54 metres|1,504 metres|5,040 metres",
+          "The trial took the submersible just over half a kilometre below the surface."
+        ],
+        [
+          4,
+          "What was unusual about MATSYA’s 504-metre trial in the Bay of Bengal?",
+          "It carried no crew|It ran on railway tracks|It landed on an island|It explored a river",
+          "The craft is designed to carry people. Engineers tested it without a crew first."
+        ],
+        [
+          5,
+          "Which research programme includes India’s MATSYA submersible trials?",
+          "Deep Ocean Mission|National Quantum Mission|Mission Mausam|National Solar Mission",
+          "MATSYA is part of India’s effort to explore the deep ocean with a human-occupied vehicle."
+        ]
+      ]
+    },
+    {
+      "key": "water",
+      "date": "2026-12-28",
+      "topic": "Awards",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355911&lang=2&reg=48",
+      "cards": [
+        [
+          1,
+          "Which resource should we save by turning off a dripping tap?",
+          "Water|Sand|Wind|Sunlight",
+          "India gives special awards for looking after water."
+        ],
+        [
+          2,
+          "Where did the President present India’s National Water Awards on 28 December?",
+          "New Delhi|Pune|Jaipur|Lucknow",
+          "The ceremony celebrated work to conserve water."
+        ],
+        [
+          3,
+          "Who presented India’s seventh National Water Awards?",
+          "Droupadi Murmu|Narendra Modi|Mary Kom|P. V. Sindhu",
+          "India’s President presented the awards in New Delhi."
+        ],
+        [
+          4,
+          "Which edition of the National Water Awards took place in New Delhi in December 2026?",
+          "Seventh|Fourth|Fifth|Ninth",
+          "The President called for careful water use in everyday life."
+        ],
+        [
+          5,
+          "Which technique did the President highlight for regional water planning at the 2026 awards?",
+          "Satellite monitoring|Radio astronomy|DNA sequencing|Particle scattering",
+          "Satellite observations can help planners study water resources across large areas."
+        ]
+      ]
+    },
+    {
+      "key": "webb",
+      "date": "2026-12-28",
+      "topic": "Space",
+      "source": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "cards": [
+        [
+          1,
+          "What shines together in the group called NGC 602?",
+          "Stars|Bicycles|Mountains|Fish",
+          "A space telescope took a picture of this group of stars."
+        ],
+        [
+          2,
+          "What is NGC 602 in NASA’s December picture?",
+          "A group of stars|A volcano|A river|A deep sea fish",
+          "A group of stars like this is called a star cluster."
+        ],
+        [
+          3,
+          "Which galaxy contains the star cluster NGC 602 in the new Webb feature?",
+          "Small Magellanic Cloud|Milky Way|Andromeda Galaxy|Whirlpool Galaxy",
+          "Webb photographed this cluster in one of the Milky Way’s neighbouring galaxies."
+        ],
+        [
+          4,
+          "Which gas formed the two shells that may have collided before NGC 602 began forming stars?",
+          "Hydrogen|Oxygen|Chlorine|Helium",
+          "Scientists think two shells of hydrogen came together about eight million years ago."
+        ],
+        [
+          5,
+          "When did the first stars in NGC 602 begin shining, according to NASA’s December feature?",
+          "4 to 5 million years ago|4 to 5 thousand years ago|8 billion years ago|200 years ago",
+          "The region probably began developing earlier. Another wave of stars appeared about two million years ago."
+        ]
+      ]
+    },
+    {
+      "key": "weather",
+      "date": "2026-12-28",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "cards": [
+        [
+          1,
+          "Which tool collects rain so we can measure it?",
+          "Rain gauge|Clock|Ruler alone|Compass",
+          "A rain gauge catches rain. India added more of these tools in 2026."
+        ],
+        [
+          2,
+          "Which of these does a weather radar help people follow?",
+          "Rain clouds|School buses|Chess pieces|Books",
+          "Weather radar helps people watch rain move. India reported 54 Doppler weather radars."
+        ],
+        [
+          3,
+          "India increased its weather radar network from 47 to 54. How many radars were added?",
+          "7|5|9|11",
+          "The increase is 54 minus 47. More radars help scientists track storms."
+        ],
+        [
+          4,
+          "Which weather prediction system became operational in India in 2026 and combines air, land, ocean and sea ice?",
+          "Mithuna|MATSYA|Sagar Manthan|Aditya-L1",
+          "Mithuna brings different parts of the Earth system into one medium-range forecast."
+        ],
+        [
+          5,
+          "How many members are in the ensemble used by the new Mithuna forecasting system?",
+          "44|47|54|72",
+          "An ensemble compares several forecast runs to see how predictions can vary."
+        ]
+      ]
+    },
+    {
+      "key": "artemis",
+      "date": "2026-12-28",
+      "topic": "Space",
+      "source": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+      "cards": [
+        [
+          1,
+          "What did NASA move towards a launch pad on 28 December?",
+          "A rocket|A boat|A bicycle|A kite",
+          "A special slow vehicle carried the rocket for a test."
+        ],
+        [
+          2,
+          "Which US state is home to the Kennedy Space Center where NASA moved its Artemis III rocket for a test?",
+          "Florida|Texas|Ohio|Hawaii",
+          "The team moved part of the rocket towards a launch pad in Florida."
+        ],
+        [
+          3,
+          "What carried the Artemis III test rocket to the pad in December?",
+          "A crawler-transporter|A helicopter|A cargo plane|A submarine",
+          "The crawler moves slowly with the rocket standing on its mobile platform."
+        ],
+        [
+          4,
+          "What did NASA plan to practise at the pad after moving the Artemis III rocket on 28 December?",
+          "Loading propellants|Landing on Mars|Releasing a weather balloon|Opening a solar sail",
+          "The tanking test lets teams practise filling the rocket’s core stage."
+        ],
+        [
+          5,
+          "Which components were absent from the Artemis III short stack during the December rollout?",
+          "Upper stage and Orion|Core stage and boosters|Boosters and launch platform|Core stage and launch platform",
+          "The test configuration included the core stage and solid boosters without the upper stage and spacecraft."
+        ]
+      ]
+    },
+    {
+      "key": "sarod",
+      "date": "2026-12-28",
+      "topic": "Music",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355808&lang=2&reg=48",
+      "cards": [
+        [
+          1,
+          "Which of these makes music?",
+          "A sarod|A textbook|A shoe|A spoonful of rice",
+          "A young musician played the sarod and spoke about it at a national event."
+        ],
+        [
+          2,
+          "Which instrument did a young award winner play to perform 11 ragas?",
+          "Sarod|Flute|Tabla|Trumpet",
+          "At a meeting with the Prime Minister, the musician described playing 11 ragas on 11 sarods."
+        ],
+        [
+          3,
+          "How many ragas did the young sarod player tell the Prime Minister he performed?",
+          "11|7|15|21",
+          "He used a different sarod for each raga in his record attempt."
+        ],
+        [
+          4,
+          "Which award connected the children who met India’s Prime Minister on 28 December?",
+          "Rashtriya Bal Puraskar|Arjuna Award|Dronacharya Award|National Water Award",
+          "The group included children recognised for achievements in music, sport and farming."
+        ],
+        [
+          5,
+          "What kind of museum did the young sarod player describe during the Prime Minister’s interaction?",
+          "Historical musical instruments|Ancient coins|Railway engines|Cricket equipment",
+          "He spoke about a collection of 30 instruments set up by his father and teacher."
+        ]
+      ]
+    },
+    {
+      "key": "womens-rapid",
+      "date": "2026-12-28",
+      "topic": "Sports",
+      "source": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
+      "cards": [
+        [
+          1,
+          "What do players move when they play chess?",
+          "Pieces|Wheels|Shuttlecocks|Bats",
+          "Lei Tingjie won a world chess title in December."
+        ],
+        [
+          2,
+          "Which country does women’s rapid chess champion Lei Tingjie represent?",
+          "China|India|Italy|Egypt",
+          "Lei won four games in a row late in the championship."
+        ],
+        [
+          3,
+          "Who won the women’s World Rapid chess title in 2026?",
+          "Lei Tingjie|Tan Zhongyi|Kateryna Lagno|Mariya Muzychuk",
+          "The Chinese player finished strongly to win the title."
+        ],
+        [
+          4,
+          "Which city hosted the 2026 world rapid chess titles won by Pranav and Lei?",
+          "Istanbul|Oslo|Paris|New Delhi",
+          "The new open and women’s champions were crowned in Istanbul."
+        ],
+        [
+          5,
+          "Who was the first Indian to win the World Rapid title, nine years before Pranav V?",
+          "Viswanathan Anand|Arjun Erigaisi|D. Gukesh|Vidit Gujrathi",
+          "Anand won in 2017. Pranav followed in 2026."
+        ]
+      ]
+    },
+    {
+      "key": "polar",
+      "date": "2026-12-28",
+      "topic": "Geography",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "cards": [
+        [
+          1,
+          "Which place is covered by a huge sheet of ice?",
+          "Antarctica|The Sahara|The Thar Desert|Mumbai",
+          "Indian scientists travel to Antarctica to study the icy continent."
+        ],
+        [
+          2,
+          "Which cold continent did India send its 46th scientific expedition to?",
+          "Antarctica|Australia|Africa|Europe",
+          "Scientists from India also went north to study the Arctic."
+        ],
+        [
+          3,
+          "In which mountain range are the Gangotri and Satopanth glaciers studied by India’s 2026 expedition?",
+          "Himalayas|Andes|Alps|Rockies",
+          "The expedition studied these glaciers in the Indian Himalayas."
+        ],
+        [
+          4,
+          "Which numbered Indian scientific expedition to Antarctica was launched in 2026?",
+          "46th|16th|36th|56th",
+          "The same review also recorded India’s 16th Arctic expedition."
+        ],
+        [
+          5,
+          "Which pairing matches the Indian polar expeditions announced in the 2026 review?",
+          "Arctic 16 and Antarctic 46|Arctic 46 and Antarctic 16|Arctic 26 and Antarctic 36|Arctic 36 and Antarctic 26",
+          "These are separate programmes in the northern and southern polar regions."
+        ]
+      ]
+    },
+    {
+      "key": "coast",
+      "date": "2026-12-28",
+      "topic": "Environment",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "cards": [
+        [
+          1,
+          "Which place is right next to the sea?",
+          "A beach|A mountain top|An inland desert|A hilltop fort",
+          "India has a new service that tells coastal villages about possible flooding."
+        ],
+        [
+          2,
+          "Which state got three-day village flood forecasts for its coast in India’s 2026 review?",
+          "Kerala|Haryana|Bihar|Punjab",
+          "The service sends forecasts to villages along the Kerala coast."
+        ],
+        [
+          3,
+          "How far ahead does the new SIVAS service forecast coastal flooding in Kerala?",
+          "Three days|Three months|One year|One hour",
+          "It gives village-level forecasts in three languages."
+        ],
+        [
+          4,
+          "Alongside Hindi and English, which language does SIVAS use for Kerala’s coastal alerts?",
+          "Malayalam|Gujarati|Punjabi|Bengali",
+          "Malayalam helps the service reach people in communities on the Kerala coast."
+        ],
+        [
+          5,
+          "What risk does India’s SIVAS system forecast at village level?",
+          "Coastal inundation|Avalanches|Forest fires|Volcanic ash",
+          "The system provides three-day forecasts for places where seawater may flood land."
+        ]
+      ]
+    },
+    {
+      "key": "cricket",
+      "date": "2026-12-27",
+      "topic": "Sports",
+      "source": "https://www.icc-cricket.com/news/sooryavanshi-iyer-star-as-india-complete-3-0-sweep",
+      "cards": [
+        [
+          1,
+          "Which sport uses a bat, a ball and wickets?",
+          "Cricket|Swimming|Cycling|Tennis",
+          "India played Sri Lanka in a cricket match in Pune."
+        ],
+        [
+          2,
+          "Which team did India beat in the last T20 cricket match in Pune on 27 December?",
+          "Sri Lanka|England|Australia|Bangladesh",
+          "India won all three games of the series."
+        ],
+        [
+          3,
+          "By how many runs did India beat Sri Lanka in the final T20 international in Pune?",
+          "17|7|27|37",
+          "India defended a total of 259 to complete a 3–0 series win."
+        ],
+        [
+          4,
+          "Which two cities hosted India’s wins before the December T20 series finale in Pune?",
+          "Rajkot and Cuttack|Pune and Mumbai|Kolkata and Chennai|Delhi and Hyderabad",
+          "The first two wins secured the series before the third match in Pune."
+        ],
+        [
+          5,
+          "India scored 259 and won the Pune T20 by 17 runs. What total did Sri Lanka reach?",
+          "242|241|243|276",
+          "A 17-run margin means Sri Lanka finished on 259 minus 17."
+        ]
+      ]
+    },
+    {
+      "key": "crops",
+      "date": "2026-12-27",
+      "topic": "Nature",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355616&lang=2&reg=48",
+      "cards": [
+        [
+          1,
+          "Which of these can grow into a new plant?",
+          "A seed|A pebble|A marble|A coin",
+          "Indian researchers test new varieties of seeds to help farmers."
+        ],
+        [
+          2,
+          "Which of these crops is a pulse studied by Indian farm scientists?",
+          "Pigeonpea|Sugarcane|Cotton|Tea",
+          "Pigeonpea is also known as arhar or toor. It is used to make dal."
+        ],
+        [
+          3,
+          "Indian scientists developed 31 pulse varieties and 32 oilseed varieties in 2026. How many in all?",
+          "63|53|61|64",
+          "The Indian Council of Agricultural Research reported both groups in its year-end review."
+        ],
+        [
+          4,
+          "Asha, featured in the 2026 agricultural research review, is a variety of which crop?",
+          "Pigeonpea|Mustard|Groundnut|Wheat",
+          "Researchers produced a detailed reference genome for this variety to help crop breeders."
+        ],
+        [
+          5,
+          "What was the scientific achievement reported for the pigeonpea variety Asha in 2026?",
+          "A complete annotated reference genome|A new weather radar|An ocean temperature record|A new type of grain silo",
+          "The genome gives breeders a detailed map for studying useful traits such as resilience to weather."
+        ]
+      ]
+    },
+    {
+      "key": "sun",
+      "date": "2026-12-25",
+      "topic": "Space",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "cards": [
+        [
+          1,
+          "Which star does India’s Aditya-L1 watch?",
+          "The Sun|Sirius|Polaris|Vega",
+          "Our Sun is a star. Aditya-L1 observes it from space."
+        ],
+        [
+          2,
+          "What does India’s Aditya-L1 study?",
+          "The Sun|The Moon|Mars|Saturn",
+          "Aditya-L1 spotted tiny flashes of light before larger bursts on the Sun."
+        ],
+        [
+          3,
+          "What did Aditya-L1 detect before some powerful solar flares, according to ISRO’s December review?",
+          "Brief flashes of light|New moons|Dust storms on Mars|Rings around Earth",
+          "The short brightenings appeared before major bursts of energy from the Sun."
+        ],
+        [
+          4,
+          "Which European mission worked with Aditya-L1 to study solar eruptions near their source?",
+          "Proba-3|Rosetta|Gaia|BepiColombo",
+          "The two missions used instruments called coronagraphs to observe the outer Sun."
+        ],
+        [
+          5,
+          "ISRO reported an analysis of 47 major solar flares. Which Aditya-L1 instrument provided the X-ray observations?",
+          "SoLEXS|VELC|SUIT|ASPEX",
+          "The Solar Low Energy X-ray Spectrometer helped scientists study changes in iron fluorescence."
+        ]
+      ]
+    },
+    {
+      "key": "moon",
+      "date": "2026-12-25",
+      "topic": "Space",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "cards": [
+        [
+          1,
+          "Where did the Vikram lander hop?",
+          "The Moon|A lake|A forest|The Sun",
+          "Vikram made a small hop on the Moon to help scientists learn more."
+        ],
+        [
+          2,
+          "What did scientists learn about when they studied the hop of India’s Vikram lander?",
+          "Moon soil|Ocean waves|Rain clouds|River fish",
+          "The soil at the landing site has different layers."
+        ],
+        [
+          3,
+          "Which Indian mission included the Vikram lander that hopped at the Shiv Shakti site?",
+          "Chandrayaan-3|Aditya-L1|Mangalyaan|AstroSat",
+          "ISRO’s review explains what the hop revealed about the ground on the Moon."
+        ],
+        [
+          4,
+          "What did the Vikram hop suggest about soil at the Shiv Shakti site?",
+          "It varies in layers|It is entirely liquid|It is pure iron|It is the same at every depth",
+          "The experiment helped scientists study the structure of the surface material."
+        ],
+        [
+          5,
+          "Which mission’s radar contributed to ISRO’s 2026 report on possible ice beneath the lunar south polar surface?",
+          "Chandrayaan-2|AstroSat|Aditya-L1|Mars Orbiter Mission",
+          "Dual-frequency radar observations helped scientists investigate ice below the Moon’s surface."
+        ]
+      ]
+    },
+    {
+      "key": "parachute",
+      "date": "2026-12-25",
+      "topic": "Technology",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "cards": [
+        [
+          1,
+          "What opens like a big umbrella to slow a fall through the air?",
+          "A parachute|A hammer|A whistle|A wheel",
+          "India tested a new parachute design in December."
+        ],
+        [
+          2,
+          "Which state hosted ISRO’s December parachute test at Sheopur?",
+          "Madhya Pradesh|Gujarat|Kerala|Assam",
+          "ISRO tested the main parachute design at Sheopur on 15 December."
+        ],
+        [
+          3,
+          "What was ISRO testing at Sheopur on 15 December 2026?",
+          "A new main parachute|A lunar rover|A weather radar|A deep-sea camera",
+          "The design slows the opening of the parachute in stages."
+        ],
+        [
+          4,
+          "Why did ISRO test opening the new parachute in stages?",
+          "To reduce the sudden force|To increase the falling speed|To make solar power|To measure sea depth",
+          "Letting the canopy open in stages reduces the load when it fills with air."
+        ],
+        [
+          5,
+          "Which method did ISRO highlight in its December test to limit main parachute opening loads?",
+          "Two-stage reefing|Orbital docking|Gravity assist|Cryogenic cooling",
+          "Reefing limits how quickly the canopy opens, reducing stress on the system."
+        ]
+      ]
+    }
+  ]
+}

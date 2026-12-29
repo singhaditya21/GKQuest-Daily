@@ -1,0 +1,34 @@
+name: Daily collection
+on:
+  schedule:
+    # 07:17, 15:17 and 21:17 India time
+    - cron: '47 1,9,15 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: daily-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check published edition and editorial safeguards
+        run: |
+          python3 -m unittest -v
+          python3 publish.py --check
+      - name: Fetch new reports and create drafts
+        run: python3 collect.py
+      - name: Save editor queue
+        if: always() && hashFiles('review.json') != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: editorial-review
+          path: review.json
+          retention-days: 5

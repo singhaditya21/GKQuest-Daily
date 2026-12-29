@@ -1,0 +1,1507 @@
+{
+  "schema": 1,
+  "published": "2026-12-29",
+  "revision": 1,
+  "items": [
+    {
+      "id": "edition-2026-12-29-rapid-1",
+      "level": 1,
+      "date": "2026-12-29",
+      "topic": "Sports",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356385&lang=2&reg=48",
+      "prompt": "Which game uses a king and a queen on a board?",
+      "choices": [
+        "Chess",
+        "Cricket",
+        "Tennis",
+        "Hockey"
+      ],
+      "explanation": "India celebrated Pranav V for winning a world chess title."
+    },
+    {
+      "id": "edition-2026-12-29-uranus-1",
+      "level": 1,
+      "date": "2026-12-29",
+      "topic": "Space",
+      "source": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "prompt": "What did the picture of Uranus show around the planet?",
+      "choices": [
+        "Rings",
+        "Roads",
+        "Bridges",
+        "Houses"
+      ],
+      "explanation": "The photograph shows thin rings and little moons around Uranus."
+    },
+    {
+      "id": "edition-2026-12-29-jaipur-1",
+      "level": 1,
+      "date": "2026-12-29",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356319&lang=2&reg=48",
+      "prompt": "What could you put on a wall to give it a new colour?",
+      "choices": [
+        "Paint",
+        "Sand",
+        "Sugar",
+        "Flour"
+      ],
+      "explanation": "A laboratory in Jaipur checks the quality of paint."
+    },
+    {
+      "id": "edition-2026-12-29-countdown-1",
+      "level": 1,
+      "date": "2026-12-29",
+      "topic": "Geography",
+      "source": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "prompt": "Which number did the edge of the ice look like in NASA’s countdown picture?",
+      "choices": [
+        "3",
+        "6",
+        "8",
+        "1"
+      ],
+      "explanation": "Seen from space, the edge curves twice, just like a 3."
+    },
+    {
+      "id": "edition-2026-12-29-electronics-1",
+      "level": 1,
+      "date": "2026-12-29",
+      "topic": "Technology",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356391&lang=2&reg=48",
+      "prompt": "Which of these is an electronic device?",
+      "choices": [
+        "A laptop",
+        "A pencil",
+        "A notebook",
+        "A ruler"
+      ],
+      "explanation": "India makes laptops and other electronic goods."
+    },
+    {
+      "id": "edition-2026-12-29-power-1",
+      "level": 1,
+      "date": "2026-12-29",
+      "topic": "Environment",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356340&lang=2&reg=48",
+      "prompt": "What gives a solar panel its energy?",
+      "choices": [
+        "Sunlight",
+        "Sand",
+        "Rain",
+        "Sound"
+      ],
+      "explanation": "Panels on rooftops can turn light from the Sun into electricity."
+    },
+    {
+      "id": "edition-2026-12-28-matsya-1",
+      "level": 1,
+      "date": "2026-12-28",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "Where does India’s MATSYA diving craft travel?",
+      "choices": [
+        "Under water",
+        "On train tracks",
+        "In the sky",
+        "On a road"
+      ],
+      "explanation": "MATSYA is a special craft for exploring deep water."
+    },
+    {
+      "id": "edition-2026-12-28-water-1",
+      "level": 1,
+      "date": "2026-12-28",
+      "topic": "Awards",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355911&lang=2&reg=48",
+      "prompt": "Which resource should we save by turning off a dripping tap?",
+      "choices": [
+        "Water",
+        "Sand",
+        "Wind",
+        "Sunlight"
+      ],
+      "explanation": "India gives special awards for looking after water."
+    },
+    {
+      "id": "edition-2026-12-28-webb-1",
+      "level": 1,
+      "date": "2026-12-28",
+      "topic": "Space",
+      "source": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "prompt": "What shines together in the group called NGC 602?",
+      "choices": [
+        "Stars",
+        "Bicycles",
+        "Mountains",
+        "Fish"
+      ],
+      "explanation": "A space telescope took a picture of this group of stars."
+    },
+    {
+      "id": "edition-2026-12-28-weather-1",
+      "level": 1,
+      "date": "2026-12-28",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "Which tool collects rain so we can measure it?",
+      "choices": [
+        "Rain gauge",
+        "Clock",
+        "Ruler alone",
+        "Compass"
+      ],
+      "explanation": "A rain gauge catches rain. India added more of these tools in 2026."
+    },
+    {
+      "id": "edition-2026-12-28-artemis-1",
+      "level": 1,
+      "date": "2026-12-28",
+      "topic": "Space",
+      "source": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+      "prompt": "What did NASA move towards a launch pad on 28 December?",
+      "choices": [
+        "A rocket",
+        "A boat",
+        "A bicycle",
+        "A kite"
+      ],
+      "explanation": "A special slow vehicle carried the rocket for a test."
+    },
+    {
+      "id": "edition-2026-12-28-sarod-1",
+      "level": 1,
+      "date": "2026-12-28",
+      "topic": "Music",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355808&lang=2&reg=48",
+      "prompt": "Which of these makes music?",
+      "choices": [
+        "A sarod",
+        "A textbook",
+        "A shoe",
+        "A spoonful of rice"
+      ],
+      "explanation": "A young musician played the sarod and spoke about it at a national event."
+    },
+    {
+      "id": "edition-2026-12-28-womens-rapid-1",
+      "level": 1,
+      "date": "2026-12-28",
+      "topic": "Sports",
+      "source": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
+      "prompt": "What do players move when they play chess?",
+      "choices": [
+        "Pieces",
+        "Wheels",
+        "Shuttlecocks",
+        "Bats"
+      ],
+      "explanation": "Lei Tingjie won a world chess title in December."
+    },
+    {
+      "id": "edition-2026-12-28-polar-1",
+      "level": 1,
+      "date": "2026-12-28",
+      "topic": "Geography",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "Which place is covered by a huge sheet of ice?",
+      "choices": [
+        "Antarctica",
+        "The Sahara",
+        "The Thar Desert",
+        "Mumbai"
+      ],
+      "explanation": "Indian scientists travel to Antarctica to study the icy continent."
+    },
+    {
+      "id": "edition-2026-12-28-coast-1",
+      "level": 1,
+      "date": "2026-12-28",
+      "topic": "Environment",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "Which place is right next to the sea?",
+      "choices": [
+        "A beach",
+        "A mountain top",
+        "An inland desert",
+        "A hilltop fort"
+      ],
+      "explanation": "India has a new service that tells coastal villages about possible flooding."
+    },
+    {
+      "id": "edition-2026-12-27-cricket-1",
+      "level": 1,
+      "date": "2026-12-27",
+      "topic": "Sports",
+      "source": "https://www.icc-cricket.com/news/sooryavanshi-iyer-star-as-india-complete-3-0-sweep",
+      "prompt": "Which sport uses a bat, a ball and wickets?",
+      "choices": [
+        "Cricket",
+        "Swimming",
+        "Cycling",
+        "Tennis"
+      ],
+      "explanation": "India played Sri Lanka in a cricket match in Pune."
+    },
+    {
+      "id": "edition-2026-12-27-crops-1",
+      "level": 1,
+      "date": "2026-12-27",
+      "topic": "Nature",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355616&lang=2&reg=48",
+      "prompt": "Which of these can grow into a new plant?",
+      "choices": [
+        "A seed",
+        "A pebble",
+        "A marble",
+        "A coin"
+      ],
+      "explanation": "Indian researchers test new varieties of seeds to help farmers."
+    },
+    {
+      "id": "edition-2026-12-25-sun-1",
+      "level": 1,
+      "date": "2026-12-25",
+      "topic": "Space",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "Which star does India’s Aditya-L1 watch?",
+      "choices": [
+        "The Sun",
+        "Sirius",
+        "Polaris",
+        "Vega"
+      ],
+      "explanation": "Our Sun is a star. Aditya-L1 observes it from space."
+    },
+    {
+      "id": "edition-2026-12-25-moon-1",
+      "level": 1,
+      "date": "2026-12-25",
+      "topic": "Space",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "Where did the Vikram lander hop?",
+      "choices": [
+        "The Moon",
+        "A lake",
+        "A forest",
+        "The Sun"
+      ],
+      "explanation": "Vikram made a small hop on the Moon to help scientists learn more."
+    },
+    {
+      "id": "edition-2026-12-25-parachute-1",
+      "level": 1,
+      "date": "2026-12-25",
+      "topic": "Technology",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "What opens like a big umbrella to slow a fall through the air?",
+      "choices": [
+        "A parachute",
+        "A hammer",
+        "A whistle",
+        "A wheel"
+      ],
+      "explanation": "India tested a new parachute design in December."
+    },
+    {
+      "id": "edition-2026-12-29-rapid-2",
+      "level": 2,
+      "date": "2026-12-29",
+      "topic": "Sports",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356385&lang=2&reg=48",
+      "prompt": "Which game did India’s Pranav V win a world title in this December?",
+      "choices": [
+        "Chess",
+        "Table tennis",
+        "Badminton",
+        "Squash"
+      ],
+      "explanation": "Pranav won the World Rapid title. In rapid chess, players have less thinking time than in a classical game."
+    },
+    {
+      "id": "edition-2026-12-29-uranus-2",
+      "level": 2,
+      "date": "2026-12-29",
+      "topic": "Space",
+      "source": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "prompt": "Which planet has rings and nine moons visible in NASA’s picture for 29 December?",
+      "choices": [
+        "Uranus",
+        "Mars",
+        "Venus",
+        "Mercury"
+      ],
+      "explanation": "The image shows nine moons. That is only part of the planet’s family of moons."
+    },
+    {
+      "id": "edition-2026-12-29-jaipur-2",
+      "level": 2,
+      "date": "2026-12-29",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356319&lang=2&reg=48",
+      "prompt": "Which city has a new National Test House laboratory for checking paint?",
+      "choices": [
+        "Jaipur",
+        "Kochi",
+        "Bhopal",
+        "Patna"
+      ],
+      "explanation": "The laboratory helps makers check whether their paint meets quality standards."
+    },
+    {
+      "id": "edition-2026-12-29-countdown-2",
+      "level": 2,
+      "date": "2026-12-29",
+      "topic": "Geography",
+      "source": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "prompt": "In which country did NASA find an ice cap shaped like the number 3 in its countdown?",
+      "choices": [
+        "Iceland",
+        "India",
+        "Egypt",
+        "Japan"
+      ],
+      "explanation": "In the picture, the edge of an Icelandic ice cap curves like a giant 3."
+    },
+    {
+      "id": "edition-2026-12-29-electronics-2",
+      "level": 2,
+      "date": "2026-12-29",
+      "topic": "Technology",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356391&lang=2&reg=48",
+      "prompt": "What do we call goods like Indian mobile phones sold to other countries?",
+      "choices": [
+        "Exports",
+        "Imports",
+        "Rainfall",
+        "Savings"
+      ],
+      "explanation": "India sells electronic goods abroad. They count as exports from India."
+    },
+    {
+      "id": "edition-2026-12-29-power-2",
+      "level": 2,
+      "date": "2026-12-29",
+      "topic": "Environment",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356340&lang=2&reg=48",
+      "prompt": "What can a family put on its roof to make electricity from sunlight?",
+      "choices": [
+        "Solar panels",
+        "A rain gauge",
+        "A wind sock",
+        "A water tank"
+      ],
+      "explanation": "India’s rooftop solar programme helps homes make electricity using sunlight."
+    },
+    {
+      "id": "edition-2026-12-28-matsya-2",
+      "level": 2,
+      "date": "2026-12-28",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "Which bay did India choose for the 504-metre test dive of MATSYA?",
+      "choices": [
+        "Bay of Bengal",
+        "Hudson Bay",
+        "Baffin Bay",
+        "Bay of Biscay"
+      ],
+      "explanation": "The craft went down 504 metres. No people were on board during this test."
+    },
+    {
+      "id": "edition-2026-12-28-water-2",
+      "level": 2,
+      "date": "2026-12-28",
+      "topic": "Awards",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355911&lang=2&reg=48",
+      "prompt": "Where did the President present India’s National Water Awards on 28 December?",
+      "choices": [
+        "New Delhi",
+        "Pune",
+        "Jaipur",
+        "Lucknow"
+      ],
+      "explanation": "The ceremony celebrated work to conserve water."
+    },
+    {
+      "id": "edition-2026-12-28-webb-2",
+      "level": 2,
+      "date": "2026-12-28",
+      "topic": "Space",
+      "source": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "prompt": "What is NGC 602 in NASA’s December picture?",
+      "choices": [
+        "A group of stars",
+        "A volcano",
+        "A river",
+        "A deep sea fish"
+      ],
+      "explanation": "A group of stars like this is called a star cluster."
+    },
+    {
+      "id": "edition-2026-12-28-weather-2",
+      "level": 2,
+      "date": "2026-12-28",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "Which of these does a weather radar help people follow?",
+      "choices": [
+        "Rain clouds",
+        "School buses",
+        "Chess pieces",
+        "Books"
+      ],
+      "explanation": "Weather radar helps people watch rain move. India reported 54 Doppler weather radars."
+    },
+    {
+      "id": "edition-2026-12-28-artemis-2",
+      "level": 2,
+      "date": "2026-12-28",
+      "topic": "Space",
+      "source": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+      "prompt": "Which US state is home to the Kennedy Space Center where NASA moved its Artemis III rocket for a test?",
+      "choices": [
+        "Florida",
+        "Texas",
+        "Ohio",
+        "Hawaii"
+      ],
+      "explanation": "The team moved part of the rocket towards a launch pad in Florida."
+    },
+    {
+      "id": "edition-2026-12-28-sarod-2",
+      "level": 2,
+      "date": "2026-12-28",
+      "topic": "Music",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355808&lang=2&reg=48",
+      "prompt": "Which instrument did a young award winner play to perform 11 ragas?",
+      "choices": [
+        "Sarod",
+        "Flute",
+        "Tabla",
+        "Trumpet"
+      ],
+      "explanation": "At a meeting with the Prime Minister, the musician described playing 11 ragas on 11 sarods."
+    },
+    {
+      "id": "edition-2026-12-28-womens-rapid-2",
+      "level": 2,
+      "date": "2026-12-28",
+      "topic": "Sports",
+      "source": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
+      "prompt": "Which country does women’s rapid chess champion Lei Tingjie represent?",
+      "choices": [
+        "China",
+        "India",
+        "Italy",
+        "Egypt"
+      ],
+      "explanation": "Lei won four games in a row late in the championship."
+    },
+    {
+      "id": "edition-2026-12-28-polar-2",
+      "level": 2,
+      "date": "2026-12-28",
+      "topic": "Geography",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "Which cold continent did India send its 46th scientific expedition to?",
+      "choices": [
+        "Antarctica",
+        "Australia",
+        "Africa",
+        "Europe"
+      ],
+      "explanation": "Scientists from India also went north to study the Arctic."
+    },
+    {
+      "id": "edition-2026-12-28-coast-2",
+      "level": 2,
+      "date": "2026-12-28",
+      "topic": "Environment",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "Which state got three-day village flood forecasts for its coast in India’s 2026 review?",
+      "choices": [
+        "Kerala",
+        "Haryana",
+        "Bihar",
+        "Punjab"
+      ],
+      "explanation": "The service sends forecasts to villages along the Kerala coast."
+    },
+    {
+      "id": "edition-2026-12-27-cricket-2",
+      "level": 2,
+      "date": "2026-12-27",
+      "topic": "Sports",
+      "source": "https://www.icc-cricket.com/news/sooryavanshi-iyer-star-as-india-complete-3-0-sweep",
+      "prompt": "Which team did India beat in the last T20 cricket match in Pune on 27 December?",
+      "choices": [
+        "Sri Lanka",
+        "England",
+        "Australia",
+        "Bangladesh"
+      ],
+      "explanation": "India won all three games of the series."
+    },
+    {
+      "id": "edition-2026-12-27-crops-2",
+      "level": 2,
+      "date": "2026-12-27",
+      "topic": "Nature",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355616&lang=2&reg=48",
+      "prompt": "Which of these crops is a pulse studied by Indian farm scientists?",
+      "choices": [
+        "Pigeonpea",
+        "Sugarcane",
+        "Cotton",
+        "Tea"
+      ],
+      "explanation": "Pigeonpea is also known as arhar or toor. It is used to make dal."
+    },
+    {
+      "id": "edition-2026-12-25-sun-2",
+      "level": 2,
+      "date": "2026-12-25",
+      "topic": "Space",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "What does India’s Aditya-L1 study?",
+      "choices": [
+        "The Sun",
+        "The Moon",
+        "Mars",
+        "Saturn"
+      ],
+      "explanation": "Aditya-L1 spotted tiny flashes of light before larger bursts on the Sun."
+    },
+    {
+      "id": "edition-2026-12-25-moon-2",
+      "level": 2,
+      "date": "2026-12-25",
+      "topic": "Space",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "What did scientists learn about when they studied the hop of India’s Vikram lander?",
+      "choices": [
+        "Moon soil",
+        "Ocean waves",
+        "Rain clouds",
+        "River fish"
+      ],
+      "explanation": "The soil at the landing site has different layers."
+    },
+    {
+      "id": "edition-2026-12-25-parachute-2",
+      "level": 2,
+      "date": "2026-12-25",
+      "topic": "Technology",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "Which state hosted ISRO’s December parachute test at Sheopur?",
+      "choices": [
+        "Madhya Pradesh",
+        "Gujarat",
+        "Kerala",
+        "Assam"
+      ],
+      "explanation": "ISRO tested the main parachute design at Sheopur on 15 December."
+    },
+    {
+      "id": "edition-2026-12-29-rapid-3",
+      "level": 3,
+      "date": "2026-12-29",
+      "topic": "Sports",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356385&lang=2&reg=48",
+      "prompt": "Who won the open 2026 World Rapid chess title for India?",
+      "choices": [
+        "Pranav V",
+        "R. Praggnanandhaa",
+        "Viswanathan Anand",
+        "D. Gukesh"
+      ],
+      "explanation": "The Prime Minister congratulated Pranav V on 29 December."
+    },
+    {
+      "id": "edition-2026-12-29-uranus-3",
+      "level": 3,
+      "date": "2026-12-29",
+      "topic": "Space",
+      "source": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "prompt": "Which telescope took the image of Uranus featured by NASA on 29 December?",
+      "choices": [
+        "James Webb",
+        "Kepler",
+        "Chandra",
+        "Hubble"
+      ],
+      "explanation": "Webb showed rings and moons in light that our eyes cannot see."
+    },
+    {
+      "id": "edition-2026-12-29-jaipur-3",
+      "level": 3,
+      "date": "2026-12-29",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356319&lang=2&reg=48",
+      "prompt": "Which product does the new laboratory at Jaipur’s National Test House check?",
+      "choices": [
+        "Paint",
+        "Rice",
+        "Paper",
+        "Cooking oil"
+      ],
+      "explanation": "Paint can protect bridges as well as make buildings colourful."
+    },
+    {
+      "id": "edition-2026-12-29-countdown-3",
+      "level": 3,
+      "date": "2026-12-29",
+      "topic": "Geography",
+      "source": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "prompt": "What sits beside the ice cap in NASA’s number 3 picture of Iceland?",
+      "choices": [
+        "A lava field",
+        "A coral reef",
+        "A rice field",
+        "A sand dune"
+      ],
+      "explanation": "Lava from an eruption cooled near the ice. The satellite image shows the contrast."
+    },
+    {
+      "id": "edition-2026-12-29-electronics-3",
+      "level": 3,
+      "date": "2026-12-29",
+      "topic": "Technology",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356391&lang=2&reg=48",
+      "prompt": "Which goods crossed ₹4 lakh crore in Indian exports in 2025–26, according to the 29 December update?",
+      "choices": [
+        "Electronic goods",
+        "Fresh flowers",
+        "Tea leaves",
+        "Handmade paper"
+      ],
+      "explanation": "The government reported about ₹4.24 lakh crore in electronic exports that year."
+    },
+    {
+      "id": "edition-2026-12-29-power-3",
+      "level": 3,
+      "date": "2026-12-29",
+      "topic": "Environment",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356340&lang=2&reg=48",
+      "prompt": "Which unit did the December energy review use for India’s total installed power capacity of 569.35?",
+      "choices": [
+        "Gigawatts",
+        "Kilometres",
+        "Litres",
+        "Degrees Celsius"
+      ],
+      "explanation": "A gigawatt measures power. One gigawatt is a billion watts."
+    },
+    {
+      "id": "edition-2026-12-28-matsya-3",
+      "level": 3,
+      "date": "2026-12-28",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "How deep did MATSYA go in its uncrewed open-sea trial reported in December?",
+      "choices": [
+        "504 metres",
+        "54 metres",
+        "1,504 metres",
+        "5,040 metres"
+      ],
+      "explanation": "The trial took the submersible just over half a kilometre below the surface."
+    },
+    {
+      "id": "edition-2026-12-28-water-3",
+      "level": 3,
+      "date": "2026-12-28",
+      "topic": "Awards",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355911&lang=2&reg=48",
+      "prompt": "Who presented India’s seventh National Water Awards?",
+      "choices": [
+        "Droupadi Murmu",
+        "Narendra Modi",
+        "Mary Kom",
+        "P. V. Sindhu"
+      ],
+      "explanation": "India’s President presented the awards in New Delhi."
+    },
+    {
+      "id": "edition-2026-12-28-webb-3",
+      "level": 3,
+      "date": "2026-12-28",
+      "topic": "Space",
+      "source": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "prompt": "Which galaxy contains the star cluster NGC 602 in the new Webb feature?",
+      "choices": [
+        "Small Magellanic Cloud",
+        "Milky Way",
+        "Andromeda Galaxy",
+        "Whirlpool Galaxy"
+      ],
+      "explanation": "Webb photographed this cluster in one of the Milky Way’s neighbouring galaxies."
+    },
+    {
+      "id": "edition-2026-12-28-weather-3",
+      "level": 3,
+      "date": "2026-12-28",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "India increased its weather radar network from 47 to 54. How many radars were added?",
+      "choices": [
+        "7",
+        "5",
+        "9",
+        "11"
+      ],
+      "explanation": "The increase is 54 minus 47. More radars help scientists track storms."
+    },
+    {
+      "id": "edition-2026-12-28-artemis-3",
+      "level": 3,
+      "date": "2026-12-28",
+      "topic": "Space",
+      "source": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+      "prompt": "What carried the Artemis III test rocket to the pad in December?",
+      "choices": [
+        "A crawler-transporter",
+        "A helicopter",
+        "A cargo plane",
+        "A submarine"
+      ],
+      "explanation": "The crawler moves slowly with the rocket standing on its mobile platform."
+    },
+    {
+      "id": "edition-2026-12-28-sarod-3",
+      "level": 3,
+      "date": "2026-12-28",
+      "topic": "Music",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355808&lang=2&reg=48",
+      "prompt": "How many ragas did the young sarod player tell the Prime Minister he performed?",
+      "choices": [
+        "11",
+        "7",
+        "15",
+        "21"
+      ],
+      "explanation": "He used a different sarod for each raga in his record attempt."
+    },
+    {
+      "id": "edition-2026-12-28-womens-rapid-3",
+      "level": 3,
+      "date": "2026-12-28",
+      "topic": "Sports",
+      "source": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
+      "prompt": "Who won the women’s World Rapid chess title in 2026?",
+      "choices": [
+        "Lei Tingjie",
+        "Tan Zhongyi",
+        "Kateryna Lagno",
+        "Mariya Muzychuk"
+      ],
+      "explanation": "The Chinese player finished strongly to win the title."
+    },
+    {
+      "id": "edition-2026-12-28-polar-3",
+      "level": 3,
+      "date": "2026-12-28",
+      "topic": "Geography",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "In which mountain range are the Gangotri and Satopanth glaciers studied by India’s 2026 expedition?",
+      "choices": [
+        "Himalayas",
+        "Andes",
+        "Alps",
+        "Rockies"
+      ],
+      "explanation": "The expedition studied these glaciers in the Indian Himalayas."
+    },
+    {
+      "id": "edition-2026-12-28-coast-3",
+      "level": 3,
+      "date": "2026-12-28",
+      "topic": "Environment",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "How far ahead does the new SIVAS service forecast coastal flooding in Kerala?",
+      "choices": [
+        "Three days",
+        "Three months",
+        "One year",
+        "One hour"
+      ],
+      "explanation": "It gives village-level forecasts in three languages."
+    },
+    {
+      "id": "edition-2026-12-27-cricket-3",
+      "level": 3,
+      "date": "2026-12-27",
+      "topic": "Sports",
+      "source": "https://www.icc-cricket.com/news/sooryavanshi-iyer-star-as-india-complete-3-0-sweep",
+      "prompt": "By how many runs did India beat Sri Lanka in the final T20 international in Pune?",
+      "choices": [
+        "17",
+        "7",
+        "27",
+        "37"
+      ],
+      "explanation": "India defended a total of 259 to complete a 3–0 series win."
+    },
+    {
+      "id": "edition-2026-12-27-crops-3",
+      "level": 3,
+      "date": "2026-12-27",
+      "topic": "Nature",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355616&lang=2&reg=48",
+      "prompt": "Indian scientists developed 31 pulse varieties and 32 oilseed varieties in 2026. How many in all?",
+      "choices": [
+        "63",
+        "53",
+        "61",
+        "64"
+      ],
+      "explanation": "The Indian Council of Agricultural Research reported both groups in its year-end review."
+    },
+    {
+      "id": "edition-2026-12-25-sun-3",
+      "level": 3,
+      "date": "2026-12-25",
+      "topic": "Space",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "What did Aditya-L1 detect before some powerful solar flares, according to ISRO’s December review?",
+      "choices": [
+        "Brief flashes of light",
+        "New moons",
+        "Dust storms on Mars",
+        "Rings around Earth"
+      ],
+      "explanation": "The short brightenings appeared before major bursts of energy from the Sun."
+    },
+    {
+      "id": "edition-2026-12-25-moon-3",
+      "level": 3,
+      "date": "2026-12-25",
+      "topic": "Space",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "Which Indian mission included the Vikram lander that hopped at the Shiv Shakti site?",
+      "choices": [
+        "Chandrayaan-3",
+        "Aditya-L1",
+        "Mangalyaan",
+        "AstroSat"
+      ],
+      "explanation": "ISRO’s review explains what the hop revealed about the ground on the Moon."
+    },
+    {
+      "id": "edition-2026-12-25-parachute-3",
+      "level": 3,
+      "date": "2026-12-25",
+      "topic": "Technology",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "What was ISRO testing at Sheopur on 15 December 2026?",
+      "choices": [
+        "A new main parachute",
+        "A lunar rover",
+        "A weather radar",
+        "A deep-sea camera"
+      ],
+      "explanation": "The design slows the opening of the parachute in stages."
+    },
+    {
+      "id": "edition-2026-12-29-rapid-4",
+      "level": 4,
+      "date": "2026-12-29",
+      "topic": "Sports",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356385&lang=2&reg=48",
+      "prompt": "Which format of chess brought Pranav V his December 2026 world title?",
+      "choices": [
+        "Rapid",
+        "Blitz",
+        "Classical",
+        "Correspondence"
+      ],
+      "explanation": "The title was the FIDE World Rapid Championship. Each time format has its own competition."
+    },
+    {
+      "id": "edition-2026-12-29-uranus-4",
+      "level": 4,
+      "date": "2026-12-29",
+      "topic": "Space",
+      "source": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "prompt": "Which kind of light revealed the rings in NASA’s 29 December picture of Uranus?",
+      "choices": [
+        "Infrared",
+        "Ultraviolet",
+        "X-rays",
+        "Gamma rays"
+      ],
+      "explanation": "The James Webb Space Telescope used infrared light to show the planet and nine moons."
+    },
+    {
+      "id": "edition-2026-12-29-jaipur-4",
+      "level": 4,
+      "date": "2026-12-29",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356319&lang=2&reg=48",
+      "prompt": "What do protective coatings on iron bridges help prevent?",
+      "choices": [
+        "Corrosion",
+        "Evaporation",
+        "Germination",
+        "Pollination"
+      ],
+      "explanation": "The Jaipur laboratory announcement explains how protective coatings slow damage from weather."
+    },
+    {
+      "id": "edition-2026-12-29-countdown-4",
+      "level": 4,
+      "date": "2026-12-29",
+      "topic": "Geography",
+      "source": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "prompt": "Which satellite made the Iceland image that NASA reused in its countdown to 2027?",
+      "choices": [
+        "Landsat 8",
+        "Sentinel-2",
+        "Cartosat-3",
+        "Terra"
+      ],
+      "explanation": "The scene was taken in April 2015. Its place in the countdown came years later."
+    },
+    {
+      "id": "edition-2026-12-29-electronics-4",
+      "level": 4,
+      "date": "2026-12-29",
+      "topic": "Technology",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356391&lang=2&reg=48",
+      "prompt": "What was the approximate value of India’s electronics exports in 2025–26?",
+      "choices": [
+        "₹4.24 lakh crore",
+        "₹3.27 lakh crore",
+        "₹2.41 lakh crore",
+        "₹1.90 lakh crore"
+      ],
+      "explanation": "The reported value was ₹4,24,086 crore. The other figures refer to earlier years."
+    },
+    {
+      "id": "edition-2026-12-29-power-4",
+      "level": 4,
+      "date": "2026-12-29",
+      "topic": "Environment",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356340&lang=2&reg=48",
+      "prompt": "In November 2026, what share of India’s installed electricity capacity came from non-fossil sources?",
+      "choices": [
+        "55.9%",
+        "25.9%",
+        "45.9%",
+        "75.9%"
+      ],
+      "explanation": "The figure measures installed capacity. Actual generation can have a different mix."
+    },
+    {
+      "id": "edition-2026-12-28-matsya-4",
+      "level": 4,
+      "date": "2026-12-28",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "What was unusual about MATSYA’s 504-metre trial in the Bay of Bengal?",
+      "choices": [
+        "It carried no crew",
+        "It ran on railway tracks",
+        "It landed on an island",
+        "It explored a river"
+      ],
+      "explanation": "The craft is designed to carry people. Engineers tested it without a crew first."
+    },
+    {
+      "id": "edition-2026-12-28-water-4",
+      "level": 4,
+      "date": "2026-12-28",
+      "topic": "Awards",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355911&lang=2&reg=48",
+      "prompt": "Which edition of the National Water Awards took place in New Delhi in December 2026?",
+      "choices": [
+        "Seventh",
+        "Fourth",
+        "Fifth",
+        "Ninth"
+      ],
+      "explanation": "The President called for careful water use in everyday life."
+    },
+    {
+      "id": "edition-2026-12-28-webb-4",
+      "level": 4,
+      "date": "2026-12-28",
+      "topic": "Space",
+      "source": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "prompt": "Which gas formed the two shells that may have collided before NGC 602 began forming stars?",
+      "choices": [
+        "Hydrogen",
+        "Oxygen",
+        "Chlorine",
+        "Helium"
+      ],
+      "explanation": "Scientists think two shells of hydrogen came together about eight million years ago."
+    },
+    {
+      "id": "edition-2026-12-28-weather-4",
+      "level": 4,
+      "date": "2026-12-28",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "Which weather prediction system became operational in India in 2026 and combines air, land, ocean and sea ice?",
+      "choices": [
+        "Mithuna",
+        "MATSYA",
+        "Sagar Manthan",
+        "Aditya-L1"
+      ],
+      "explanation": "Mithuna brings different parts of the Earth system into one medium-range forecast."
+    },
+    {
+      "id": "edition-2026-12-28-artemis-4",
+      "level": 4,
+      "date": "2026-12-28",
+      "topic": "Space",
+      "source": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+      "prompt": "What did NASA plan to practise at the pad after moving the Artemis III rocket on 28 December?",
+      "choices": [
+        "Loading propellants",
+        "Landing on Mars",
+        "Releasing a weather balloon",
+        "Opening a solar sail"
+      ],
+      "explanation": "The tanking test lets teams practise filling the rocket’s core stage."
+    },
+    {
+      "id": "edition-2026-12-28-sarod-4",
+      "level": 4,
+      "date": "2026-12-28",
+      "topic": "Music",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355808&lang=2&reg=48",
+      "prompt": "Which award connected the children who met India’s Prime Minister on 28 December?",
+      "choices": [
+        "Rashtriya Bal Puraskar",
+        "Arjuna Award",
+        "Dronacharya Award",
+        "National Water Award"
+      ],
+      "explanation": "The group included children recognised for achievements in music, sport and farming."
+    },
+    {
+      "id": "edition-2026-12-28-womens-rapid-4",
+      "level": 4,
+      "date": "2026-12-28",
+      "topic": "Sports",
+      "source": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
+      "prompt": "Which city hosted the 2026 world rapid chess titles won by Pranav and Lei?",
+      "choices": [
+        "Istanbul",
+        "Oslo",
+        "Paris",
+        "New Delhi"
+      ],
+      "explanation": "The new open and women’s champions were crowned in Istanbul."
+    },
+    {
+      "id": "edition-2026-12-28-polar-4",
+      "level": 4,
+      "date": "2026-12-28",
+      "topic": "Geography",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "Which numbered Indian scientific expedition to Antarctica was launched in 2026?",
+      "choices": [
+        "46th",
+        "16th",
+        "36th",
+        "56th"
+      ],
+      "explanation": "The same review also recorded India’s 16th Arctic expedition."
+    },
+    {
+      "id": "edition-2026-12-28-coast-4",
+      "level": 4,
+      "date": "2026-12-28",
+      "topic": "Environment",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "Alongside Hindi and English, which language does SIVAS use for Kerala’s coastal alerts?",
+      "choices": [
+        "Malayalam",
+        "Gujarati",
+        "Punjabi",
+        "Bengali"
+      ],
+      "explanation": "Malayalam helps the service reach people in communities on the Kerala coast."
+    },
+    {
+      "id": "edition-2026-12-27-cricket-4",
+      "level": 4,
+      "date": "2026-12-27",
+      "topic": "Sports",
+      "source": "https://www.icc-cricket.com/news/sooryavanshi-iyer-star-as-india-complete-3-0-sweep",
+      "prompt": "Which two cities hosted India’s wins before the December T20 series finale in Pune?",
+      "choices": [
+        "Rajkot and Cuttack",
+        "Pune and Mumbai",
+        "Kolkata and Chennai",
+        "Delhi and Hyderabad"
+      ],
+      "explanation": "The first two wins secured the series before the third match in Pune."
+    },
+    {
+      "id": "edition-2026-12-27-crops-4",
+      "level": 4,
+      "date": "2026-12-27",
+      "topic": "Nature",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355616&lang=2&reg=48",
+      "prompt": "Asha, featured in the 2026 agricultural research review, is a variety of which crop?",
+      "choices": [
+        "Pigeonpea",
+        "Mustard",
+        "Groundnut",
+        "Wheat"
+      ],
+      "explanation": "Researchers produced a detailed reference genome for this variety to help crop breeders."
+    },
+    {
+      "id": "edition-2026-12-25-sun-4",
+      "level": 4,
+      "date": "2026-12-25",
+      "topic": "Space",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "Which European mission worked with Aditya-L1 to study solar eruptions near their source?",
+      "choices": [
+        "Proba-3",
+        "Rosetta",
+        "Gaia",
+        "BepiColombo"
+      ],
+      "explanation": "The two missions used instruments called coronagraphs to observe the outer Sun."
+    },
+    {
+      "id": "edition-2026-12-25-moon-4",
+      "level": 4,
+      "date": "2026-12-25",
+      "topic": "Space",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "What did the Vikram hop suggest about soil at the Shiv Shakti site?",
+      "choices": [
+        "It varies in layers",
+        "It is entirely liquid",
+        "It is pure iron",
+        "It is the same at every depth"
+      ],
+      "explanation": "The experiment helped scientists study the structure of the surface material."
+    },
+    {
+      "id": "edition-2026-12-25-parachute-4",
+      "level": 4,
+      "date": "2026-12-25",
+      "topic": "Technology",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "Why did ISRO test opening the new parachute in stages?",
+      "choices": [
+        "To reduce the sudden force",
+        "To increase the falling speed",
+        "To make solar power",
+        "To measure sea depth"
+      ],
+      "explanation": "Letting the canopy open in stages reduces the load when it fills with air."
+    },
+    {
+      "id": "edition-2026-12-29-rapid-5",
+      "level": 5,
+      "date": "2026-12-29",
+      "topic": "Sports",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356385&lang=2&reg=48",
+      "prompt": "Which international body organised the 2026 World Rapid title won by Pranav V?",
+      "choices": [
+        "FIDE",
+        "FIFA",
+        "FIBA",
+        "FIH"
+      ],
+      "explanation": "FIDE is the world chess federation. The Indian announcement celebrates its new rapid champion."
+    },
+    {
+      "id": "edition-2026-12-29-uranus-5",
+      "level": 5,
+      "date": "2026-12-29",
+      "topic": "Space",
+      "source": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "prompt": "Which pair of writers inspired the names of many moons of Uranus in NASA’s December feature?",
+      "choices": [
+        "Shakespeare and Pope",
+        "Dickens and Hardy",
+        "Homer and Virgil",
+        "Austen and Eliot"
+      ],
+      "explanation": "Many names come from characters in works by William Shakespeare and Alexander Pope."
+    },
+    {
+      "id": "edition-2026-12-29-jaipur-5",
+      "level": 5,
+      "date": "2026-12-29",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356319&lang=2&reg=48",
+      "prompt": "Which department announced the paint laboratory at the National Test House in Jaipur?",
+      "choices": [
+        "Consumer Affairs",
+        "Space",
+        "School Education",
+        "Agricultural Research"
+      ],
+      "explanation": "The Department of Consumer Affairs highlighted quality checks and testing access for smaller businesses."
+    },
+    {
+      "id": "edition-2026-12-29-countdown-5",
+      "level": 5,
+      "date": "2026-12-29",
+      "topic": "Geography",
+      "source": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "prompt": "What is the name of the Landsat 8 instrument behind the Iceland countdown image?",
+      "choices": [
+        "Operational Land Imager",
+        "Visible Emission Line Coronagraph",
+        "Near Infrared Camera",
+        "MultiSpectral Instrument"
+      ],
+      "explanation": "The Operational Land Imager captured different bands of light to distinguish features in the lava."
+    },
+    {
+      "id": "edition-2026-12-29-electronics-5",
+      "level": 5,
+      "date": "2026-12-29",
+      "topic": "Technology",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356391&lang=2&reg=48",
+      "prompt": "Exports rose from ₹3,26,987 crore to ₹4,24,086 crore. What was the increase in India’s electronics exports?",
+      "choices": [
+        "₹97,099 crore",
+        "₹87,099 crore",
+        "₹1,07,099 crore",
+        "₹99,709 crore"
+      ],
+      "explanation": "Subtract the 2024–25 value from the 2025–26 value to find the absolute change."
+    },
+    {
+      "id": "edition-2026-12-29-power-5",
+      "level": 5,
+      "date": "2026-12-29",
+      "topic": "Environment",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356340&lang=2&reg=48",
+      "prompt": "India had 569.35 GW installed in November, including 318.48 GW of non-fossil capacity. How much remained?",
+      "choices": [
+        "250.87 GW",
+        "240.87 GW",
+        "260.87 GW",
+        "887.83 GW"
+      ],
+      "explanation": "Subtracting the non-fossil portion from total capacity gives 250.87 GW."
+    },
+    {
+      "id": "edition-2026-12-28-matsya-5",
+      "level": 5,
+      "date": "2026-12-28",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "Which research programme includes India’s MATSYA submersible trials?",
+      "choices": [
+        "Deep Ocean Mission",
+        "National Quantum Mission",
+        "Mission Mausam",
+        "National Solar Mission"
+      ],
+      "explanation": "MATSYA is part of India’s effort to explore the deep ocean with a human-occupied vehicle."
+    },
+    {
+      "id": "edition-2026-12-28-water-5",
+      "level": 5,
+      "date": "2026-12-28",
+      "topic": "Awards",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355911&lang=2&reg=48",
+      "prompt": "Which technique did the President highlight for regional water planning at the 2026 awards?",
+      "choices": [
+        "Satellite monitoring",
+        "Radio astronomy",
+        "DNA sequencing",
+        "Particle scattering"
+      ],
+      "explanation": "Satellite observations can help planners study water resources across large areas."
+    },
+    {
+      "id": "edition-2026-12-28-webb-5",
+      "level": 5,
+      "date": "2026-12-28",
+      "topic": "Space",
+      "source": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "prompt": "When did the first stars in NGC 602 begin shining, according to NASA’s December feature?",
+      "choices": [
+        "4 to 5 million years ago",
+        "4 to 5 thousand years ago",
+        "8 billion years ago",
+        "200 years ago"
+      ],
+      "explanation": "The region probably began developing earlier. Another wave of stars appeared about two million years ago."
+    },
+    {
+      "id": "edition-2026-12-28-weather-5",
+      "level": 5,
+      "date": "2026-12-28",
+      "topic": "Science",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "How many members are in the ensemble used by the new Mithuna forecasting system?",
+      "choices": [
+        "44",
+        "47",
+        "54",
+        "72"
+      ],
+      "explanation": "An ensemble compares several forecast runs to see how predictions can vary."
+    },
+    {
+      "id": "edition-2026-12-28-artemis-5",
+      "level": 5,
+      "date": "2026-12-28",
+      "topic": "Space",
+      "source": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+      "prompt": "Which components were absent from the Artemis III short stack during the December rollout?",
+      "choices": [
+        "Upper stage and Orion",
+        "Core stage and boosters",
+        "Boosters and launch platform",
+        "Core stage and launch platform"
+      ],
+      "explanation": "The test configuration included the core stage and solid boosters without the upper stage and spacecraft."
+    },
+    {
+      "id": "edition-2026-12-28-sarod-5",
+      "level": 5,
+      "date": "2026-12-28",
+      "topic": "Music",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355808&lang=2&reg=48",
+      "prompt": "What kind of museum did the young sarod player describe during the Prime Minister’s interaction?",
+      "choices": [
+        "Historical musical instruments",
+        "Ancient coins",
+        "Railway engines",
+        "Cricket equipment"
+      ],
+      "explanation": "He spoke about a collection of 30 instruments set up by his father and teacher."
+    },
+    {
+      "id": "edition-2026-12-28-womens-rapid-5",
+      "level": 5,
+      "date": "2026-12-28",
+      "topic": "Sports",
+      "source": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
+      "prompt": "Who was the first Indian to win the World Rapid title, nine years before Pranav V?",
+      "choices": [
+        "Viswanathan Anand",
+        "Arjun Erigaisi",
+        "D. Gukesh",
+        "Vidit Gujrathi"
+      ],
+      "explanation": "Anand won in 2017. Pranav followed in 2026."
+    },
+    {
+      "id": "edition-2026-12-28-polar-5",
+      "level": 5,
+      "date": "2026-12-28",
+      "topic": "Geography",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "Which pairing matches the Indian polar expeditions announced in the 2026 review?",
+      "choices": [
+        "Arctic 16 and Antarctic 46",
+        "Arctic 46 and Antarctic 16",
+        "Arctic 26 and Antarctic 36",
+        "Arctic 36 and Antarctic 26"
+      ],
+      "explanation": "These are separate programmes in the northern and southern polar regions."
+    },
+    {
+      "id": "edition-2026-12-28-coast-5",
+      "level": 5,
+      "date": "2026-12-28",
+      "topic": "Environment",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355906&lang=2&reg=48",
+      "prompt": "What risk does India’s SIVAS system forecast at village level?",
+      "choices": [
+        "Coastal inundation",
+        "Avalanches",
+        "Forest fires",
+        "Volcanic ash"
+      ],
+      "explanation": "The system provides three-day forecasts for places where seawater may flood land."
+    },
+    {
+      "id": "edition-2026-12-27-cricket-5",
+      "level": 5,
+      "date": "2026-12-27",
+      "topic": "Sports",
+      "source": "https://www.icc-cricket.com/news/sooryavanshi-iyer-star-as-india-complete-3-0-sweep",
+      "prompt": "India scored 259 and won the Pune T20 by 17 runs. What total did Sri Lanka reach?",
+      "choices": [
+        "242",
+        "241",
+        "243",
+        "276"
+      ],
+      "explanation": "A 17-run margin means Sri Lanka finished on 259 minus 17."
+    },
+    {
+      "id": "edition-2026-12-27-crops-5",
+      "level": 5,
+      "date": "2026-12-27",
+      "topic": "Nature",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355616&lang=2&reg=48",
+      "prompt": "What was the scientific achievement reported for the pigeonpea variety Asha in 2026?",
+      "choices": [
+        "A complete annotated reference genome",
+        "A new weather radar",
+        "An ocean temperature record",
+        "A new type of grain silo"
+      ],
+      "explanation": "The genome gives breeders a detailed map for studying useful traits such as resilience to weather."
+    },
+    {
+      "id": "edition-2026-12-25-sun-5",
+      "level": 5,
+      "date": "2026-12-25",
+      "topic": "Space",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "ISRO reported an analysis of 47 major solar flares. Which Aditya-L1 instrument provided the X-ray observations?",
+      "choices": [
+        "SoLEXS",
+        "VELC",
+        "SUIT",
+        "ASPEX"
+      ],
+      "explanation": "The Solar Low Energy X-ray Spectrometer helped scientists study changes in iron fluorescence."
+    },
+    {
+      "id": "edition-2026-12-25-moon-5",
+      "level": 5,
+      "date": "2026-12-25",
+      "topic": "Space",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "Which mission’s radar contributed to ISRO’s 2026 report on possible ice beneath the lunar south polar surface?",
+      "choices": [
+        "Chandrayaan-2",
+        "AstroSat",
+        "Aditya-L1",
+        "Mars Orbiter Mission"
+      ],
+      "explanation": "Dual-frequency radar observations helped scientists investigate ice below the Moon’s surface."
+    },
+    {
+      "id": "edition-2026-12-25-parachute-5",
+      "level": 5,
+      "date": "2026-12-25",
+      "topic": "Technology",
+      "source": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html",
+      "prompt": "Which method did ISRO highlight in its December test to limit main parachute opening loads?",
+      "choices": [
+        "Two-stage reefing",
+        "Orbital docking",
+        "Gravity assist",
+        "Cryogenic cooling"
+      ],
+      "explanation": "Reefing limits how quickly the canopy opens, reducing stress on the system."
+    }
+  ]
+}
